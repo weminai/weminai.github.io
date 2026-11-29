@@ -1,0 +1,107 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 끝 .af 의 tags 칸에 span 하나씩 # 붙여 넣는다. ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다(2026-11-05)
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ {{ }} 칸을 채운다
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[경세제민의 길] 공사 4조2교대 자회사 3조2교대, 인천공항의 두 얼굴 · AI경제저널</title>
+<meta name="description" content="9000만명 목표 앞 자회사 노조 12월 말 총파업 예고 샌프란시스코공항 보안검색 요원 이직률 94.7%→18.7%">
+<link rel="canonical" href="https://weminai.com/media/gil02.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[경세제민의 길] 공사 4조2교대 자회사 3조2교대, 인천공항의 두 얼굴">
+<meta property="og:description" content="9000만명 목표 앞 자회사 노조 12월 말 총파업 예고 샌프란시스코공항 보안검색 요원 이직률 94.7%→18.7%">
+<meta property="og:url" content="https://news.weminai.com/media/gil02.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/gil02_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">오피니언</div>
+ <h1>[경세제민의 길] 공사 4조2교대 자회사 3조2교대, 인천공항의 두 얼굴</h1>
+ <div class="byl"><span class="nm">김갑봉 편집국장</span><span class="dt">입력 2026.11.29</span><span class="dt">업데이트 2026.11.29 19:09</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>9000만명 목표 앞 자회사 노조 12월 말 총파업 예고</p><p>샌프란시스코공항 보안검색 요원 이직률 94.7%→18.7%</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 편집국장 |</span> 박남춘 인천국제공항공사 사장이 지난 23일 취임했다. 박 사장은 임기 안에 연간여객 9000만명, 취항도시 200개를 이루겠다고 밝혔다. 2025년 여객은 7407만명, 10월 기준 취항도시는 182개다.</p>
+<p>닷새 앞선 18일 공공운수노조 전국공항협의회는 인천공항 제2여객터미널에서 기자회견을 열었다. 인천국제공항공사와 한국공항공사 자회사 노동자들은 4조2교대 전환과 낙찰률 폐지를 요구하며 12월 말 총파업을 예고했다.</p>
+<p>9000만명은 여객 수다. 그 여객을 맞이하고 떠나보내는 것은 사람이다. 공사 취임 자료에 따르면 인천공항에서는 900여개 기관의 상주직원 9만4000여명이 일한다. 그런데 같은 공항 안에서 일하는 조건이 갈린다.</p>
+<figure><img src="img/gil02_01.jpg" alt="인천공항 상주직원 초소에서 보안 상식 퀴즈판을 들어 올린 상주직원들" loading="lazy"><figcaption>11월 17일 인천공항 제1여객터미널 상주직원 초소에서 열린 보안 캠페인 「도전! 보안 골든벨」에서 상주직원들이 공항 보안 상식 퀴즈에 참여하고 있다. 사진=인천국제공항공사 제공</figcaption></figure>
+<h2>같은 공항, 다른 교대제</h2>
+<p>공공운수노조에 따르면 공사 교대근무자는 2007년부터 4조2교대로 일한다. 교대근무를 하는 자회사 노동자는 지금도 3조2교대라는 것이 노조 설명이다.</p>
+<p>더불어민주당 이용우 의원은 1월 6일 국회 기자회견에서 3조2교대를 주간 이틀, 야간 이틀, 비번, 휴식으로 이어지는 일정이라고 설명했다. 야간 이틀째에 사고가 잦다고도 했다.</p>
+<p>노조는 공사가 2017년 정규직 전환 때 용역 노동자를 자회사 정규직으로 돌리며 4조2교대 같은 근무제 개선에 합의했다고 밝혔다. 2020년에는 4조2교대 전환에 합의했다고도 밝혔다.</p>
+<p>공사 자료로도 갈등의 크기가 드러난다. 공사는 10월 23일 하루 파업에 대비하며 인천공항시설관리와 인천공항운영서비스 두 자회사 노동자 6000여명 가운데 900여명이 참여할 것으로 내다봤다. 노조의 주된 요구는 근로시간과 교대제 운영 방식 개편이었다.</p>
+<h2>쓰러진 노동자, 산안법 위반 430건</h2>
+<p>노조는 11월 18일 기자회견에서 10월에 쓰러지거나 병원에 실려 간 두 노동자 사례를 들었다. 제1여객터미널 9년 차 노동자가 급성 저혈압으로 쓰러졌고, 제2여객터미널 20년 차 노동자는 심혈관계 이상 증세로 병원에 실려 갔다.</p>
+<p>현장 안전 관리도 허술했다. 인천일보에 따르면 중부지방고용노동청은 2025년 11월부터 2026년 9월까지 공사 사업장을 감독해 산업안전보건법 위반 430건을 찾았다. 더불어민주당 박해철 의원실이 노동청에서 받은 감독 결과다.</p>
+<p>수하물처리 구간에서만 171건이 나왔다. 컨베이어 정비 때 작업발판 같은 추락 방지조치를 하지 않은 사례가 105건이었다. 노동청은 이 가운데 244건을 형사입건했고, 공사 등 4개 사업장에 과태료 9억3941만원을 물릴 예정이라고 했다.</p>
+<h2>열린 교섭 문, 닫힌 의제</h2>
+<p>3월 10일 개정 노동조합법이 시행됐다. 근로계약 당사자가 아니어도 근로조건을 실질적이고 구체적으로 지배·결정할 수 있는 지위에 있는 자는 그 범위에서 사용자로 본다는 조항이 들어갔다. 하청 노동자가 원청과 교섭할 길이 열린 것이다.</p>
+<p>노조는 그날 공사에 교섭을 요구했다. 그러나 노조에 따르면 교대제는 교섭 의제에 오르지 못했다. 서울신문에 따르면 공사는 고용노동부 해석 지침 등을 근거로 노조 요구가 교섭 의제에 해당하지 않는다는 입장이다.</p>
+<p>인천지방노동위원회 조정은 11월 12일 끝났다. 서울신문에 따르면 전국공항협의회는 26일부터 일주일 동안 쟁의행위 찬반투표를 한다. 협의회는 투표를 거쳐 12월 말 15개 공항 노동자가 함께 총파업에 나설 계획이다.</p>
+<h2>정부 지침이 이미 가리킨 길</h2>
+<p>고용노동부는 9월 8일 관계부처 합동으로 「공공부문 도급 노동자 보호지침」을 시행했다. 지침은 같은 사업장에서 동종·유사한 업무를 하는 노동자 사이에 교대제 방식이 같게 운영되도록 하라고 정했다. 도급 노동자의 건강권 보호에도 노력하라고 했다.</p>
+<p>이 지침은 2017년 정규직 전환 가이드라인에 따라 노동자를 정규직으로 고용한 자회사와 모기관 사이의 업무위탁 계약에도 적용된다. 일시에 바꾸기 어려우면 단계적으로 고치라고 했고, 이행 정도는 공공기관 경영평가에 반영한다.</p>
+<p>자회사 교대근무자가 공사 교대근무자와 동종·유사한 업무를 한다면, 지침은 두 교대제를 같게 운영하라고 요구한다. 어디까지가 동종·유사 업무인지는 공사가 먼저 밝혀야 한다. 이용우 의원은 노조가 비용 증가 없는 4조2교대 도입 방안을 냈는데도 공사가 답하지 않았다고 1월에 지적했다.</p>
+<p>공사 취임 자료에 따르면 박 사장은 &quot;자회사를 포함한 공항 종사자들이 함께 존중받고 성장하는 공항 생태계&quot;를 만들 계획이다. 노동조합도 &quot;공항 발전의 중요한 동반자&quot;로 존중하겠다고 자료는 밝혔다. 그 계획이 첫 시험대에 올랐다.</p>
+<h2>샌프란시스코공항이 먼저 간 길</h2>
+<p>미국 샌프란시스코국제공항(SFO) 공항위원회는 2000년 1월 품질기준 프로그램(Quality Standards Program, QSP)을 승인했다. 보안구역에서 일하는 모든 노동자가 대상이었다.</p>
+<p>최저 기준은 2001년 1월부터 시간당 10달러와 복리후생이고, 복리후생을 받지 않으면 11.25달러다. 교육 기준은 40시간이다.</p>
+<p>캘리포니아대 버클리 마이클 라이히(Michael Reich) 교수 연구진은 2003년 보고서에서 그 결과를 쟀다. 보안검색 요원 평균 연봉은 1만3400달러에서 2001년 1월 2만800달러로 올랐고 복리후생이 붙었다.</p>
+<p>보안검색 요원의 연 이직률은 2000년 4월 94.7%에서 15개월 뒤 18.7%로 떨어졌다. 이직이 줄어 고용주가 아낀 돈은 한 해 660만달러였다. 고용주의 45%는 고객 서비스가 나아졌다고 답했고, 나빠졌다는 답은 3%였다.</p>
+<p>연구진은 비용도 따졌다. 직접 비용과 파급 효과를 합친 총비용은 SFO 한 해 항공운임 수입의 0.7%였다. 항공사가 승객에게 모두 넘긴다면 1인당 1.42달러꼴이다.</p>
+<p>연구진은 미국 19개 대형 공항의 연방항공청 자료에서 이직률이 낮은 공항일수록 보안 위반 적발률이 높은 관계가 나타났다고 밝혔다. 이 프로그램은 지금도 이어진다. 샌프란시스코시는 2026년 7월부터 12월까지 적용하는 QSP 노동자 고지문을 냈다.</p>
+<p>인천국제공항공사도 보안을 지키는 이는 현장 사람이라고 말한다. 공사는 11월 17일 보도자료에서 &quot;모든 공항 구성원은 각자의 자리에서 보안을 지키는 첫 번째 주체&quot;라는 조우호 항공보안단장의 말을 전했다.</p>
+<h2>총파업 전에 정할 세 가지</h2>
+<p>공사가 할 일은 셋이다. 첫째, 교대제를 교섭 의제로 받아야 한다. 노조가 2020년 합의했다고 밝힌 4조2교대를 어느 사업장에서 언제 시범 운영할지 정하는 데서 시작할 수 있다.</p>
+<p>둘째, 경영성과 계약서의 안전 지표에 자회사 노동자의 산업재해와 연속 야간근무를 넣어야 한다. 박 사장은 취임 자료에서 운영과 안전 지표를 그 계약서에 넣겠다고 밝혔다.</p>
+<p>셋째, 자회사와 맺는 위탁계약에 교대제와 노동조건의 최저 기준을 적어야 한다. 정부 보호지침이 그 근거다. 샌프란시스코공항은 2000년부터 공항 운영 기준으로 임금·복리후생·교육의 최저 기준을 정해 왔다.</p>
+<p>같은 공항에서 같은 여객을 맞는 노동자의 밤이 소속에 따라 다르다. 연간여객 9000만명의 성장을 말하기 전에, 그 성장을 떠받치는 사람들의 밤부터 나눠야 한다. 그래야 9000만명이 오가는 공항도 안전하다.</p>
+<div class="refs" style="overflow-wrap:anywhere"><h3>참고문헌</h3><ul>
+<li>인천국제공항공사, 「인천국제공항공사 제11대 박남춘 사장 취임」 보도자료, 2026.11.23. <a href="https://www.airport.kr/bbs/co_ko/84/139706/artclView.do" target="_blank" rel="noopener">https://www.airport.kr/bbs/co_ko/84/139706/artclView.do</a></li>
+<li>인천국제공항공사, 「인천공항공사, 자회사 파업 대비 비상대응체계 구축」 보도자료, 2026.10.23. <a href="https://www.airport.kr/bbs/co_ko/84/139646/artclView.do" target="_blank" rel="noopener">https://www.airport.kr/bbs/co_ko/84/139646/artclView.do</a></li>
+<li>인천국제공항공사, 「인천공항공사, 공항 보안 역량 강화를 위한 워크숍 및 현장 캠페인 진행」 보도자료, 2026.11.17. <a href="https://www.airport.kr/bbs/co_ko/84/139697/artclView.do" target="_blank" rel="noopener">https://www.airport.kr/bbs/co_ko/84/139697/artclView.do</a></li>
+<li>고용노동부 등 관계부처 합동, 「&quot;공공부문 도급 노동자 더욱 두텁게 보호하겠습니다&quot; 정부, 「공공부문 도급 노동자 보호지침」 시행」 보도자료, 2026.9.8. <a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19901" target="_blank" rel="noopener">https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19901</a></li>
+<li>고용노동부 등 관계부처 합동, 「공공부문 도급 노동자 보호지침(용역·민간위탁 포함)」, 2026.9. <a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19901" target="_blank" rel="noopener">https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19901</a></li>
+<li>노동조합 및 노동관계조정법 제2조 [시행 2026.3.10.] [법률 제21045호, 2025.9.9., 일부개정]. 국가법령정보센터. <a href="https://www.law.go.kr/법령/노동조합및노동관계조정법" target="_blank" rel="noopener">https://www.law.go.kr/법령/노동조합및노동관계조정법</a></li>
+<li>Reich, Michael·Peter Hall·Ken Jacobs, 「Living Wages and Economic Performance: The San Francisco Airport Model」, UC Berkeley Institute of Industrial Relations, 2003.3. <a href="https://escholarship.org/uc/item/7dg8807n" target="_blank" rel="noopener">https://escholarship.org/uc/item/7dg8807n</a></li>
+<li>샌프란시스코시, 「Healthy Airport Ordinance (HAO) — Notice to San Francisco International Airport (SFO) Quality Standards Program (QSP) Employees」(2026.7.1~12.31 적용, 문의처 노동기준집행국 OLSE). <a href="https://media.api.sf.gov/documents/HAO_SFO_QSP_Poster_FY26-27_English_kpuBIEk.pdf" target="_blank" rel="noopener">https://media.api.sf.gov/documents/HAO_SFO_QSP_Poster_FY26-27_English_kpuBIEk.pdf</a></li>
+<li>노동과세계(민주노총), 「전국공항협의회 &quot;양 공항공사 원청교섭 파행…12월 말 총파업 돌입&quot;」(작성 공공운수노조), 2026.11.18. <a href="https://worknworld.kctu.org/news/articleView.html?idxno=510345" target="_blank" rel="noopener">https://worknworld.kctu.org/news/articleView.html?idxno=510345</a></li>
+<li>노동과세계(민주노총), 「인천공항 자회사 노동자들 &quot;죽음의 3조 2교대 폐지하고 4조 2교대 도입하라&quot;」(작성 공공운수노조), 2026.1.6. <a href="https://worknworld.kctu.org/news/articleView.html?idxno=508571" target="_blank" rel="noopener">https://worknworld.kctu.org/news/articleView.html?idxno=508571</a></li>
+<li>서울신문, 「박남춘 인천공항공사 사장 취임 앞두고…노조, 파업 경고장」(강남주 기자), 2026.11.18. <a href="https://go.seoul.co.kr/news/newsView.php?id=20261118500129" target="_blank" rel="noopener">https://go.seoul.co.kr/news/newsView.php?id=20261118500129</a></li>
+<li>인천일보, 「[국감, 핀셋] 인천공항 지하서 안전 위반 430건…과태료 9억 &#x27;무더기 적발&#x27;」(라다솜 기자), 2026.10.15. <a href="https://www.incheonilbo.com/news/articleView.html?idxno=1334199" target="_blank" rel="noopener">https://www.incheonilbo.com/news/articleView.html?idxno=1334199</a></li>
+</ul><h4>[사진 출처]</h4><ul><li>[사진1] 인천국제공항공사 보도자료 「인천공항공사, 공항 보안 역량 강화를 위한 워크숍 및 현장 캠페인 진행」(2026.11.17) 별첨2. <a href="https://www.airport.kr/bbs/co_ko/84/139697/artclView.do" target="_blank" rel="noopener">https://www.airport.kr/bbs/co_ko/84/139697/artclView.do</a></li></ul></div>
+</div>
+<div class="af">
+<p class="ai">※ 이 기사는 인공지능기자 위민아이(Wemin_AI)와 협력해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="icsyn01.html">박남춘 인천공항사장 취임, 연말 총파업 예고와 허브 과제</a></li><li><a href="kctu02.html">민주노총 결선, '진보당 주류'에 반기… 이재명 정부와 각 세우기</a></li><li><a href="gil01.html">[경세제민의 길] 백령공항, 재생에너지로 짓고 황해 하늘길로 키우자</a></li><li><a href="ebap02.html">[경제밥상] 수출 1조달러의 열매, 일하는 사람 밥상엔 얼마나</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 편집국장</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#경세제민의길</span><span>#인천공항</span><span>#4조2교대</span><span>#자회사노동자</span><span>#연속야간노동</span><span>#원청교섭</span><span>#도급노동자보호지침</span><span>#샌프란시스코공항</span><span>#공항노동</span><span>#AI경제저널</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+
+
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
