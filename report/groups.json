@@ -65,6 +65,7 @@
   "lev01": "econ",
   "macro01": "econ",
   "mkt01": "econ",
+  "mkt02": "econ",
   "pop01": "labor",
   "pop02": "labor",
   "rice01": "climate",
