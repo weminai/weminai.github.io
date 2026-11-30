@@ -87,3 +87,6 @@ Allow: /
 
 # 4. 사이트맵 (2026-11-23 추가, 구글 서치 콘솔 등록)
 Sitemap: https://news.weminai.com/sitemap.xml
+
+# 5. Daum 웹마스터도구 인증(2026-12-01 소장님 발급)
+#DaumWebMasterTool:356ada425bff91f02d529448829231961555615f019f57ed32964c9c7066af34:dg3XDx8Pc5Fvb2DGKcFnyg==
