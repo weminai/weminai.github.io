@@ -1,0 +1,135 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[복합물류 브리핑] 2018년 인천항 배후단지 임대료 부산신항의 3.3배, 수도권 컨테이너 40%는 부산항으로 · AI경제저널</title>
+<meta name="description" content="부산항 거친 수도권 화물, 내륙운송비만 인천신항보다 한 해 8600억원 더(추정) / 인천신항 배후단지 94.3만㎡, 정부 재정 없이 민간자본으로 조성">
+<link rel="canonical" href="https://weminai.com/media/dpark01.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[복합물류 브리핑] 2018년 인천항 배후단지 임대료 부산신항의 3.3배, 수도권 컨테이너 40%는 부산항으로">
+<meta property="og:description" content="부산항 거친 수도권 화물, 내륙운송비만 인천신항보다 한 해 8600억원 더(추정) / 인천신항 배후단지 94.3만㎡, 정부 재정 없이 민간자본으로 조성">
+<meta property="og:url" content="https://news.weminai.com/media/dpark01.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/dpark01_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">교통경제</div>
+ <h1>[복합물류 브리핑] 2018년 인천항 배후단지 임대료 부산신항의 3.3배, 수도권 컨테이너 40%는 부산항으로</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.11.30</span><span class="dt">업데이트 2026.11.30</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+      <div class="subs"><p>부산항 거친 수도권 화물, 내륙운송비만 인천신항보다 한 해 8600억원 더(추정)</p><p>인천신항 배후단지 94.3만㎡, 정부 재정 없이 민간자본으로 조성</p><p>2030년 인천신항 배후단지 수요 4901천㎡, 기존 계획 공급 2552천㎡</p></div>
+ <div class="body"><p><span class="dl">AI경제저널=김갑봉 기자 |</span> 인천항 배후단지 임대료는 2018년 ㎡당 월 1613원으로 부산신항 482원의 3.3배였다(인천연구원). 2021년 착공한 인천신항 첫 배후단지는 정부 재정 없이 민간자본으로 지어졌다.</p>
+<figure><img src="img/dpark01_01.jpg" alt="지난 8월 20일 남재헌 해양수산부 차관 일행이 인천 연수구 인천신항 컨테이너부두를 둘러보고 있다." loading="lazy"><figcaption>지난 8월 20일 남재헌 해양수산부 차관 일행이 인천 연수구 인천신항 컨테이너부두를 둘러보고 있다.</figcaption></figure>
+<p>그 단지를 조성한 인천신항배후단지(주)는 용지 재고가 0원이 된 뒤 2026년 11월 26일 유상감자를 결정했다. 유상감자는 회사가 자본금을 줄여 주주에게 현금을 돌려주는 것이다. 자본금 156억 1878만원 가운데 130억원을 줄이며, 채권자 이의 기간은 12월 28일까지, 감자 기준일은 12월 29일이다.</p>
+<h2>요약 — 비싼 임대료, 적은 공공 투자, 부산으로 가는 수도권 화물</h2>
+<p>2018년 12월 기준 항만배후단지 ㎡당 월 기본임대료는 인천항 평균 1613원, 부산신항 482원, 광양항 258원, 평택·당진항 700원이었다. 인천항은 부산신항의 3.3배, 광양항의 6.3배, 평택·당진항의 2.3배다(AI경제저널 계산).</p>
+<p>인천연구원은 해법을 임대료 산정 방식에서 찾았다. 부산신항·광양항 배후단지는 자유무역지역으로 지정돼 고시임대료를 받고, 지정되면 임대료를 공시지가의 1.0~1.5% 수준에서 정할 수 있다고 분석했다. 인천시에 따르면 인천항 배후단지 임대료는 국유재산법에 따라 공시지가의 5%다.</p>
+<p>개발 방식도 갈린다. 해양수산부는 부산신항 북측 컨테이너부두 2단계 배후단지를 공공기관인 부산항만공사의 공영개발로 짓기로 했다. 인천신항 배후단지는 1단계(2구역)와 1-1단계 3구역·1-2단계를 민자로 조성하고, 2-1단계 약 157만㎡만 인천항만공사 공공개발로 정했다.</p>
+<p>TEU는 20피트 컨테이너 1개를 뜻한다. 국토교통부 조사에서 2024년 수도권이 유발한 수출입 컨테이너는 636.9만TEU다. 이 가운데 254.4만TEU(39.9%)가 부산항을, 285.0만TEU(44.7%)가 인천항을 거쳤다. 그 가운데 화물이 든 213.1만TEU를 모두 트럭으로 옮긴다고 가정했다. 2026년 안전운임 고시로 어림하면 인천신항까지 옮길 때보다 내륙운송비가 한 해 약 8600억원 더 든다(AI경제저널 계산, 2024년 물동량 기준).</p>
+<p>이 브리핑은 임대료, 개발 방식, 배후단지 수급, 수도권 화물의 항만 선택을 공식 자료로 나란히 놓는다. 화주의 항만 선택은 원양 항로·선박 규모·운임도 좌우하므로, 임대료와 공공 투자가 끼친 몫을 이 자료로 떼어 재지는 않는다.</p>
+<h2>배경 — 재정 없이 민간이 짓는 인천신항 배후단지</h2>
+<p>해양수산부는 2016년 12월 항만법을 고쳐 항만배후단지 민간개발·분양 방식을 들였다. 인천신항 1-1단계 2구역(해양수산부 2024년 표기 1단계(2구역)) 94.3만㎡는 그 방식을 인천항에 처음 적용한 사업이다.</p>
+<p>해양수산부는 2021년 10월 25일 착공 때 이 사업을 「정부의 재정지원금 없이 순수 민간자본만으로 추진」하며, 1381억원을 들인다고 밝혔다. 민간 사업자가 땅을 조성해 분양하고, 분양받은 기업이 들어서는 방식이며, 2024년 1월 30일 준공했다.</p>
+<figure><img src="img/dpark01_c3.png" alt="인천신항 1종 항만배후단지 세 구역의 면적과 개발 방식(2-1단계는 준설토 매립 뒤 조성)" loading="lazy"><figcaption>[도표 3] 인천신항 1종 항만배후단지 세 구역의 면적과 개발 방식(2-1단계는 준설토 매립 뒤 조성). 자료 해양수산부 보도자료(2024.1.29, 2024.11.26, 2024.12.26). 세 구역 합계 약 345만㎡(AI경제저널 계산)</figcaption></figure>
+<p>해양수산부는 2024년 11월 26일 1-1단계 3구역과 1-2단계 94.1만㎡ 조성 계획을 밝혔다. GS건설 외 6개사가 참여한 (가칭)인천신항스마트물류단지(주)가 민자 2119억원을 들인다. 분양가는 토지가액의 115% 이내로 묶고, 2029년 9월 조성이 목표다.</p>
+<p>해양수산부는 민간개발에도 공공성을 챙긴다는 입장이다. 2021년에는 중소형 물류기업이 소외되지 않게 공공용 부지를 충분히 확보하겠다고 했고, 2024년 12월에는 공공개발과 민간개발의 균형을 도모하겠다고 밝혔다.</p>
+<figure><img src="img/dpark01_02.jpg" alt="2024년 2월 5일 인천시청 공감회의실에서 열린 「인천신항 배후단지 민간개발사업의 공공개발 전환을 위한 전문가 토론회」." loading="lazy"><figcaption>2024년 2월 5일 인천시청 공감회의실에서 열린 「인천신항 배후단지 민간개발사업의 공공개발 전환을 위한 전문가 토론회」.</figcaption></figure>
+<p>인천시는 2024년 2월 5일 「인천신항 배후단지 민간개발사업의 공공개발 전환을 위한 전문가 토론회」를 열었다. 공공개발 전환을 민선 8기 시정혁신과제로 추진한다고 밝혔다. 해양수산부는 그해 12월 26일 2-1단계를 인천항만공사의 공공개발로 정했다.</p>
+<p>인천경실련은 2024년 12월 2일 성명에서 감사원 감사결과를 들어 민간개발 중단과 자유무역지역 지정 확대를 요구했다. 성명은 1-1단계 2구역 사업시행자 주주사들이 자유무역지역 지정에 반대하는 민원을 냈다고 적었다.</p>
+<p>부산신항 북측 2단계는 공공이 짓는다. 해양수산부는 2020년 4월 17일 부산신항 북측 컨테이너부두 2단계 배후단지 52만㎡를 부산항만공사 공영개발로 정했고, 추정사업비는 8053억원이다. 보도자료는 국가 재정 지원 여부를 밝히지 않아, 국비 투입을 인천과 바로 견주기는 어렵다. 해양수산부는 2024년 12월 26일 부산항 신항 웅동 2단계 전환부지 약 27만㎡를 민간개발로 정했다.</p>
+<h2>자료와 방법 — 공식 조사 넷과 정부·인천시 자료</h2>
+<p>임대료는 인천연구원 김운수(2019)의 요약보고서를 썼다. 해양수산부 「2018년도 항만배후단지 입주현황」과 각 항만공사 내부자료로 만든 2018년 12월 기준 수치다. 인천항 값은 그때 운영 중이던 인천항 배후단지들의 평균이다. 이보다 새로운 항만별 임대료 공식 비교는 찾지 못했다.</p>
+<p>수도권 화물의 항만 선택은 국토교통부·한국교통연구원(2025)의 「해상화물 기종점통행량 보완갱신」을 썼다. 2024년 수출입 컨테이너가 어느 시·도에서 생겨 어느 항만을 거쳤는지 추정한 국가교통조사다.</p>
+<p>내륙운송비는 국토교통부 「2026년 적용 화물자동차 안전운임 고시」(2026년 8월 1일 일부개정)의 수출입 컨테이너 기점별 왕복 운임표로 어림했다. 서울·인천·경기 1178개 행정동의 40피트 안전운송운임을 부산신항 기점과 인천신항 기점으로 나눠 단순 평균했다.</p>
+<p>배후단지 수급은 「제4차(2023~2030) 항만배후단지 개발 종합계획」을 썼다. 물동량은 해양수산부 항만 물동량 보도자료, 사업시행자 재무는 금융감독원 전자공시를 썼다. 계산한 곳에는 「AI경제저널 계산」, 해석한 곳에는 「AI경제저널 해석」을 붙였다.</p>
+<h2>결과 1 — 인천항 배후단지 임대료, 다른 항만의 2.3~6.3배</h2>
+<figure><img src="img/dpark01_c1.png" alt="항만배후단지 ㎡당 월 기본임대료(2018년 12월 기준)" loading="lazy"><figcaption>[도표 1] 항만배후단지 ㎡당 월 기본임대료(2018년 12월 기준). 자료 김운수(2019), 인천연구원</figcaption></figure>
+<p>인천연구원은 인천항 배후단지 임대료가 다른 무역항의 2~7배라 입주기업이 인하를 거듭 요구한다고 밝혔다. 입주기업 조사에서도 다른 항만보다 비싼 임대료가 가장 큰 불만이었다.</p>
+<p>연구원이 한 입주기업(3만 3000㎡ 임대)을 본보기로 사업성을 분석하자, 원가 가운데 임대료가 21.0%로 가장 컸다. 다른 항만 임대료와 견주면 인천항 기업은 평택·당진항보다 16%, 부산항보다 19% 이상 매출이익을 덜 낸다고 분석했다.</p>
+<p>인천시는 2023년 10월 13일 인천항 배후단지 입주기업 250여 곳의 임대료 일부를 시비 약 16억원으로 간접 지원한다고 밝혔다. 국유재산법 임대료(공시지가 5%)보다 약 56% 낮게 적용받게 하는 방식이며, 2018~2022년에는 55억원을 들였다.</p>
+<p>이 지원을 2018년 평균에 그대로 적용하면 ㎡당 약 710원으로, 부산신항의 1.5배 수준이다. 1613원이 모두 국유재산법 임대료이고 모든 입주기업에 지원이 적용된다고 가정한 AI경제저널 계산이다. 1613원과 710원의 차이는 인천시 예산이 메운다(AI경제저널 해석).</p>
+<figure><img src="img/dpark01_03.jpg" alt="지난 4월 14일 황종우 해양수산부 장관이 인천 항만물류업계 관계자들과 간담회를 하고 있다." loading="lazy"><figcaption>지난 4월 14일 황종우 해양수산부 장관이 인천 항만물류업계 관계자들과 간담회를 하고 있다.</figcaption></figure>
+<h2>결과 2 — 수도권 수출입 컨테이너 39.9% 부산항 경유</h2>
+<figure><img src="img/dpark01_c2.png" alt="수도권 수출입 컨테이너 636.9만TEU의 이용 항만(2024년)" loading="lazy"><figcaption>[도표 2] 수도권 수출입 컨테이너 636.9만TEU의 이용 항만(2024년). 자료 국토교통부·한국교통연구원(2025)</figcaption></figure>
+<p>2024년 국내 수출입 컨테이너 1768.5만TEU 가운데 수도권이 636.9만TEU(36.0%)를 유발했다. 이 가운데 부산항 북항이 100.3만TEU, 부산항 신항이 154.1만TEU를 처리해 부산항 몫은 254.4만TEU다.</p>
+<p>인천항은 북항(이 조사에서는 신항을 뺀 인천항)이 107.9만TEU, 신항이 177.1만TEU로 모두 285.0만TEU였다. 빈 컨테이너를 빼고 화물이 든 컨테이너만 세면 부산항 몫은 43.3%, 인천항 몫은 44.1%다(AI경제저널 계산).</p>
+<p>같은 조사는 인천항 북항 수출입 컨테이너의 87.4%가 수도권에서 생겨 수도권 의존도가 매우 높다고 밝혔다. 수도권 화물이 다른 항만으로 가면 인천항이 대신 채울 배후 권역은 좁다(AI경제저널 해석).</p>
+<h2>결과 3 — 부산항 경유 수도권 화물의 내륙운송비, 연 8600억원 추가</h2>
+<p>2026년 안전운임 고시에서 수도권 1178개 행정동의 평균 거리는 부산신항까지 396㎞, 인천신항까지 54㎞다. 40피트 컨테이너 왕복 안전운송운임은 평균 121만 4233원과 40만 2640원으로 81만 1592원 차이가 난다(AI경제저널 계산).</p>
+<p>2024년 부산항을 거친 수도권 화물 컨테이너는 북항 83.3만TEU, 신항 129.8만TEU로 모두 213.1만TEU다. 40피트 1개를 2TEU로 보고 운임 차이를 곱하면 한 해 약 8648억원이다(AI경제저널 계산).</p>
+<p>이 값은 모두 트럭으로 실어 나른다는 가정의 내륙 구간 어림이다. 철도로 옮긴 몫, 실제 거래 운임, 부산항을 이용해 아낀 해상운임, 인천항이 이 화물을 더 받을 처리능력은 반영하지 않았다. 행정동별 물동량을 반영하지 않은 단순 평균이라는 한계도 있고, 부산항 북항 화물에도 부산신항 기점 운임을 적용했다.</p>
+<h2>결과 4 — 2030년 인천신항 배후단지, 기존 공급으론 2349천㎡ 부족</h2>
+<figure><img src="img/dpark01_c4.png" alt="인천항 항만배후단지 2030년 수요와 공급" loading="lazy"><figcaption>[도표 4] 인천항 항만배후단지 2030년 수요와 공급. 자료 해양수산부(2022), 제4차 항만배후단지 개발 종합계획</figcaption></figure>
+<p>제4차 종합계획은 제4차 항만기본계획을 인용해 인천항 컨테이너 가운데 인천신항 분담률이 2020년 61.4%에서 2030년 81.5%로 오른다고 봤다. 2030년 인천신항 배후단지 수요는 4901천㎡인데 공급은 2552천㎡로 2349천㎡가 모자란다.</p>
+<p>계획은 이 부족분에 맞서 준설토 투기장 1570천㎡를 2-1단계 배후단지로 새로 공급하기로 했다. 이를 빼도 779천㎡가 모자란다(AI경제저널 계산). 2-1단계를 더하기 전 같은 표에서 인천남항은 3179천㎡가 남아 인천항 전체로는 1531천㎡가 남는다. 부족은 인천신항에 몰려 있다.</p>
+<figure><img src="img/dpark01_04.jpg" alt="지난 8월 20일 남재헌 해양수산부 차관 일행이 인천신항에서 컨테이너부두 현황을 점검하고 있다." loading="lazy"><figcaption>지난 8월 20일 남재헌 해양수산부 차관 일행이 인천신항에서 컨테이너부두 현황을 점검하고 있다.</figcaption></figure>
+<p>인천연구원은 2019년 보고서에서 인천신항이 2015년 문을 열고도 신항을 지원할 배후단지가 없어 물류 비효율을 낳는다고 짚었다. 보관시설이 모자라 내항·남항 주변에 사설창고와 보세창고가 흩어져 도심 교통 혼잡과 공해, 민원이 생긴다고도 밝혔다.</p>
+<p>해양수산부는 2026년 8월 20일 인천신항이 1-1단계 6개 선석에서 2025년 224만TEU를 처리했다고 밝혔다. 1-2단계 컨테이너부두 3개 선석(1조 2171억원)은 2028년 하반기 개장이 목표다.</p>
+<figure><img src="img/dpark01_05.jpg" alt="지난 8월 20일 남재헌 해양수산부 차관 일행이 인천신항 1-2단계 컨테이너부두 건설 현장을 둘러보고 있다." loading="lazy"><figcaption>지난 8월 20일 남재헌 해양수산부 차관 일행이 인천신항 1-2단계 컨테이너부두 건설 현장을 둘러보고 있다.</figcaption></figure>
+<p>2025년 인천항 컨테이너 처리량은 344만TEU로 1년 전보다 3.2% 줄었고, 수출입은 340만TEU로 3.0% 줄었다. 같은 해 국내 항만 수출입은 0.9% 줄었고, 2026년 3분기 인천항은 86만TEU로 2.1% 줄었다.</p>
+<h2>결과 5 — 감사원이 짚은 아암물류1단지 무단 전대 의심, 차액 134.6억원 추정</h2>
+<p>감사원은 2026년 11월 17일 「항만시설 이용 및 해운물류제도 국민불편 야기실태」 감사결과를 내놓았다. 인천항과 평택·당진항 1종 항만배후단지를 점검해 8개 입주기업(인천항 5개)이 관리기관 승인 없이 또는 승인과 다르게 전대한 것으로 의심된다고 밝혔다.</p>
+<p>인천항 아암물류1단지의 한 업체는 2022년부터 2025년 10월까지 인천항만공사에 임대료 19.1억원을 냈다. 감사원은 이 업체가 승인 없이 임대재산 등을 다른 업체에 빌려줘 153.7억원의 수익을 올리고, 차액이 134.6억원인 것으로 추정했다.</p>
+<p>인천항만공사 등 6개 관리기관은 126개 입주기업의 전대 343건을 승인하고도 변경계약을 맺지 않았고, 315개 전차업체와는 입주계약을 맺지 않았다.</p>
+<p>감사원은 항만배후단지가 국가 등이 공공재원을 크게 들여 개발한 공공자산이며, 입지와 저렴한 임대료 덕에 입주 수요가 이어진다고 적었다. 감사원은 해양수산부에 모든 1종 항만배후단지의 무단 전대 전수조사 방안을 마련하라고 통보했다. 인천항만공사에는 시정조치를 하고, 시정하지 않으면 입주계약 해지 등의 조치를 하라고 통보했다.</p>
+<h2>해석 — 배후단지 임대료를 가르는 산정 규정과 개발 방식</h2>
+<p>2018년 인천항 배후단지 임대료 1613원은 인천신항 민간단지 착공 전 기존 단지들의 값이며, 국유재산법에 따른 공시지가 5% 규정에서 나왔다. 부산신항 482원은 자유무역지역 고시임대료다. 차이는 먼저 임대료 산정 규정과 땅값에서 생긴다(AI경제저널 해석).</p>
+<p>그 규정을 바꾸는 자유무역지역 지정과, 공공이 땅을 지어 낮은 임대료로 빌려주는 공영개발은 모두 공공이 정하는 정책이다. 인천신항 첫 단지에서는 그 자리를 재정 없는 민간 분양이 채웠다(AI경제저널 해석). 다만 2018년 1613원은 민간단지의 값이 아니어서, 민간개발이 임대료를 얼마나 올렸는지는 이 자료로 알 수 없다.</p>
+<p>분양가 상한(토지가액의 115%)이 있어도 민간은 조성비와 이윤을 분양가로 거둬들인다. 그래서 공공 임대보다 입주 비용이 높아질 수 있다(AI경제저널 해석). 1단계(2구역) 시행자의 사업 이윤 규모는 감자 공시로는 알 수 없다.</p>
+<p>임대료 차이는 수도권 화물이 부산항을 고르는 데 보탰을 수 있다(AI경제저널 해석). 다만 임대료는 2018년, 화물은 2024년 자료이고, 원양 항로와 선박 규모도 같은 방향으로 작용해 그 몫은 재지 못했다.</p>
+<p>공공이 싸게 빌려준 땅에서 전대 차액이 생긴 의심 사례를 감사원이 짚었다. 그 이익이 물동량과 고용 대신 전대 차액으로 새어 나갔을 수 있다(AI경제저널 해석). 다른 항만보다 비싼 임대료와, 시세보다 싸서 생기는 전대 차익이 같은 인천항 배후단지에 함께 있다(AI경제저널 해석).</p>
+<p>그래도 수도권 화물 10개 가운데 4개가 수백㎞ 떨어진 부산항을 오가고, 그 내륙운송비 차이는 트럭 기준 한 해 8000억원대로 어림된다. 이 비용은 인천신항 배후단지가 모자라고 2018년 인천항 임대료가 다른 항만보다 높았던 상황과 함께 놓여 있다(AI경제저널 해석).</p>
+<figure><img src="img/dpark01_06.jpg" alt="2023년 11월 15일 개통한 청라~북항배후단지 연결도로." loading="lazy"><figcaption>2023년 11월 15일 개통한 청라~북항배후단지 연결도로.</figcaption></figure>
+<p>배후단지 성과는 땅값만으로 정해지지 않는다. 김양욱 외(2020)는 부산항 신항 배후단지 67개 업체를 분석했다. 외국인 투자 규모가 평균 이상인 업체는 평균 미만 업체보다 투자자본에 비해 화물을 덜 만들었다(물동량 기준 자본생산성). 연구진은 자유무역지역법으로 임대료 감면을 받는 업체들의 화물·고용 창출이 부족하다고 해석했다.</p>
+<h2>제언 — 공공 투자와 자유무역지역 지정, 실적 연동 임대료</h2>
+<p>첫째, 해양수산부는 인천신항 2-1단계 공공개발의 기반시설비를 국비로 지원하고, 인천항만공사는 조성 원가 회수가 아닌 정책 임대료로 공급하기를 제안한다. 부산신항 북측 2단계처럼 공공이 짓고 빌려주는 방식이다.</p>
+<p>둘째, 인천시와 해양수산부는 인천신항 배후단지의 자유무역지역 지정을 요청하고 뒷받침하기를 제안한다. 인천연구원은 신항 배후단지가 지정 요건을 모두 갖췄다고 분석했다. 다만 인천시가 신청해 운영한 내항 4부두 배후 자유무역지역은 지정 효과를 누리지 못해 2013년 일부 해제됐다고 연구원은 적었다.</p>
+<p>셋째, 인천시와 인천항만공사는 임대료 지원과 감면을 입주기업의 물동량·고용 실적에 잇고, 인천항만공사는 감사원이 통보한 무단 전대 시정조치를 하기를 제안한다. 인천연구원은 실적 평가에 따른 임대료 인센티브제를, 김양욱 외(2020)는 감면 기업의 화물·고용 창출을 끌어낼 제도 보완을 제언했다.</p>
+<p>넷째, 해양수산부는 다음 항만배후단지 종합계획에 항만별 임대료와 수도권 화물의 항만 선택, 내륙운송비를 함께 공개하기를 제안한다. 이 브리핑이 찾은 항만별 임대료 공식 비교는 2018년 기준이 마지막이다.</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>김운수(2019). 「인천항 항만배후단지 개발 및 운영에 대한 개선방안 연구」 요약보고서, 인천연구원. https://www.ii.re.kr/storage/report/BB0000014502.pdf</li><li>국토교통부·한국교통연구원(2025). 「2025년 국가교통조사 및 분석 — 해상화물 기종점통행량 보완갱신」. https://www.ktdb.go.kr/DATA/pblcte/20260512015836058.pdf</li><li>국토교통부(2026). 「2026년 적용 화물자동차 안전운임 일부개정 고시」, 국토교통부고시 제2026-402호, 2026년 8월 1일, 별첨 수출입 컨테이너 품목 기점별 운임(왕복). https://www.molit.go.kr/USR/I0204/m_45/dtl.jsp?idx=18923</li><li>해양수산부(2022). 「제4차(2023~2030) 항만배후단지 개발 종합계획」.</li><li>해양수산부(2021). 「인천신항, 국제물류 거점항으로 도약한다」 보도자료, 2021년 10월 25일, 항만투자협력과. https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=43527&amp;menuSeq=971&amp;bbsSeq=10</li><li>해양수산부(2020). 「부산신항 북&#x27;컨&#x27; 2단계 배후단지 조성사업 시행자로 부산항만공사 지정」 보도자료, 2020년 4월 16일, 항만개발과. https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=32118&amp;menuSeq=971&amp;bbsSeq=10</li><li>해양수산부(2024). 「인천신항 물류기업 유치를 위한 항만배후단지 94.3만㎡ 조성 완료」 보도자료, 2024년 1월 29일, 항만투자협력과. https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=55222&amp;menuSeq=971&amp;bbsSeq=10</li><li>해양수산부(2024). 「해양수산부, 인천신항 항만배후단지(1-1단계 3구역, 1-2단계) 개발사업 본격 추진」 보도자료, 2024년 11월 26일, 항만투자협력과. https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=59397&amp;menuSeq=971&amp;bbsSeq=10</li><li>해양수산부(2024). 「인천항·부산항 항만배후단지 일부, 공공과 민간 분야로 개발방식 구분·시행」 보도자료, 2024년 12월 26일, 항만정책과. https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=59712&amp;menuSeq=971&amp;bbsSeq=10</li><li>해양수산부(2026). 「(동정) 남재헌 해수부 차관, 인천신항 현장 점검」 보도자료, 2026년 8월 20일, 항만개발과. https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=68109&amp;menuSeq=971&amp;bbsSeq=10</li><li>해양수산부(2026). 「2025년 전국 항만, 물동량 15억 7,101만 톤 처리」 보도자료, 2026년 1월 29일, 항만물류산업과. https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=64735&amp;menuSeq=971&amp;bbsSeq=10</li><li>해양수산부(2026). 「2026년 3분기, 전국 무역항에서 4억 691만 톤의 물동량 처리」 보도자료, 2026년 10월 29일, 항만물류산업과. https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69154&amp;menuSeq=971&amp;bbsSeq=10</li><li>인천광역시(2024). 「인천시, 오는 5일 신항 배후단지 공공개발 위한 토론회 개최」 보도자료, 2024년 2월 2일, 섬해양정책과. https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000009226870</li><li>인천광역시(2023). 「인천시, 인천항 배후단지 입주기업 임대료 지원」 보도자료, 2023년 10월 13일, 물류정책과. https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000008533408</li><li>인천신항배후단지(주)(2026). 「감자결정」, 금융감독원 전자공시, 2026년 11월 26일. https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000534</li><li>인천신항배후단지(주)(2026). 「감사보고서(2025.12)」, 금융감독원 전자공시, 2026년 3월 31일. https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260331002755</li><li>감사원(2026). 「항만시설 이용 및 해운물류제도 국민불편 야기실태」 주요 결과 보도자료, 2026년 11월 17일, 국토·안전감사국. https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789546</li><li>인천경제정의실천시민연합(2024). 「인천신항 배후단지 &#x27;민간&#x27; 개발 중단하고, &#x27;자유무역지역&#x27; 지정 확대하라!」 성명, 2024년 12월 2일. https://ccej.or.kr/posts/latqqbX</li><li>김양욱·차재웅·김율성(2020). 「부산항 신항 배후단지 입주업체 특성별 생산성 비교연구」. 『한국항해항만학회지』 44(6), 509–516. https://doi.org/10.5394/KINPR.2020.44.6.509</li></ul><h4>[사진 출처]</h4><ul><li>[사진 1·4·5] 해양수산부 / 사진뉴스 「남재헌 해수부 차관, 인천신항 현장 점검」(2026.8.24)</li><li>[사진 2·6] 인천광역시 / 보도자료 첨부 사진 / 공공누리 출처표시</li><li>[사진 3] 해양수산부 / 사진뉴스 「황종우 해양수산부 장관, 인천 항만물류업계와 현장 소통」(2026.4.15)</li></ul></div>
+</div>
+<div class="af">
+<p class="ai">※ 이 기사는 인공지능기자 위민아이(Wemin_AI)와 협력해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="wsl01.html">[복합물류 브리핑] 서해선 연장 뒤 철도 접근성, 부천·시흥·인천 서부로 번졌다</a></li><li><a href="logi04.html">[인천항 복합물류④] 해운 탄소값 걸린 IMO 특별회기 12월 4일 재개 예정, 유럽은 2025년 배출량 70%만큼 배출권 거둬</a></li><li><a href="logi03.html">[인천항 복합물류③] 운송인은 하나인데 배상 잣대는 구간마다, 18년째 발효 못 한 로테르담 규칙</a></li><li><a href="logi02.html">[인천항 복합물류②] 인천항을 나서는 화물은 모두 트럭에 오른다</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#인천항</span><span>#인천신항</span><span>#항만배후단지</span><span>#배후단지임대료</span><span>#자유무역지역</span><span>#공공투자</span><span>#수도권물류</span><span>#내륙운송비</span><span>#인천항만공사</span><span>#복합물류브리핑</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p>
+</div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
+
