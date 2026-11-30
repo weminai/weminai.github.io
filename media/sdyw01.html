@@ -1,0 +1,119 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[옛 송도유원지①] 유원지 터 중고차 업체 1600여곳, 남항 무산 뒤 다시 못 정한 이전 부지 · AI경제저널</title>
+<meta name="description" content="인천해수청 내년 초 부지 확정 요청, 신항 배후단지 유력">
+<link rel="canonical" href="https://weminai.com/media/sdyw01.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[옛 송도유원지①] 유원지 터 중고차 업체 1600여곳, 남항 무산 뒤 다시 못 정한 이전 부지">
+<meta property="og:description" content="인천해수청 내년 초 부지 확정 요청, 신항 배후단지 유력">
+<meta property="og:url" content="https://news.weminai.com/media/sdyw01.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/sdyw01_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1>[옛 송도유원지①] 유원지 터 중고차 업체 1600여곳, 남항 무산 뒤 다시 못 정한 이전 부지</h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">인천경제</div>
+ <h1>[옛 송도유원지①] 유원지 터 중고차 업체 1600여곳, 남항 무산 뒤 다시 못 정한 이전 부지</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.11.30</span><span class="dt">업데이트 2026.11.30</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+  <div class="subs"><p>인천해수청 내년 초 부지 확정 요청, 신항 배후단지 유력</p><p>인천항 1분기 중고차 수출 31% 감소, 송영길 법안 상임위 상정</p></div>
+ <div class="body">
+<figure><img src="img/sdyw01_01.jpg" alt="옛 송도유원지 터를 빼곡히 메운 중고차. 물길 건너편은 송도국제도시 아파트 단지다." loading="lazy"><figcaption>옛 송도유원지 터를 빼곡히 메운 중고차. 물길 건너편은 송도국제도시 아파트 단지다.</figcaption></figure>
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 인천지방해양수산청이 지난 25일 제15차 인천 해양수산발전 고위정책협의회를 열었다고 인천일보가 전했다. 김용태 인천지방해양수산청장과 김성중 인천시 행정부시장, 박인서 인천항만공사 사장이 참석했다. 이날 다룬 안건 6건에 인천항 중고차 수출단지 조성 사업대상지 확정이 들었다.</p>
+<p>인천시와 관계기관은 옛 송도유원지 중고차 수출단지를 옮길 땅을 아직 정하지 않았다. 인천해수청 관계자가 인천일보에 전한 말은 이렇다. &quot;내년 초에는 부지를 확정하자고 요청했고, 시에서는 기존 TF를 가동해 최대한 함께 노력해보자고 답했다.&quot;</p>
+<p>인천일보는 인천신항 배후단지가 유력 후보지로 꼽혔지만 최종 결정에 이르지 못했다고 전했다. 입지 선정이 길어지면서 인천항만공사가 하던 관련 용역도 일시 중단됐다고 덧붙였다.</p>
+<p>이 연재는 유원지 터가 중고차 야적장이 된 까닭과 이 땅을 누가 언제 개발할지를 짚는다.</p>
+<h2>관광단지 4블록에서 2020년 일몰제까지</h2>
+<p>연수구가 2013년 4월 26일 낸 자료를 보면 인천시는 2008년 3월 31일 옥련동·동춘동 일원 90만7380㎡를 송도관광단지로 지정했다. 2011년 10월에는 조성계획을 승인했다.</p>
+<p>연수구는 땅 주인 인천도시관광이 유원지 자리인 4블록을 &quot;적자 보전을 위해&quot; 중고차 매매단지로 임대했다고 밝혔다. 2·3블록의 가설건축물·물건 적치 허가는 2012년 12월 31일 끝났다. 구는 그 뒤 이곳의 적치가 불법행위가 됐다고 밝혔다.</p>
+<p>연수구는 자료를 낸 그날 인천도시관광에 행정대집행 1차 계고서를 건넸다. 고남석 당시 구청장은 같은 날 주민 항의집회에 참석했다. 구는 업체가 옮기지 않으면 6월 강제철거하겠다고 예고했고, 인천시에는 대체부지를 요구했다.</p>
+<p>구는 불법 적치에는 별도 개발행위허가가 없어 구청장이 허가 취소나 공사 중지 명령을 내릴 수 없다며, 승인권자인 인천시의 행정조치를 요구했다.</p>
+<p>인천시가 민선8기 공약에서 송도 단지를 옮길 곳으로 잡은 땅은 남항 스마트 오토밸리였다. 시는 지난해 12월 이 사업이 무산됐다고 밝혔다.</p>
+<p>국토계획법 제48조는 도시계획시설 결정 고시일부터 20년이 지날 때까지 사업이 시행되지 않으면 그 결정이 효력을 잃는다고 정했다.</p>
+<p>인천투데이는 2020년 3월 6일 인천시가 이 일대 도시계획시설 계획을 다시 세운다고 전했다. 이 기사를 보면 그해 7월 일몰제로 해제될 땅은 사업 인가를 위한 행정절차가 한 번도 없었던 곳이었다.</p>
+<p>이건산업·개인의 땅과 불법 중고차단지로 쓰이는 개인·법인 땅이 여기에 들었다. 인천도시관광의 송도유원지, 인천도시공사의 송도석산, 부영그룹 땅은 실시계획인가를 받은 적이 있어 대상에서 빠졌다.</p>
+<h2>테마파크 부지 6개 항목 오염, 정화 기한 2027년 3월</h2>
+<p>부영그룹 땅 가운데 동춘동 911번지 일원은 부영주택의 송도테마파크 예정지다. 부영주택은 2015년 10월 옛 대우자동차판매 부지인 이 땅을 사들였다.</p>
+<p>2018년 한국환경수도연구원이 이 땅을 정밀조사했다. 석유계총탄화수소(TPH)·벤젠·납·비소·아연·불소 6개 항목이 토양오염우려기준을 넘었다.</p>
+<p>연수구는 2018년 12월 24일 1차 정화명령을 내렸다. 2차 명령의 이행 기간은 2021년 1월 5일부터 2023년 1월 4일까지였다. 3차는 2023년 1월 5일부터 2025년 1월 6일까지였다.</p>
+<p>부영주택이 낸 정화명령 취소 소송은 2021년 5월 31일 연수구 승소로 끝났다. 부영주택 법인과 대표자는 1차 명령 불이행으로 2024년 10월 25일 대법원에서 각각 벌금 1000만원을 확정받았다.</p>
+<p>부영주택은 3차 기한 직전인 2024년 12월 30일 불소 기준 완화를 근거로 기한 연장을 요청했다. 연수구는 받아들이지 않았다.</p>
+<p>연수구가 2025년 3월 12일 내린 4차 명령의 정화 기한은 2027년 3월 11일이다. 4차 명령은 환경부가 2024년 12월 12일 개정한 토양환경보전법 시행규칙의 불소 기준을 따랐다.</p>
+<p>연수구는 이 개정으로 정화할 흙의 양이 상당 부분 줄었다고 밝혔다. 시민사회단체에서는 특혜를 우려하는 목소리가 잇따라 나왔다고 구는 전했다.</p>
+<p>연수구는 지난 3월 5일 부영주택이 &quot;정화계획서조차 제출하지 않은 상태&quot;라고 밝혔다. 구는 지난해 국회에 발의된 토양환경보전법 개정안의 조속한 통과를 지원하겠다고 했다.</p>
+<p>구는 지원할 법안을 특정하지 않았다. 박찬대 당시 의원(현 인천시장) 등 10명이 지난해 4월 25일 낸 같은 법 개정안이 있다. 환경노동위원회는 지난해 7월 18일 이 안을 상정해 소위원회로 넘겼다. 정화명령을 이행하지 않으면 이행강제금을 매길 수 있게 하는 내용이다.</p>
+<h2>업체 1600여곳, 주택가로 옮겨 간 방치 차량</h2>
+<figure><img src="img/sdyw01_02.jpg" alt="지난 7월 7일 옛 송도유원지 중고차 수출단지 일대에서 열린 민·관·경 합동 캠페인. 이재호 연수구청장과 주민감시단 100여명, 연수경찰서, 구청 공무원이 참여했다." loading="lazy"><figcaption>지난 7월 7일 옛 송도유원지 중고차 수출단지 일대에서 열린 민·관·경 합동 캠페인. 이재호 연수구청장과 주민감시단 100여명, 연수경찰서, 구청 공무원이 참여했다.</figcaption></figure>
+<p>인천시는 지난 4월 21일 이 수출단지가 약 47만㎡에 1600여개 업체가 모인 &quot;국내 최대 수준의 중고차 수출 집적지&quot;라고 밝혔다.</p>
+<p>연수구는 2024년 4월 8일 차량특별사법경찰팀이 그 전달 옥련동 단지에서 무등록 해체업자를 적발했다고 밝혔다. 자동차를 무단으로 해체·절단해 리비아로 보내려던 업체다. 구는 무단 해체 때 흘러나온 폐유·폐수가 토양을 오염시킬 수 있다고 밝혔다.</p>
+<p>구는 2022년 말소(무판)차량 단속강화 계획을 세웠고 2023년 주민감시단을 꾸렸다. 감시단원은 번호판 없는 차량이 자주 나타나는 옥련1·2동과 동춘1동 주민이다. 지난해 10월 27일 캠페인에 나온 한 감시단원은 이렇게 말했다.</p>
+<p>&quot;이번 캠페인으로 중고 수출차량의 불법행위가 바로 사라지기는 어렵겠지만, 주민 안전을 위해 꾸준히 감시활동을 이어 나가겠다.&quot;</p>
+<p>연수구는 지난 7월 7일 능허대공원 인근 대로변의 상습 방치 차량은 줄었다고 밝혔다. 대신 일부 차량이 주택가와 이면도로, 공터로 옮겨 주차난과 보행안전 민원이 이어진다고 덧붙였다.</p>
+<p>구는 이면도로 방치차량의 강제처리 계도기간을 2개월에서 10일로 줄였다. 올해 하반기에는 견인보관소를 늘려 지정해 불법행위 차량을 빨리 견인하겠다고 밝혔다.</p>
+<p>이재호 연수구청장은 이날 입장문을 내 15년간 이어진 주민 피해를 들며 인천시와 인천항만공사에 이전 대책을 서둘러 달라고 요구했다. 이 구청장은 &quot;문제의 근본적인 해결을 위해 &#x27;중고차 수출단지 이전&#x27;은 반드시 필요하다&quot;고 말했다.</p>
+<h2>남항 오토밸리 3516억원 계획, 2년여 만의 해지 통보</h2>
+<p>스마트 오토밸리는 제물포구(옛 중구) 항동7가 남항 부지 39만8155㎡에 지으려던 중고차 수출단지다. 인천시 민선8기 공약 자료를 보면 시행자는 인천항만공사, 총사업비는 3516억원(예상)이다.</p>
+<p>민간사업자가 공사 땅을 빌려 개발·운영하는 방식이다. 시는 사업 목표에 &quot;지역민원 해소 및 송도유원지 일원 도시개발 발판 마련&quot;을 적었다. 송도 단지 이전 개시 시점은 2026년 하반기로 잡았다.</p>
+<p>이 자료를 보면 2016년 6~12월 자동차 물류클러스터 조성 연구용역이 반대민원을 불렀다. 연안동 주민 설득은 2019년 11월부터 2021년 11월까지 이어졌다.</p>
+<p>2021년 11월부터 2022년 5월 사이 1차 공모는 우선협상대상자와 협상이 깨지며 끝났다. 시 자료는 원자재 값이 뛰어 사업성이 나빠진 것을 결렬 사유로 적었다.</p>
+<p>인천항만공사는 2023년 5월 재공모로 카마존과 사업추진계약을 맺었다. 공사는 그해 12월 21일 카마존과 임대차계약도 맺었다고 밝혔다. 공사는 2024년 하반기 1단계 착공을 목표로 내걸었다.</p>
+<p>착공은 이뤄지지 않았다. 경기일보는 지난해 10월 22일 인천항만공사가 9월 4일 카마존 컨소시엄에 계약 해지를 통보했고, 카마존이 이어 계약 해지 무효 소송을 냈다고 전했다.</p>
+<p>인천시는 지난해 12월 1일 &quot;최근 수출 단지 조성 사업 무산&quot;을 들며 인천지방해양수산청·인천항만공사와 추진단(TF)을 꾸렸다고 밝혔다. 첫 회의는 11월 27일이었다. 시와 공사는 연구용역을 나눠 맡아 항만 배후부지 활용 전략 등을 담기로 했다.</p>
+<p>시는 같은 자료에서 인천항이 국내 중고차 수출 물량의 약 80%를 맡아 2024년 63만대를 내보냈다고 밝혔다.</p>
+<h2>중동 항로 운임 급등, 1분기 물동량 31% 감소</h2>
+<p>인천항만공사는 지난 5월 14일 호르무즈 해협 위험으로 중동 항로 운임이 뛰면서 국내 중고차 수출기업이 주력시장인 중동 수출에 큰 어려움을 겪고 있다고 밝혔다. 인천항의 올해 1분기 중고차 수출 물동량은 지난해 같은 기간보다 31% 줄었다.</p>
+<p>인천연구원 강동준 등 연구진 5명은 올해 「인천 중고자동차 수출산업 활성화 방안」 보고서를 냈다.</p>
+<p>연구진은 송도유원지 일대의 &quot;비정형 야적장 중심 운영&quot;이 교통 혼잡과 주거환경 침해 민원을 부른다고 진단했다. 차량 매집·검사·보관·통관·선적 기능이 흩어져 &quot;고비용·저효율 구조&quot;가 이어진다고도 분석했다.</p>
+<p>보고서는 인천의 과제가 &quot;새로운 수출단지 조성에 그치는 것이 아니라&quot; 기존 집적을 신뢰와 효율 중심의 고부가가치형 수출 거점으로 바꾸는 데 있다고 제시했다.</p>
+<p>인천시는 지난 10월 8일 「인천광역시 중고자동차 수출산업 육성 및 지원에 관한 조례」를 공포했다. 공포번호는 제7797호다.</p>
+<p>국회에서는 지난 6월 연수갑 보궐선거에서 당선된 송영길 의원 등 28명이 지난 7월 7일 「중고자동차 수출산업 진흥에 관한 법률안」을 냈다. 5년마다 기본계획을 세우고 중고자동차 수출지원특구를 지정하는 내용이다. 산업통상자원중소벤처기업위원회는 지난 11월 13일 이 법안을 상정해 소위원회로 넘겼다.</p>
+<p>인천일보는 민선9기 인천시가 &#x27;글로벌 AI 오토밸리&#x27;라는 이름으로 첨단 중고차 수출단지 조성을 공약했지만 대상지를 확정하지 못했다고 전했다. 지난 6월 임기를 마친 민선8기의 공약 자료는 송도 단지 이전 개시를 2026년 하반기로 잡았다. 같은 유원지 일대 부영 테마파크 부지의 정화 기한은 2027년 3월 11일이다.</p>
+<figure><img src="img/sdyw01_03.jpg" alt="[도표 1] 옛 송도유원지 중고차 수출단지 경과(2008~2027). 자료 인천시·연수구·인천항만공사·국민참여입법센터·인천투데이·경기일보·인천일보." loading="lazy"><figcaption>[도표 1] 옛 송도유원지 중고차 수출단지 경과(2008~2027). 자료 인천시·연수구·인천항만공사·국민참여입법센터·인천투데이·경기일보·인천일보.</figcaption></figure>
+<div class="refs"><h3>참고문헌</h3><ul><li>강동준·민규량·윤석진·이명화·문재철, 「인천 중고자동차 수출산업 활성화 방안」, 인천연구원 시정기획 연구보고서, 2026, <a href="https://www.ii.re.kr/base/board/read?boardManagementNo=14&amp;boardNo=18948&amp;menuLevel=2&amp;menuNo=76" target="_blank" rel="noopener">https://www.ii.re.kr/base/board/read?boardManagementNo=14&amp;boardNo=18948&amp;menuLevel=2&amp;menuNo=76</a></li><li>&quot;중고자동차 수출산업 진흥에 관한 법률안(송영길의원 등 28인)&quot;, 의안번호 2219808, 2026.7.7. 제안, 국민참여입법센터 국회입법현황, <a href="https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2219808/detailRP" target="_blank" rel="noopener">https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2219808/detailRP</a></li><li>&quot;인천광역시 중고자동차 수출산업 육성 및 지원에 관한 조례&quot;(자치법규 제7797호), 인천광역시, 2026.10.8. 공포, 인천시보 제2483호, <a href="https://www.incheon.go.kr/IC010303/3090391" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010303/3090391</a></li><li>&quot;토양환경보전법 일부개정법률안(박찬대의원 등 10인)&quot;, 의안번호 2210138, 2025.4.25. 제안, 국민참여입법센터 국회입법현황, <a href="https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2210138/detailRP" target="_blank" rel="noopener">https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2210138/detailRP</a></li><li>&quot;27-3. 인천항 스마트 오토밸리 조성(송도 중고차 수출단지 이전)&quot;, 인천광역시 민선8기 공약 자료, <a href="https://www.incheon.go.kr/humanframe/theme/mayor_8/data/elect/27-3.%20인천항%20스마트%20오토밸리%20조성(송도%20중고차%20수출단지%20이전).pdf" target="_blank" rel="noopener">https://www.incheon.go.kr/humanframe/theme/mayor_8/data/elect/27-3.%20인천항%20스마트%20오토밸리%20조성(송도%20중고차%20수출단지%20이전).pdf</a></li><li>&quot;인천항 스마트 오토밸리 조성사업, 내년 본격 추진&quot;, 인천항만공사 누리집 언론소통 PRESS RELEASE, 2023.12.21., <a href="https://www.icpa.or.kr/article/list.do" target="_blank" rel="noopener">https://www.icpa.or.kr/article/list.do</a> (언론소통&gt;PRESS ROOM&gt;PRESS RELEASE, 제목 검색)</li><li>&quot;인천항만공사, 인천항 중고차 수출 중동 대체시장 발굴 세미나 개최&quot;, 인천항만공사 누리집 언론소통 PRESS RELEASE, 2026.5.14., <a href="https://www.icpa.or.kr/article/list.do" target="_blank" rel="noopener">https://www.icpa.or.kr/article/list.do</a> (언론소통&gt;PRESS ROOM&gt;PRESS RELEASE, 제목 검색)</li><li>&quot;인천 중고차 수출 활성화, &#x27;협력 TF&#x27;로 새 돌파구 찾는다&quot;, 인천광역시 산업정책과, 2025.12.1., <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000013643838" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000013643838</a></li><li>&quot;인천시, 중고차 수출단지 현장점검…수출산업 활성화 방안 모색&quot;, 인천광역시 산업창업정책과, 2026.4.21., <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014584049" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014584049</a></li><li>&quot;연수구, 송도관광단지 불법 개발행위에 대한 강력대응 의지표명&quot;, 인천 연수구, 2013.4.26., <a href="https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=10472" target="_blank" rel="noopener">https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=10472</a></li><li>&quot;연수구, 2차 오염토양 정화명령&#x27; 불이행 ㈜부영주택 고발&quot;, 인천 연수구, 2023.1.5., <a href="https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=24512" target="_blank" rel="noopener">https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=24512</a></li><li>&quot;연수구, 중고차 무단해체 수출업자 적발 수사 의뢰&quot;, 인천 연수구, 2024.4.8., <a href="https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=26205" target="_blank" rel="noopener">https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=26205</a></li><li>&quot;연수구, 오염 토양정화 미이행 &#x27;부영주택&#x27; 경찰에 고발&quot;, 인천 연수구, 2025.1.7., <a href="https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=27229" target="_blank" rel="noopener">https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=27229</a></li><li>&quot;연수구, ㈜부영주택에 오염토양 정화 조치 4차 명령&quot;, 인천 연수구, 2025.3.14., <a href="https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=27433" target="_blank" rel="noopener">https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=27433</a></li><li>&quot;연수구 옥련1동, 관내 수출 중고차 불법행위 근절 캠페인&quot;, 인천 연수구, 2025.10.28., <a href="https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=28311" target="_blank" rel="noopener">https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=28311</a></li><li>&quot;7년째 묵묵부답 부영…연수구, 고강도 대응책 모색&quot;, 인천 연수구, 2026.3.5., <a href="https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=28750" target="_blank" rel="noopener">https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=28750</a></li><li>&quot;연수구, 중고차 수출단지 &#x27;민·관·경 합동 단속 및 캠페인&#x27; 실시&quot;, 인천 연수구, 2026.7.7., <a href="https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=29233" target="_blank" rel="noopener">https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=29233</a></li><li>&quot;인천시, 20년 묵은 &#x27;송도유원지&#x27; 개발계획 다시 짠다&quot;, 인천투데이(김갑봉 기자), 2020.3.6., <a href="https://www.incheontoday.com/news/articleView.html?idxno=121245" target="_blank" rel="noopener">https://www.incheontoday.com/news/articleView.html?idxno=121245</a></li><li>&quot;사업방식 재구상 원점 재검토... 인천 스마트 오토밸리 사업 &#x27;장기화&#x27;&quot;, 경기일보, 2025.10.22., <a href="https://www.kyeonggi.com/article/20251021580373" target="_blank" rel="noopener">https://www.kyeonggi.com/article/20251021580373</a></li><li>&quot;부지 못 정한 인천 중고차 수출단지…관계 기관 해법 찾기&quot;, 인천일보, 2026.11.25., <a href="https://www.incheonilbo.com/news/articleView.html?idxno=1337850" target="_blank" rel="noopener">https://www.incheonilbo.com/news/articleView.html?idxno=1337850</a></li></ul><h4>[사진 출처]</h4><ul><li>[사진 1] 문경숙 제공</li><li>[사진 2] 인천 연수구 제공(2026.7.7. 보도자료 「연수구, 중고차 수출단지 &#x27;민·관·경 합동 단속 및 캠페인&#x27; 실시」 붙임)</li></ul></div>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 인공지능기자 위민아이(Wemin_AI)와 협력해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="ucexp01.html">인천항 끌던 중고차, 올해 수출 중량 26.7% 감소</a></li><li><a href="sdtp01.html">부영 새 제안 거절한 인천시, 종전 인가대로 추진</a></li><li><a href="ucar01.html">국산 중고차 원산지증명 차대번호로 간소화, 내년 4월 UAE행부터</a></li><li><a href="ipa01.html">박인서 인천항만공사 사장 취임…&quot;미해결 현안 푸는 해결사 되겠다&quot;</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#옛송도유원지</span><span>#중고차수출단지</span><span>#스마트오토밸리</span><span>#인천항만공사</span><span>#연수구</span><span>#부영주택</span><span>#토양오염정화</span><span>#송도테마파크</span><span>#중고자동차수출산업진흥법</span><span>#인천항</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p>
+</div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
+
