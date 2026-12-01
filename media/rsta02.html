@@ -1,0 +1,96 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>철도 전력 재생에너지 구매, 시장 기준 배출과 추가성 쟁점 · AI경제저널</title>
+<meta name="description" content="유럽 철도 효율 보정 3%, 시장 기준 감축 2220만t">
+<link rel="canonical" href="https://weminai.com/media/rsta02.html">
+<meta property="og:type" content="article"><meta property="og:title" content="철도 전력 재생에너지 구매, 시장 기준 배출과 추가성 쟁점">
+<meta property="og:description" content="유럽 철도 효율 보정 3%, 시장 기준 감축 2220만t">
+<meta property="og:url" content="https://news.weminai.com/media/rsta02.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/rsta02_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">철도</div>
+ <h1>철도 전력 재생에너지 구매, 시장 기준 배출과 추가성 쟁점</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.01</span><span class="dt">업데이트 2026.12.01 17:15</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>유럽 철도 효율 보정 3%, 시장 기준 감축 2220만t</p><p>국내 기업 재생에너지 조달 98% 녹색프리미엄</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 한국철도공사(코레일)는 지난달 6일 국내 전기철도가 만드는 회생전력이 연간 약 1185GWh라고 밝혔다.</p>
+<p>32만 가구가 1년 동안 쓰는 전력량이다.</p>
+<p>회생전력은 열차가 제동할 때 운동에너지를 바꿔 얻는 전기다. 코레일은 국회 입법박람회에서 이 전기를 직접 거래할 법적 근거가 필요하다고 알렸다.</p>
+<p>코레일은 국내 공기업 가운데 전기를 가장 많이 쓴다. 지난해 12월 내놓은 절감 대책에는 회생전력을 다시 쓰는 기술 확대가 들어 있다.</p>
+<p>국제 학술지 논문 셋과 국내 학술지 논문 하나가 같은 물음을 다뤘다. 기업이 사들인 재생에너지 전력을 배출 장부에 어떻게 넣느냐다.</p>
+<figure><img src="img/rsta02_01.jpg" alt="11월 5~6일 국회 중앙잔디광장 「2026 국회 입법박람회」 철도 회생전력 공동 부스에서 관람객들이 설명 화면을 보고 있다. 한국철도공사와 서울·인천·부산교통공사가 함께 차렸다." loading="lazy"><figcaption>11월 5~6일 국회 중앙잔디광장 「2026 국회 입법박람회」 철도 회생전력 공동 부스에서 관람객들이 설명 화면을 보고 있다. 한국철도공사와 서울·인천·부산교통공사가 함께 차렸다.</figcaption></figure>
+<h2>유럽 철도 14곳 효율 보정 3% 안팎</h2>
+<p>벵가(A. Benga) 등 연구진은 유럽 철도운영사 14곳을 분석했다. 논문은 2025년 5월호 『환경·개발·지속가능성』(Environment, Development and Sustainability)에 실렸다. 자료는 국제철도연맹(UIC)이 제공한 2017~2020년 56개 관측치다.</p>
+<p>연구진은 배출을 두 기준으로 쟀다. 지역 기준은 전력망 평균 배출계수를, 시장 기준은 회사가 계약한 발전원 배출계수를 쓴다.</p>
+<p>두 기준으로 잰 효율의 상관계수는 전체 0.93, 여객 0.99, 화물 0.92였다. 2017~2020년을 통틀어 시장 기준 효율은 지역 기준보다 전체 3.034% 높았다. 여객은 0.22% 높았고 화물은 1.63% 낮았다.</p>
+<p>연구진은 이 보정 폭을 미미하다고 적었다. 전체 지수의 보정 폭은 시간이 갈수록 줄었다고 보고했다.</p>
+<p>연구진은 철도회사가 쓸 노력 수단으로 재생에너지 인증서와 장기 전력계약을 들었다. 저배출 공급자를 고르는 길도 제시했다. 시장 기준과 지역 기준 배출을 함께 평가에 넣으라고도 했다.</p>
+<h2>인증서 구매와 새 발전 사이</h2>
+<p>브랜더(M. Brander) 등은 2018년 『에너지 정책』(Energy Policy)에 논문을 실었다. 세계 대형 상장기업 2000곳이 담긴 자료를 따졌다. 시장 기준으로 배출을 줄였다고 보고한 곳은 97곳, 감축분은 연 2220만tCO2e였다.</p>
+<p>연구진은 이 감축분이 2015년 세계 재생에너지 발전량의 약 1% 수준이라고 계산했다. 인증서 수요가 새 발전을 조금이라도 늘리려면 백 배쯤 커져야 한다고 분석했다.</p>
+<p>연구진은 기업 배출을 지역 기준 하나로 보고하라고 권했다. 장기 전력구매계약처럼 새 발전을 일으킨 행동은 따로 보고하라고 했다.</p>
+<p>멀더(M. Mulder)·조머르(S. Zomer)는 2016년 같은 학술지에 네덜란드 전력시장을 분석해 실었다. 2014년 판매 전력의 34%가 재생에너지로 표시됐다. 그 69%는 노르웨이 등에서 들여온 원산지 보증에 기댔다.</p>
+<p>네덜란드 안 재생에너지 발전은 공급의 10% 안팎이었다.</p>
+<h2>녹색프리미엄 kWh당 10.9원, 추가성 쟁점</h2>
+<p>녹색프리미엄은 한국전력이 파는 재생에너지 전력에 기업이 웃돈을 내는 제도다. 고려대 양원창·이재승 연구진은 2022년 『신재생에너지』 논문에서 이 제도를 분석했다.</p>
+<p>연구진이 2021년 말~2022년 초 자료로 추산한 kWh당 이행비용은 녹색프리미엄 10.9원이었다. 재생에너지 공급인증서(REC)는 23.6원, 태양광 전력구매계약은 58.9~68.9원이었다.</p>
+<p>연구진은 녹색프리미엄이 추가성이 없어 탄소 감축으로 인정되지 않는다고 적었다.</p>
+<p>추가성은 구매가 없었으면 생기지 않았을 새 발전을 뜻한다. 연구진은 녹색프리미엄 기금을 재생에너지 공급에 써 이 빈자리를 보완하는 구조라고 설명했다.</p>
+<p>기후솔루션은 2025년 2월 보고서를 냈다. 2024년 국내 기업 재생에너지 사용량의 98%가 녹색프리미엄이었다. 2021~2023년 기금 1508억원 가운데 발전사업에 직접 들어간 돈은 약 40억원이었다.</p>
+<p>기후솔루션은 온실가스 프로토콜 스코프 2 품질기준 여덟과 녹색프리미엄을 견줬다. 표에는 ○ 하나, △ 둘, X 넷, 해당 없음 하나로 매겼다.</p>
+<h2>스코프 2 개정 논의와 코레일 법안 둘</h2>
+<p>온실가스 프로토콜은 시장 기준 방식 개정을 논의하고 있다. 2026년 10월 현황 문서를 보면 의견수렴안은 인증서를 시간 단위 전력 소비에 맞추게 했다. 전력을 쓰는 지역 전력망과 이어진 인증서만 인정하는 조건도 붙였다.</p>
+<p>통합 의견수렴은 2027년 2분기로 잡혀 있다. 국제표준화기구(ISO)와 함께 내는 기업 기준은 2028년 4분기 발간 예정이다.</p>
+<p>코레일은 2034년까지 연간 전력사용량 300GWh를 줄이는 목표를 세웠다. 이를 이루면 탄소배출은 연간 13만여톤, 전기요금은 730억원 이상 준다고 추정했다.</p>
+<p>코레일이 입법박람회에서 소개한 개정안은 둘이다. 하나는 「전기사업법」에 회생전력 직접 거래 근거를 두는 안이다. 다른 하나는 회수·저장·활용 설비를 「에너지이용 합리화법」 정책 지원 대상에 넣는 안이다. 코레일은 두 안이 지난해 11월과 올해 2월 발의돼 국회 소위원회에 계류 중이라고 밝혔다.</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>Benga, A., Zeneli (Foto), G., Delgado-Rodríguez, M. J., de Lucas Santos, S., 「Company efforts and environmental efficiency: evidence from European railways considering market-based emissions」, 『Environment, Development and Sustainability』 27(5), Springer, 2025년 5월, 9977-10012, <a href="https://doi.org/10.1007/s10668-023-04295-6" target="_blank" rel="noopener">https://doi.org/10.1007/s10668-023-04295-6</a></li><li>Brander, M., Gillenwater, M., Ascui, F., 「Creative accounting: A critical perspective on the market-based method for reporting purchased electricity (scope 2) emissions」, 『Energy Policy』 112, Elsevier, 2018년, 29-33, <a href="https://doi.org/10.1016/j.enpol.2017.09.051" target="_blank" rel="noopener">https://doi.org/10.1016/j.enpol.2017.09.051</a></li><li>Mulder, M., Zomer, S. P. E., 「Contribution of green labels in electricity retail markets to fostering renewable energy」, 『Energy Policy』 99, Elsevier, 2016년, 100-109, <a href="https://doi.org/10.1016/j.enpol.2016.09.040" target="_blank" rel="noopener">https://doi.org/10.1016/j.enpol.2016.09.040</a></li><li>양원창·이재승, 「한국 RE100 제도에서 녹색프리미엄의 특성 및 한계」, 『신재생에너지』 18(3), 한국신재생에너지학회, 2022년 9월, 43-59, <a href="https://doi.org/10.7849/ksnre.2022.0028" target="_blank" rel="noopener">https://doi.org/10.7849/ksnre.2022.0028</a></li><li>&quot;녹색프리미엄은 GHG 프로토콜 기준에 부합할까&quot;, 기후솔루션, 2025년 2월, <a href="https://forourclimate.org/ko/research/564" target="_blank" rel="noopener">https://forourclimate.org/ko/research/564</a></li><li>&quot;Scope 2 Market-based Method Update: From 2025-2026 Public Consultation to Current Status&quot;, Greenhouse Gas Protocol, 2026년 10월, <a href="https://ghgprotocol.org/sites/default/files/2026-10/S2-Market-Based-Method-Update-20261006.pdf" target="_blank" rel="noopener">https://ghgprotocol.org/sites/default/files/2026-10/S2-Market-Based-Method-Update-20261006.pdf</a></li><li>&quot;코레일, 차량에너지 절감과 탄소중립 두마리 토끼 잡는다&quot;, 한국철도공사, 2025년 12월 11일, <a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=25890" target="_blank" rel="noopener">https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=25890</a></li><li>&quot;「열차가 만든 전기, 제대로 쓰려면?」 코레일, 국회서 해법 제안&quot;, 한국철도공사, 2026년 11월 6일, <a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27509" target="_blank" rel="noopener">https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27509</a></li></ul><h4>[사진 출처]</h4><ul><li>[사진 1] 한국철도공사 보도자료 「「열차가 만든 전기, 제대로 쓰려면?」 코레일, 국회서 해법 제안」(2026년 11월 6일) 붙임 사진, 공공누리 제4유형, <a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27509" target="_blank" rel="noopener">https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27509</a></li></ul></div>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="hsr06.html">고속철도 통합 60일, 늘어난 승객 절반 넘게 수서축</a></li><li><a href="rsafe01.html">철도사고 3년 새 절반, 탈선은 5년간 열차사고의 79%</a></li><li><a href="hsr05.html">[철도] 고속철도 승객, 운행보다 요금에 더 움직인다…승용차는 잘 안 옮겨</a></li><li><a href="bus03.html">중국 281개 도시의 지하철망 확장과 버스 승객 감소</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#철도전력</span><span>#재생에너지</span><span>#녹색프리미엄</span><span>#RE100</span><span>#시장기준배출</span><span>#회생전력</span><span>#코레일</span><span>#스코프2</span><span>#추가성</span><span>#국제논문해설</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 임시00155(인천광역시) · 등록일 2026년 11월 10일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
