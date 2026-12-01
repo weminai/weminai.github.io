@@ -1,0 +1,99 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>요금 낮춘 대중교통권의 효과, 독일 9유로 티켓 연구와 국내 확대 · AI경제저널</title>
+<meta name="description" content="독일 열차 통행 34% 증가, 지연 비율 4%포인트 상승">
+<link rel="canonical" href="https://weminai.com/media/rsta03.html">
+<meta property="og:type" content="article"><meta property="og:title" content="요금 낮춘 대중교통권의 효과, 독일 9유로 티켓 연구와 국내 확대">
+<meta property="og:description" content="독일 열차 통행 34% 증가, 지연 비율 4%포인트 상승">
+<meta property="og:url" content="https://news.weminai.com/media/rsta03.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/rsta03_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">철도</div>
+ <h1>요금 낮춘 대중교통권의 효과, 독일 9유로 티켓 연구와 국내 확대</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.01</span><span class="dt">업데이트 2026.12.01 17:17</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>독일 열차 통행 34% 증가, 지연 비율 4%포인트 상승</p><p>모두의카드 12월 청소년 확대, 반값 열차 48곳</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 국토교통부 대도시권광역교통위원회(대광위)는 12월 1일부터 만 13~18세 청소년도 모두의카드로 대중교통비를 환급받는다고 지난달 25일 밝혔다.</p>
+<p>청소년 정률형은 대중교통비의 20%를, 정액형은 한 달 6만2000원(수도권 일반형)을 넘는 금액을 돌려준다. 대광위는 청소년을 포함한 가계의 교통비 부담이 20% 이상 줄 것으로 기대했다.</p>
+<p>청소년용 카드는 12월 카드사 12곳이 발급한다. 이 가운데 2곳은 18세 청소년에게만 발급한다.</p>
+<p>한국철도공사(코레일)는 지난달 5일 6개 군과 「지역사랑 철도여행」 협약을 맺었다. 지역사랑 철도여행은 인구감소지역으로 가는 열차 운임을 50% 깎아 준다. 관광지 혜택도 묶었다.</p>
+<p>협약 지역은 12월부터 42곳에서 48곳으로 늘어난다. 2024년 8월 시작 뒤 10월까지 누적 이용객은 54만명이다.</p>
+<p>독일 9유로 티켓과 도이칠란트티켓은 정액 무제한권이고, 모두의카드는 쓴 돈의 일부를 돌려주는 환급형이다. 국제 학술지 논문 셋과 국내 학술지 논문 하나가 요금을 낮춘 대중교통권이 이용과 혼잡, 대기질, 지역경제에 남긴 변화를 다뤘다.</p>
+<figure><img src="img/rsta03_01.jpg" alt="한국철도공사와 평창·고창·순창·영암·완도·하동 6개 군 관계자들이 지난달 5일 대전사옥에서 「지역사랑 철도여행 관광 활성화」 업무협약을 맺고 협약서를 들어 보이고 있다." loading="lazy"><figcaption>한국철도공사와 평창·고창·순창·영암·완도·하동 6개 군 관계자들이 지난달 5일 대전사옥에서 「지역사랑 철도여행 관광 활성화」 업무협약을 맺고 협약서를 들어 보이고 있다.</figcaption></figure>
+<h2>9유로 티켓, 열차 통행 34% 증가</h2>
+<p>리벤슈타이너(M. Liebensteiner) 등 연구진은 2026년 『공공경제학저널』(Journal of Public Economics)에 논문을 실었다. 대상은 2022년 6~8월 독일 지역 대중교통을 월 9유로에 타게 한 「9유로 티켓」이다.</p>
+<p>연구진은 이동통신 통행 자료와 도로 측정소 2095곳 교통량, 열차 도착 기록 2525만여건을 썼다. 2019년과 2022년을 견주는 이중차분법으로 효과를 쟀다.</p>
+<p>열차 통행은 약 34% 늘었다. 승용차 통행은 약 5% 줄었고 측정소 교통량은 약 1.4% 줄었다.</p>
+<p>늘어난 열차 이용은 주로 여가 통행이었다고 연구진은 분석했다. 승용차 감소 폭은 크지 않았고, 일부는 여가 통행이 열차로 옮겨 간 결과라고 덧붙였다.</p>
+<h2>장거리열차까지 번진 지연</h2>
+<p>연구진은 9유로 티켓이 6분 이상 늦은 열차 비율을 약 4%포인트 끌어올렸다고 추정했다. 티켓이 없었다면 이 비율은 약 14%였을 것으로 연구진은 봤다. 이와 견주면 지연 열차 비율이 30% 늘었다. 지역열차는 3.73%포인트, 티켓 대상이 아닌 장거리열차는 5%포인트 올랐다.</p>
+<p>열차 한 대당 평균 지연 시간도 약 19% 늘었다. 연구진은 망 혼잡이 커지면서 장거리열차까지 영향을 받았을 수 있다고 봤다.</p>
+<p>연구진이 추산한 열차 통행의 가격탄력성은 −0.38이다. 정부 순지출 1유로당 사회적 가치는 약 1.6유로로 계산했다. 탄소 감축에 든 정부 비용은 이산화탄소환산 톤당 약 6140유로로 추정했다.</p>
+<p>연구진은 이 정책이 생활비 지원 성격이 컸고 배출 감축 효과는 제한적이었다고 평가했다.</p>
+<h2>대기오염 8% 넘는 감소와 방문 26% 증가</h2>
+<p>골(N. Gohl)·슈라우트(P. Schrauth)는 2024년 『도시경제학저널』(Journal of Urban Economics)에 논문을 실었다. 같은 9유로 티켓을 대기질로 따졌다.</p>
+<p>이 티켓이 대기오염 지수를 8% 넘게 낮췄고, 정책이 끝나자 지수가 다시 올랐다고 보고했다.</p>
+<p>랴오(Y. Liao) 등은 2025년 『교통연구 A』(Transportation Research Part A)에 후속 정책 분석을 실었다. 골·슈라우트도 공저자로 참여했다. 대상은 2023년 5월 도입한 월 49유로 「도이칠란트티켓」이다.</p>
+<p>연구진은 기기 1110만여대의 위치기록 117억건을 썼다. 도입 첫 달 방문 수는 26.2%, 이동거리는 11.8% 늘었다. 주말 효과가 평일보다 컸다.</p>
+<p>주변 역이 많은 지역일수록 방문이 더 늘었다. 외국인과 임대료가 낮은 지역에 사는 사람이 많이 찾는 곳에서 증가 폭이 컸다.</p>
+<p>연구진은 혜택을 넓히려면 대중교통망의 범위와 연결성이 핵심이라고 밝혔다. 도시 밖에서도 요금 보조가 승용차 의존을 줄이는 수단이 될 수 있다고 제안했다.</p>
+<p>다만 자료가 이동수단을 구분하지 못한다는 한계를 연구진은 적었다.</p>
+<h2>기후동행카드, 역 유형마다 다른 상권 효과</h2>
+<p>고려대 김정민·김영호 연구진은 2025년 『한국지도학회지』에 서울 기후동행카드 연구를 실었다. 기후동행카드는 2024년 1월 27일 첫선을 보인 월 정액 무제한권이다.</p>
+<p>연구진은 2023~2024년 분기 자료로 역에서 걸어서 400m 안 상권을 분석했다. 구조방정식 경로분석과 K-평균 군집분석을 썼다.</p>
+<p>도입 뒤 역 평균 하루 승하차 인원은 1278명 늘었다. 연구진은 분기 평균 상권 매출이 ㎡당 113원, 점포당 3만1662원 늘었다고 추정했다.</p>
+<p>효과는 역 유형마다 달랐다. 환승이 많은 경유중심형 역은 상권 매출 변화가 유의하지 않았다. 매출 증가는 상업중심형과 주거중심형 역세권에서만 나타났다고 연구진은 보고했다.</p>
+<p>연구진은 소비활동이 활발한 상업중심형에서 효과가 가장 컸다고 해석했다.</p>
+<p>연구진은 카드가 승하차 증가를 거쳐서만 매출에 영향을 줬다고 분석했다. 경기도도 「The경기패스」를 시행해 비교 지역을 정하기 어려웠다고 한계를 밝혔다.</p>
+<p>코레일은 12월부터 6개 군과 새 「지역사랑 철도여행」 상품을 내놓는다. 대광위는 내년 2월부터 청소년·청년·외국인 특화 카드 상품 3종도 더한다고 밝혔다.</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>Liebensteiner, M., Losert, J., Necker, S., Neumeier, F., Paetzold, J., Wichert, S., 「Almost fare free: Impact of a cheap public transport ticket on mobility patterns and train delays」, 『Journal of Public Economics』 258, Elsevier, 2026년, 105655, <a href="https://doi.org/10.1016/j.jpubeco.2026.105655" target="_blank" rel="noopener">https://doi.org/10.1016/j.jpubeco.2026.105655</a></li><li>Gohl, N., Schrauth, P., 「JUE insight: Ticket to paradise? The effect of a public transport subsidy on air quality」, 『Journal of Urban Economics』 142, Elsevier, 2024년, 103643, <a href="https://doi.org/10.1016/j.jue.2024.103643" target="_blank" rel="noopener">https://doi.org/10.1016/j.jue.2024.103643</a></li><li>Liao, Y., Torbjörnsson, C., Gil, J., Pereira, R. H. M., Yeh, S., Gohl, N., Schrauth, P., Alessandretti, L., 「Uncovering the social and spatial effects of fare cuts on public transport with mobile geolocation data」, 『Transportation Research Part A: Policy and Practice』 200, Elsevier, 2025년, 104647, <a href="https://doi.org/10.1016/j.tra.2025.104647" target="_blank" rel="noopener">https://doi.org/10.1016/j.tra.2025.104647</a></li><li>김정민·김영호, 「서울시 기후동행카드 정책 도입이 역세권 상권매출액에 미치는 영향 분석」, 『한국지도학회지』 25(2), 한국지도학회, 2025년, 51-70, <a href="https://doi.org/10.16879/jkca.2025.25.2.051" target="_blank" rel="noopener">https://doi.org/10.16879/jkca.2025.25.2.051</a></li><li>&quot;12월부터 13~18세 청소년도 모두의카드 이용 가능&quot;, 국토교통부, 2026년 11월 25일, <a href="https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&amp;id=95092643" target="_blank" rel="noopener">https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&amp;id=95092643</a></li><li>&quot;코레일 「12월부터 &#x27;반값 열차&#x27; 할인 지역 6곳 늘어난다」&quot;, 한국철도공사, 2026년 11월 5일, <a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27502" target="_blank" rel="noopener">https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27502</a></li></ul><h4>[사진 출처]</h4><ul><li>[사진 1] 한국철도공사 보도자료 「코레일 &quot;12월부터 '반값 열차' 할인 지역 6곳 늘어난다&quot;」(2026년 11월 5일) 붙임 사진, <a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27502" target="_blank" rel="noopener">https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27502</a></li></ul></div>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="rsta02.html">철도 전력 재생에너지 구매, 시장 기준 배출과 추가성 쟁점</a></li><li><a href="rsta01.html">고속철도역 자리와 역세권 경제, 국내외 연구 네 편</a></li><li><a href="hsr05.html">[철도] 고속철도 승객, 운행보다 요금에 더 움직인다…승용차는 잘 안 옮겨</a></li><li><a href="bus03.html">중국 281개 도시의 지하철망 확장과 버스 승객 감소</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#9유로티켓</span><span>#도이칠란트티켓</span><span>#모두의카드</span><span>#기후동행카드</span><span>#지역사랑철도여행</span><span>#요금보조</span><span>#열차지연</span><span>#역세권상권</span><span>#코레일</span><span>#국제논문해설</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 임시00155(인천광역시) · 등록일 2026년 11월 10일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
