@@ -1,0 +1,102 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[성장과 불평등①] 1~3분기 성장 3.6%, 가구 실질 노동소득 1.1% 감소 · AI경제저널</title>
+<meta name="description" content="2분기 격차 5.8%포인트, 27개 분기 중 둘째 / 상반기 총영업잉여 39.7%, 피용자보수 7.5% 증가">
+<link rel="canonical" href="https://weminai.com/media/ineq01.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[성장과 불평등①] 1~3분기 성장 3.6%, 가구 실질 노동소득 1.1% 감소">
+<meta property="og:description" content="2분기 격차 5.8%포인트, 27개 분기 중 둘째 / 상반기 총영업잉여 39.7%, 피용자보수 7.5% 증가">
+<meta property="og:url" content="https://news.weminai.com/media/ineq01.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/ineq01_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">경제</div>
+ <h1>[성장과 불평등①] 1~3분기 성장 3.6%, 가구 실질 노동소득 1.1% 감소</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.01</span><span class="dt">업데이트 2026.12.01 17:39</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+    <div class="subs"><p>2분기 격차 5.8%포인트, 27개 분기 중 둘째</p><p>상반기 총영업잉여 39.7%, 피용자보수 7.5% 증가</p></div>
+ <div class="body"><p><span class="dl">AI경제저널=김갑봉 기자 |</span> 2026년 1분기와 2분기 한국 경제는 1년 전보다 3.8%, 3.7% 성장했고 가구당 실질 노동소득은 줄었다. 「성장과 불평등」 첫 편은 한국은행 국민계정과 국가데이터처 가계동향조사를 2019년부터 분기마다 맞대어 그 간격을 사실로 짚는다.</p>
+<p>한국은행은 2026년 2분기 실질 국내총생산(GDP)이 1년 전보다 3.7% 늘었다고 밝혔다. 같은 분기 국가데이터처 가계동향조사에서 가구당 월평균 실질 노동소득(근로소득)은 268만7000원이다.</p>
+<p>이 금액은 1년 전 274만6000원보다 2.1% 적다(AI경제저널 계산). 성장률과 노동소득 증가율의 차이는 5.8%포인트다.</p>
+<p>1분기에는 GDP가 3.8% 늘고 노동소득이 1.7% 줄어 5.5%포인트 벌어졌다. 1~3분기를 묶으면 실질 GDP는 1년 전보다 3.6% 늘었다(AI경제저널 계산). 가구당 실질 노동소득은 1.1% 줄었다(AI경제저널 계산).</p>
+<p>3분기 격차는 2.8%포인트로 좁아졌다. 3분기 GDP 속보치는 3.4%, 가구당 실질 노동소득 증가율은 0.6%다(AI경제저널 계산).</p>
+<p>3분기 가구당 월평균 명목 근로소득은 1년 전보다 3.6% 늘었다. 재정경제부는 그 까닭으로 임금노동자 증가, 임금 상승, 추석 이동에 따른 상여금 지급을 꼽았다.</p>
+<h2>2026년 2분기 격차, 27개 분기 중 둘째</h2>
+<figure><img src="img/ineq01_01.jpg" alt="안형준 국가데이터처장(왼쪽)이 지난 11월 18일 서울 서초구의 소비자물가 조사 대상처를 찾아 의복수선료·세탁료 같은 개인서비스 품목을 점검하고 있다." loading="lazy"><figcaption>안형준 국가데이터처장(왼쪽)이 지난 11월 18일 서울 서초구의 소비자물가 조사 대상처를 찾아 의복수선료·세탁료 같은 개인서비스 품목을 점검하고 있다.</figcaption></figure>
+<p>AI경제저널은 2020년 1분기부터 2026년 3분기까지 27개 분기를 같은 방법으로 맞댔다. GDP 증가율은 한국은행이 공표한 원계열 전년동기비(소수 첫째 자리)다. 노동소득은 국가데이터처의 1인 이상 가구 실질 값이다.</p>
+<p>27개 분기 가운데 21개 분기에서 GDP 증가율이 노동소득 증가율보다 높다. 격차가 가장 큰 분기는 2024년 1분기다. GDP가 3.6% 늘 때 노동소득은 4.0% 줄어 7.6%포인트 벌어졌다.</p>
+<p>2026년 2분기 5.8%포인트는 그다음이다. 격차가 두 분기 연속 5%포인트를 넘은 때는 2026년 1·2분기뿐이다(AI경제저널 계산).</p>
+<p>이 비교의 노동소득은 가구당 값이다. 같은 기간 평균 가구원 수는 2.40명에서 2.16명으로 줄었다.</p>
+<figure><img src="img/ineq01_c1.png" alt="실질 GDP 증가율과 가구 실질 노동소득 증가율, 2020년 1분기~2026년 3분기(전년 같은 분기 대비, 2026년 3분기 GDP는 속보치). 자료 한국은행 경제통계시스템, 국가데이터처 가계동향조사. 노동소득 증가율은 AI경제저널 계산." loading="lazy"><figcaption>[도표 1] 실질 GDP 증가율과 가구 실질 노동소득 증가율, 2020년 1분기~2026년 3분기(전년 같은 분기 대비, 2026년 3분기 GDP는 속보치). 자료 한국은행 경제통계시스템, 국가데이터처 가계동향조사. 노동소득 증가율은 AI경제저널 계산.</figcaption></figure>
+<h2>가구원 1명당 노동소득 6년 새 14.2%</h2>
+<p>네 분기를 묶은 연간 값으로 견주면 흐름이 다르다. 실질 GDP는 2019년부터 2025년까지 12.2% 커졌다(AI경제저널 계산). 같은 기간 가구당 월평균 실질 노동소득은 276만5000원에서 286만원으로 3.5% 늘었다.</p>
+<p>가구는 작아졌다. 가계동향조사의 평균 가구원 수는 2019년 2.42명, 2025년 2.19명이다. 가구원 1명당 실질 노동소득은 114만4000원에서 130만6000원으로 14.2% 늘었다.</p>
+<p>같은 기간 인구로 나눈 1인당 실질 GDP 증가율은 12.4%다. 가구원 1명당 노동소득 증가율이 1인당 실질 GDP 증가율보다 1.8%포인트 높다(AI경제저널 계산).</p>
+<p>2026년 1~3분기까지 넓히면 순서가 바뀐다. 2019년 같은 기간과 견주면 1인당 실질 GDP는 17.2% 늘었다. 가구원 1명당 실질 노동소득은 14.0% 늘었다.</p>
+<p>1인당 실질 GDP 증가율이 3.2%포인트 높다(AI경제저널 계산). 2026년 3분기 GDP는 속보치다. 2026년 1~3분기를 1년 전 같은 기간과 견주면 가구원 1명당 실질 노동소득은 0.3%, 1인당 실질 GDP는 3.8% 늘었다(AI경제저널 계산).</p>
+<h2>표본 7200가구, 두 통계 소비성향 차</h2>
+<p>두 통계는 재는 방식이 다르다. 가계동향조사는 매월 약 7200가구를 표본으로 소득과 지출을 조사한다.</p>
+<p>전수민·주상영은 2019년 『경제발전연구』에 실은 논문에서 두 통계의 소비성향을 견줬다. 두 연구자가 잰 1990~2016년 평균 차이는 20%포인트 안팎이다.</p>
+<p>두 연구자는 12개 항목을 보정해 격차를 크게 줄였고, 변화 방향의 차이는 남는다고 밝혔다.</p>
+<p>2026년 2분기 국민계정의 실질 가계총처분가능소득은 1년 전보다 5.5% 늘었다(AI경제저널 계산). 가계동향조사의 가구당 실질 처분가능소득 증가율은 2.2%다(AI경제저널 계산). 앞의 증가율은 국민계정 가계 부문의 총액 기준이고, 뒤의 증가율은 가구당 평균 기준이다.</p>
+<h2>2026년 2분기 총영업잉여 48.2% 증가</h2>
+<p>한국은행은 2분기 명목 GDP가 1년 전보다 26.4%, 실질 국민총소득(GNI)이 15.6% 늘었다고 밝혔다. 실질 GNI는 전기보다 3.1% 늘어 전기 대비 실질 GDP 성장률 0.6%를 웃돌았다. 한국은행은 교역조건 개선에 따른 실질무역이익 확대를 그 까닭으로 들었다.</p>
+<p>2분기 명목 피용자보수는 330조8000억원으로 1년 전보다 8.1% 늘었다. 총영업잉여는 446조1000억원으로 48.2% 늘었다. 상반기를 묶으면 피용자보수는 7.5%, 총영업잉여는 39.7% 늘었다(AI경제저널 계산).</p>
+<p>연간 명목 값으로 2019년과 2025년을 견주면 피용자보수는 32.3%, 총영업잉여는 32.5% 늘었다(AI경제저널 계산).</p>
+<p>권세훈·주상영·한상범은 2019년 『경제발전연구』에 실은 논문에서 가계동향조사 2005~2015년 자료를 썼다. 세 연구자가 추정한 배당소득의 한계소비성향은 0.4 안팎이다.</p>
+<p>세 연구자는 기업 이익이 투자뿐 아니라 임금 증가와 배당으로도 충분히 환류되는 것이 바람직하다고 밝혔다. 이 연구에서 배당소득을 신고한 가구는 표본의 1%에 못 미친다.</p>
+<h2>인천 생산 27.6%, 처분가능소득 24.9%</h2>
+<p>인천도 생산과 가계 처분가능소득의 증가율이 다르다. 국가데이터처 지역소득을 보면 인천 1인당 지역내총생산은 2019년 3227만2000원(명목)이다. 2024년 잠정치는 4118만7000원으로 27.6% 늘었다.</p>
+<p>같은 기간 인천 1인당 가계총처분가능소득은 2151만7000원에서 2686만9000원으로 24.9% 늘었다.</p>
+<p>인천의 1인당 지역내총생산 대비 1인당 가계총처분가능소득 비율은 2019년 66.7%, 2024년 65.2%다. 나라 전체 비율은 56.5%에서 56.2%로 움직였다(AI경제저널 계산).</p>
+<p>한국은행은 12월 9일 2026년 3분기 국민소득(잠정)을 공표한다. 3분기 피용자보수와 총영업잉여가 이때 나온다.</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>전수민·주상영, 「국민계정과 가계조사 소비성향의 불일치 문제와 보정에 관한 연구」, 『경제발전연구』 제25권 제4호, 한국경제발전학회, 2019.12, 1~30쪽, https://doi.org/10.20464/kdea.2019.25.4.1</li><li>권세훈·주상영·한상범, 「기업 소득의 환류와 가계 소비에 관한 연구」, 『경제발전연구』 제25권 제1호, 한국경제발전학회, 2019.03, 33~53쪽, https://doi.org/10.20464/kdea.2019.25.1.2</li><li>&quot;2026년 2/4분기 국민소득(잠정)&quot;, 한국은행(KDI 경제교육·정보센터 수록본), 2026.09.08, https://eiec.kdi.re.kr/policy/materialView.do?num=286470</li><li>&quot;2026년 3/4분기 실질 국내총생산(속보)&quot;, 한국은행, 2026.10.27, https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11065944&amp;menuNo=200690</li><li>&quot;주요지표(분기지표) 200Y102(10211·60212·60213·7014), 경제활동별 GDP 및 GNI(원계열, 실질) 200Y106(1400), 부가가치 항목별 명목 GDP(원계열) 200Y161(6011·6012·6013), 추계인구 901Y028(I35A)&quot;, 한국은행 경제통계시스템, 2026.11.30 조회, https://ecos.bok.or.kr</li><li>&quot;월간통계 공표일정 2026년 12월&quot;, 한국은행, 2026.11.30 조회, https://www.bok.or.kr/portal/stats/statsPublictSchdul/listCldr.do?menuNo=200775&amp;date=2026-12</li><li>&quot;가구당 월평균 가계수지(전국,1인이상,실질) DT_1L9U118&quot;, 국가데이터처 국가통계포털, 2026.11.26 갱신, https://kosis.kr/statHtml/statHtml.do?orgId=101&amp;tblId=DT_1L9U118</li><li>&quot;시도별 1인당 지역내총생산, 지역총소득, 가계총처분가능소득 DT_1C96&quot;, 국가데이터처 국가통계포털, 2025.12.23 갱신, https://kosis.kr/statHtml/statHtml.do?orgId=101&amp;tblId=DT_1C96</li><li>&quot;2026년 3/4분기 가계동향조사 결과&quot;, 국가데이터처, 2026.11.26, https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790956</li><li>&quot;[보도참고] 2026년 3/4분기 가계동향조사 결과&quot;, 재정경제부, 2026.11.26, https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790972</li></ul><h4>[사진 출처]</h4><ul><li>[사진 1] 국가데이터처 제공</li></ul></div>
+</div>
+<div class="af">
+<p class="ai">※ 이 기사는 인공지능기자 위민아이(Wemin_AI)와 협력해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="ieh01.html">[인천경제&amp;경제사①] 인천 1인당 생산 11위·가계소득 7위, 인천 안 소비는 특·광역시 꼴찌</a></li><li><a href="gdp01.html">3분기 소득 18.8% 늘 때 가계소비 0.2% 감소</a></li><li><a href="wage01.html">[일자리·임금] 가계소득 늘어난 몫의 69%는 나랏돈이었다</a></li><li><a href="ebap02.html">[경제밥상] 수출 1조달러의 열매, 일하는 사람 밥상엔 얼마나</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#성장과불평등</span><span>#실질GDP</span><span>#노동소득</span><span>#근로소득</span><span>#가계동향조사</span><span>#국민계정</span><span>#피용자보수</span><span>#영업잉여</span><span>#인천지역소득</span><span>#국민소득</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p>
+</div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
+
