@@ -221,9 +221,9 @@ fetch('/data/posts.json',{cache:'no-cache'}).then(function(r){return r.json();})
   list.forEach(function(p){ if(secOf(p)==="오피니언") used[p.id]=1; });
   /* 2026-11-29 소장님 「헤드라인 기사는 내가 헤드라인에 올리라고 한 글만 올리라」 「지침이다」 — 헤드라인 다섯 칸(큰 톱 1·작은 4)에는 소장님이 지정한 글만 선다.
      지정 표시: posts.json 「맨위」(톱, 날짜) 또는 「헤드라인」:「지정 yyyy-mm-dd hh:mm」. 시각 차례 채우기·3시간 규칙·24시간 창·「발표」 채우기·인천경제 끼우기(11-01·11-14·11-18 규칙)는 이 칸에 쓰지 않는다.
-     톱 = 「맨위」 날짜가 가장 늦은 글(같으면 글 시각이 늦은 글). 나머지 = 「헤드라인」 지정 시각이 늦은 차례로 넷까지. 지정 글이 다섯보다 적으면 있는 만큼만 보인다. 「헤드라인」:「내림」 글과 오피니언·기획연재는 서지 않는다 */
+     톱 = 「맨위」 날짜가 가장 늦은 글(같으면 글 시각이 늦은 글). 나머지 = 「헤드라인」 지정 시각이 늦은 차례로 넷까지. 지정 글이 다섯보다 적으면 있는 만큼만 보인다. 「헤드라인」:「내림」 글과 오피니언·기획연재는 서지 않는다. 2026-12-01 소장님 「헤드라인톱은 불평등이라고」 — 기획연재도 소장님이 「맨위」·「헤드라인」 지정을 단 글은 선다 */
   var dkey=function(s){ var m=String(s||"").match(/(\d{4})-(\d{2})-(\d{2})(?:\s+(\d{1,2}):(\d{2}))?/); return m?Date.UTC(+m[1],m[2]-1,+m[3],m[4]?+m[4]:0,m[5]?+m[5]:0):0; };
-  var okHL=function(p){ return p["헤드라인"]!=="내림" && secOf(p)!=="오피니언" && p["섹션"]!=="기획연재"; };
+  var okHL=function(p){ return p["헤드라인"]!=="내림" && secOf(p)!=="오피니언" && (p["섹션"]!=="기획연재" || dkey(p["맨위"]) || /^지정/.test(String(p["헤드라인"]||""))); };
   var tops=list.filter(function(p){ return okHL(p) && dkey(p["맨위"]); }).sort(function(a,b){ return (dkey(b["맨위"])-dkey(a["맨위"])) || (tm(b)-tm(a)); });
   var picks=list.filter(function(p){ return okHL(p) && /^지정/.test(String(p["헤드라인"]||"")) && tops.indexOf(p)<0; }).sort(function(a,b){ return (dkey(b["헤드라인"])-dkey(a["헤드라인"])) || (tm(b)-tm(a)); });
   var slots=tops.concat(picks).slice(0,5);
