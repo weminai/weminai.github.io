@@ -1,0 +1,99 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>남녀 임금 공개 법안 국회 소위 회부, 한국 성별임금격차 29.0% OECD 평균 약 세 배 · AI경제저널</title>
+<meta name="description" content="성평등가족위 12월 1일 박홍배 의원안 토론">
+<link rel="canonical" href="https://weminai.com/media/gwg01.html">
+<meta property="og:type" content="article"><meta property="og:title" content="남녀 임금 공개 법안 국회 소위 회부, 한국 성별임금격차 29.0% OECD 평균 약 세 배">
+<meta property="og:description" content="성평등가족위 12월 1일 박홍배 의원안 토론">
+<meta property="og:url" content="https://news.weminai.com/media/gwg01.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/gwg01_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">경제</div>
+ <h1>남녀 임금 공개 법안 국회 소위 회부, 한국 성별임금격차 29.0% OECD 평균 약 세 배</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.02</span><span class="dt">업데이트 2026.12.02 20:45</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>성평등가족위 12월 1일 박홍배 의원안 토론</p><p>인천시 11월 27일 민간기업 임금격차 토론회</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 기업별 남녀 임금을 공개하게 하는 고용평등공시제 법안이 2026년 12월 1일 국회 성평등가족위원회 소위원회로 넘어갔다. 법제처 국민참여입법센터 국회입법현황에 이 회의 결과가 올라 있다(2026년 12월 2일 확인).</p>
+<p>소위로 간 안건은 박홍배 더불어민주당 의원 등 16명이 4월 3일 발의한 양성평등기본법 개정안이다. 한국 성별임금격차는 2024년 29.0%다. 남성 중간 임금이 100원이면 여성은 71원이라는 뜻이다. 경제협력개발기구(OECD) 회원국 가운데 가장 크다고 성평등가족부가 11월 17일 밝혔다.</p>
+<h2>12월 1일 전체회의 결과</h2>
+<p>박홍배 의원안은 4월 6일 성평등가족위원회에 회부됐고 11월 17일 상정됐다.</p>
+<p>12월 1일 제439회 국회 정기회 제5차 전체회의에서 제안설명과 검토보고를 듣고 전반적인 토론을 했다. 전체회의는 이 법안을 소위원회에 넘겨 자세히 심사하게 했다.</p>
+<p>국회입법현황은 이 회의 결과를 「상정/제안설명/검토보고/대체토론/소위회부」로 적었다. 소위 심사 결과는 12월 2일 현재 올라 있지 않다.</p>
+<p>박홍배 의원안은 4월 3일 발의 242일 만에 소위로 넘어갔다. 성평등가족부는 7월 16일 업무보고 브리핑에서 올해 안에 법적 기반을 마련하겠다고 밝혔다.</p>
+<h2>두 의원안이 담은 내용</h2>
+<p>박홍배 의원안은 남녀 노동자 고용 현황과 임금 격차를 공개하는 제도를 담았다. 여성 고용이 기준에 못 미치는 사업주에게는 개선 조치를 강화한다. 고용평등전문기관을 지정해 운영하는 내용도 있다.</p>
+<p>자료 제출 의무를 어기면 과태료를 매길 수 있다. 박 의원은 제안이유에서 기업별·산업별 성별 임금 격차 정보가 충분히 공개되지 않는다고 밝혔다. 그래서 정책을 세우기 어렵다고 했다.</p>
+<p>서영교 의원 등 12명은 5월 7일 같은 법 개정안을 따로 발의했다. 일정 규모 이상 기업의 남녀 고용 현황과 임금 격차를 성평등가족부 장관이 공시하도록 한다.</p>
+<p>서영교 의원안은 여성 고용이 기준에 못 미치는 사업주가 개선 시행계획을 내도록 한다. 계획 심사와 이행 실적 평가 조항이 있다. 부진 사업장 명단을 공표하는 조항도 있다.</p>
+<p>서영교 의원은 제안이유에서 한국 성별임금격차가 OECD 국가 가운데 가장 크다고 적었다. 이런 구조가 여성 경제활동 참여 확대를 제약한다고도 했다. 공시할 사항은 대통령령으로 정하도록 했다.</p>
+<h2>공개 항목과 경영계 입장</h2>
+<p>원민경 성평등가족부 장관은 7월 16일 업무보고 브리핑에서 고용평등공시제 방향을 설명했다. 기업의 성별 임금 격차 현황과 원인을 확인하는 정보공시제도라고 했다.</p>
+<p>성평등가족부 관계자는 같은 자리에서 공개 항목을 밝혔다. 직급 또는 고용형태별 남녀 노동자 수, 관리자와 임원 수, 남녀 평균 근속기간이 고용 쪽 항목이다. 남녀 평균임금과 중간 임금 격차, 성별 일·가정 양립 제도 사용 현황도 들어간다.</p>
+<p>다만 공개 항목과 대상 범위는 하반기 법안 심사에서 확정된다고 성평등가족부는 설명했다. 같은 일을 하는 노동자 임금을 직접 견주는 제도는 아니라고도 했다.</p>
+<p>경영계도 제도 설계에 의견을 냈다. 이상철 한국경영자총협회 고용·사회정책본부장은 6월 18일 국회 고용평등공시제 토론회에서 발언했다. 성별 임금 차이는 직무, 근속연수 같은 여러 요인에서 생긴다고 말했다. 직무·근속·성과를 반영한 정교한 공시 기준이 마련돼야 한다고 주장했다.</p>
+<p>이 본부장은 새 제도가 기존 적극적 고용개선조치와 겹치지 않아야 한다고 말했다. 기업 행정 부담도 충분히 따져야 한다고 했다. 중소기업은 부담이 클 수 있어 정부 지원 체계가 필요하다고도 했다.</p>
+<h2>성별임금격차 29.0%의 뜻</h2>
+<p>성평등가족부는 11월 17일 보도자료에서 OECD 자료로 정리한 한국 성별임금격차를 제시했다.</p>
+<p>한국 성별임금격차는 2019년 32.5%에서 2024년 29.0%로 내려왔다. 2020년 31.5%, 2021년 31.1%, 2022년 31.2%, 2023년 29.3%다.</p>
+<p>2024년 수치는 OECD 회원국 평균 10.1%의 약 세 배다. 성평등가족부는 회원국 가운데 가장 큰 수준이라고 밝혔다. 개선 속도가 둔해졌다는 설명도 붙였다.</p>
+<p>OECD는 남성 중간 임금 대비 남녀 중간 임금 차이를 이 지표로 쓴다. 같은 보도자료는 여성 임금이 20대에는 남성의 88.7%, 50대에는 56.4%라고 밝혔다.</p>
+<h2>인천시 11월 27일 토론회</h2>
+<p>인천시는 소위 회부 나흘 전인 11월 27일 인천문화예술회관에서 「2026년 여성친화도시 토론회」를 열었다. 민간기업의 여성 고용과 성별임금격차 현황, 앞으로 과제가 주제였다. 인천시 여성정책과가 같은 날 보도자료로 밝힌 내용이다.</p>
+<figure><img src="img/gwg01_01.jpg" alt="11월 27일 인천문화예술회관 회의장에서 열린 「2026년 여성친화도시 토론회」 무대에 발표자와 토론자들이 앉아 있다.(인천광역시, 공공누리 출처표시, 2026-11-27 촬영)" loading="lazy"><figcaption>11월 27일 인천문화예술회관 회의장에서 열린 「2026년 여성친화도시 토론회」 무대에 발표자와 토론자들이 앉아 있다.(인천광역시, 공공누리 출처표시, 2026-11-27 촬영)</figcaption></figure>
+<p>좌장은 국미애 성평등정책연구소 이음 소장이 맡았다. 김난주 한국여성정책연구원 연구위원은 고용평등공시제와 민간기업 대응, 과제를 발표했다. 김 연구위원은 인천시 성별임금격차를 연령, 혼인, 산업, 고용형태별로 분석했다. 공시제 입법 동향도 소개했다.</p>
+<p>토론에는 우새롬 한국비정규노동센터 정책연구위원회 위원, 전윤정 국회입법조사처 입법조사관, 최경훈 인천상공회의소 회원협력실장이 참여했다. 토론자들은 중소사업장 임금격차 실태와 제도 설계 방향을 짚었다. 기업 참여를 늘리는 진단·컨설팅 지원과 인센티브도 논의했다고 인천시는 밝혔다.</p>
+<figure><img src="img/gwg01_02.jpg" alt="같은 토론회 객석에서 참석자들이 앞 화면의 발표 자료를 보고 있다.(인천광역시, 공공누리 출처표시, 2026-11-27 촬영)" loading="lazy"><figcaption>같은 토론회 객석에서 참석자들이 앞 화면의 발표 자료를 보고 있다.(인천광역시, 공공누리 출처표시, 2026-11-27 촬영)</figcaption></figure>
+<p>인천시는 2023년 「인천광역시 성별임금격차 개선에 관한 조례」를 제정했다. 2023년에 이어 올해도 시 본청과 공사·공단, 출자·출연기관을 대상으로 성별임금격차 실태조사를 했다.</p>
+<p>김경선 인천시 여성가족국장은 토론회 의견을 시 정책에 반영해 민간기업 성별임금격차 개선을 지원하겠다고 밝혔다.</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>「성평등 일터 조성을 위한 정책 방안 모색」 보도자료, 성평등가족부, 2026.11.17., <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789584" target="_blank" rel="noopener">https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789584</a></li><li>「성평등가족부 업무보고 브리핑」, 성평등가족부, 2026.7.16., <a href="https://www.korea.kr/briefing/policyBriefingView.do?newsId=156771198" target="_blank" rel="noopener">https://www.korea.kr/briefing/policyBriefingView.do?newsId=156771198</a></li><li>「양성평등기본법 일부개정법률안(박홍배의원 등 16인, 제2218079호)」, 국회, 2026.4.3., <a href="https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2218079/detailRP" target="_blank" rel="noopener">https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2218079/detailRP</a></li><li>「양성평등기본법 일부개정법률안(서영교의원 등 12인, 제2218880호)」, 국회, 2026.5.7., <a href="https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2218880/detailRP" target="_blank" rel="noopener">https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2218880/detailRP</a></li><li>「인천시, 민간기업 성별임금격차 해법 찾는다…여성친화도시 토론회」 보도자료, 인천광역시 여성정책과, 2026.11.27., <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016106223" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016106223</a></li><li>&quot;Gender wage gap&quot;, OECD, 2026.12.2. 확인, <a href="https://www.oecd.org/en/data/indicators/gender-wage-gap.html" target="_blank" rel="noopener">https://www.oecd.org/en/data/indicators/gender-wage-gap.html</a></li></ul><h3>사진 출처</h3><ul><li>[사진1] [사진2] 「2026 인천광역시 여성친화도시 토론회 사진」, 인천광역시, 2026.11.27., 공공누리 출처표시, <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016106223" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016106223</a></li></ul></div>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="lsup02.html">지방노동감독 첫 위임 332곳, 인천은 제외</a></li><li><a href="lsup01.html">12월부터 노동감독권 지자체로, 인천시 노동국 내년 1월</a></li><li><a href="wgr01.html">8월 실질임금 0.8% 증가, 상용·임시일용 격차 확대</a></li><li><a href="drv01.html">대리기사 단체보험 강요·등급제, 카카오·티맵 등 4개사 시정방안 제시</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#고용평등공시제</span><span>#성별임금격차</span><span>#양성평등기본법</span><span>#성평등가족위원회</span><span>#성평등가족부</span><span>#박홍배</span><span>#서영교</span><span>#OECD</span><span>#인천시</span><span>#여성친화도시</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p>
+</div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 임시00155(인천광역시) · 등록일 2026년 11월 10일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
