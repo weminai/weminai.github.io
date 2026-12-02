@@ -1,0 +1,106 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[기후위기] 안탈리아 합의 무산, 한 해 약 3000만톤 줄일 한국과 영흥 품은 인천 · AI경제저널</title>
+<meta name="description" content="COP31 표지 결정문 무산, 화석연료 문구 끝내 빠져">
+<link rel="canonical" href="https://weminai.com/media/ndc01.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[기후위기] 안탈리아 합의 무산, 한 해 약 3000만톤 줄일 한국과 영흥 품은 인천">
+<meta property="og:description" content="COP31 표지 결정문 무산, 화석연료 문구 끝내 빠져">
+<meta property="og:url" content="https://news.weminai.com/media/ndc01.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/ndc01_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1>[기후위기] 안탈리아 합의 무산, 한 해 약 3000만톤 줄일 한국과 영흥 품은 인천</h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">기후·에너지</div>
+ <h1>[기후위기] 안탈리아 합의 무산, 한 해 약 3000만톤 줄일 한국과 영흥 품은 인천</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.02</span><span class="dt">업데이트 2026.12.02 20:17</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>COP31 표지 결정문 무산, 화석연료 문구 끝내 빠져</p><p>2035년까지 순배출 2억7600만~3억3100만톤 더 줄여야</p><p>인천, 발전 넣은 보조안 2030 감축률 27.0%로 국가 40%보다 낮아</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 튀르키예 안탈리아에서 열린 제31차 유엔기후변화협약 당사국총회(COP31)가 2026년 11월 22일 표지 결정문 없이 끝났다. 「안탈리아 합의(Antalya Pact)」라는 이름의 표지 결정문 초안은 화석연료 전환 문구가 없고 재원이 모자라다는 반대에 막혔다.</p>
+<p>표지 결정문은 나오지 않았지만 한국이 유엔에 낸 2035년 감축목표는 그대로다. 정부가 계산한 두 기간 필요량을 AI경제저널이 더하면, 한국은 2035년까지 국외감축을 빼고도 순배출을 2억7600만~3억3100만톤 더 줄여야 한다. 지난 7년 평균과 견주면 앞으로는 해마다 그 2.3~2.8배를 줄여야 한다. 영흥화력을 품은 인천은 발전을 넣은 보조안의 2030년 감축 목표를 27.0%로 잡았다. 국가 2030년 목표 40%보다 낮다. 인천 시민단체는 영흥화력 2030년 조기 폐쇄를 요구하고 있다.</p>
+<figure><img src="img/ndc01_01.jpg" alt="「2026 인천 탄소중립 청년 서포터즈」 단원과 관계자들이 지난 4월 11일 인천연구원 대강당에서 열린 발대식에서 기념 촬영을 하고 있다." loading="lazy"><figcaption>「2026 인천 탄소중립 청년 서포터즈」 단원과 관계자들이 지난 4월 11일 인천연구원 대강당에서 열린 발대식에서 기념 촬영을 하고 있다.</figcaption></figure>
+<h2>합의문 없이 끝난 안탈리아</h2>
+<p>COP31은 11월 9일 시작해 폐막 예정일인 20일을 넘겨 22일 폐회했다. 국제지속가능발전연구소(IISD)가 내는 지구협상회보(ENB) 요약을 보면 당사국들은 22일 표지 결정문 초안을 채택하지 못했다. 반대한 나라들은 과학의 요구와 1.5도 초과에 맞서는 대응이 모자라고, 화석연료 전환 문구가 없고, 재원이 부족하다는 점을 들었다. 유럽연합은 이 문안이 화석연료 산업을 그린워싱한다고 비판했다.</p>
+<p>당사국들은 감축 작업프로그램 결정에도 합의하지 못해 다음 회의로 넘겼다. 유엔기후변화협약 사무국이 올린 안탈리아 결정문 목록(편집 전 판)에는 표지 결정문이 없다. 목록에 오른 결정에는 재원, 적응, 정의로운 전환 작업프로그램, 탄소시장 규칙 등이 있다.</p>
+<p>탄소시장 쪽에서는 당사국들이 파리협정 6조 2항 협력접근 지침, 6조 4항 메커니즘 추가 지침, 6조 8항 비시장 접근 작업프로그램 결정을 채택했다. 적응 쪽에서는 전지구 적응목표의 지표 59개에 쓸 방법론을 다듬을 기술 작업반을 두기로 했다.</p>
+<h2>영흥을 품은 인천의 감축 목표</h2>
+<p>인천광역시는 10월 12일 「제1차 탄소중립·녹색성장 기본계획」의 2025년 추진상황 점검 결과를 내놨다. 2025년 감축량은 121만9000톤으로 목표 155만5000톤의 78.4%다. 인천시는 이를 약 80%로 발표했다. 2024년 감축량 99만9000톤보다 22만톤 늘었다.</p>
+<p>건물과 폐기물 부문은 목표의 120%를 이뤘고, 친환경차는 31만8760대를 보급해 계획의 190%였다. 배출 비중 0.3%인 농축수산 부문은 과제 달성률이 낮았다.</p>
+<figure><img src="img/ndc01_02.jpg" alt="인천광역시가 2025년 온실가스 감축 이행점검 결과와 함께 낸 기후대응 도시숲 조성사업(미추홀구) 사진." loading="lazy"><figcaption>인천광역시가 2025년 온실가스 감축 이행점검 결과와 함께 낸 기후대응 도시숲 조성사업(미추홀구) 사진.</figcaption></figure>
+<p>인천시 이행점검의 감축량은 과제별 감축 실적이라, 인천 전체 배출량의 변화를 보여 주는 값은 아니다. 인천시는 2027년 제2차 기본계획을 세우며 2035년 국가 감축목표를 반영하겠다고 밝혔다.</p>
+<p>인천 배출의 무게는 발전에 있다. 인천시 『탄소중립·녹색성장 기본계획』(2024년 4월)은 2018년 배출 기준을 둘로 적었다. 발전을 뺀 지자체·산업 기준은 2704만톤이고, 발전을 넣으면 6624만톤으로 2.4배가 된다. AI경제저널이 셈하면 2025년 과제 감축량 121만9000톤은 발전을 뺀 2704만톤의 4.5%, 발전을 넣은 6624만톤의 1.8%다.</p>
+<p>인천시는 발전을 뺀 기준으로 2030년 40.1% 감축(1619만톤), 2045년 탄소중립을 목표로 잡았다. 발전을 넣은 보조안은 2030년 27.0% 감축(4836만톤), 2047년 탄소중립이다. 국가 2030년 목표는 2018년 총배출 대비 40%다. 인천 보조안은 관내 발전을 넣은 배출로 잰 것이라 기준은 다르지만, 감축률은 국가 목표보다 13.0%포인트 낮다.</p>
+<p>기본계획이 석탄 감축 로드맵으로 다룬 곳은 영흥화력 1~6호기다. 로드맵은 영흥 3~6호기 액화천연가스(LNG) 혼소로 2030년까지 연간 438만톤을 줄인다. 2045년부터는 1~6호기 수소 전소로 연간 3225만톤을 줄인다. 계획은 이와 별도로 석탄발전 운영을 3~4년 앞당겨 끝내는 시나리오도 검토했다. 이 가정에서는 1·2호기가 2030년 LNG로 바뀌고 3·4호기는 2035년, 5·6호기는 2040년에 문을 닫는다.</p>
+<p>인천 시민단체는 더 빠른 전환을 요구해 왔다. 기후위기인천비상행동과 화석연료를넘어서는 2025년 9월 16일 기자회견을 열었다. 두 단체는 영흥화력이 해마다 약 3200만톤을 배출해 인천 전체 배출의 48.8%를 차지한다고 밝혔다. 또 제12차 전력수급기본계획에 영흥화력 2030년 조기 폐쇄 시나리오를 넣으라고 요구했다. 두 단체는 「재생에너지에 기반하지 않은 연료전환 방식은 실제 감축효과가 미미한 허위적 탄소중립 대책」이라며 연료 전환 계획을 비판했다.</p>
+<p>기후위기인천비상행동은 2026년 5월 20일 성명을 냈다. 「석탄화력발전소 노동자 및 폐지지역 지원 특별법안」에 석탄발전 중단 목표 시점과 단계적 폐쇄 로드맵이 빠졌다는 지적이다. 단체는 「목표 없는 지원법은 전환을 준비하게 하는 법이 아니라, 불확실성을 뒤로 미루는 법일 뿐이다」라고 했다. 기후에너지환경부에 따르면 국회는 2026년 9월 이 법안을 특별법으로 제정했고, 법은 2027년 9월 시행 예정이다. 기후에너지환경부는 이 법이 폐지계획 수립·승인 절차, 노동자 고용안정과 전직지원, 대체산업 육성을 담았다고 밝혔다.</p>
+<p>전환의 비용은 발전소에서 일하는 사람에게 먼저 닿는다. 한재각(2024)은 한국노동연구원 『노동리뷰』에서 이태성(2021)을 인용해 석탄발전소를 가동하는 발전공기업 5개사의 인력을 소개했다. 정규직 1만3846명과 자회사·협력사 비정규직 1만1286명을 더해 모두 2만5132명이다. 제9차 전력수급기본계획에 따라 석탄발전소 30기를 폐지하고 그곳 인력 모두를 직무 전환하지 못하면 최대 7935명이 일자리를 잃는다는 추정도 소개했다.</p>
+<p>시민이 참여하는 사업도 있다. 인천시는 4월 만 19~39세 청년 27명(8개 팀)으로 「2026 인천 탄소중립 청년 서포터즈」를 꾸렸다. 이들은 11월 말까지 탄소중립 콘텐츠 제작, 학교 탄소중립 교육, 자전거도로 지도 만들기 같은 생활 실천 과제를 맡았다.</p>
+<p>시민이 바로 쓸 수 있는 제도도 있다. 인천시는 가정의 전기·상수도·도시가스 사용량을 줄이면 감축률에 따라 현금이나 상품권을 돌려주는 탄소중립포인트제(에너지)를 안내하고 있다. 기후에너지환경부는 탄소중립포인트를 「기후행동포인트」로 바꿔 개인의 실천 이력을 보상 자격으로 보이게 하겠다고 밝혔다.</p>
+<h2>비어 있는 국외감축 숫자</h2>
+<p>한국은 2025년 12월 유엔에 낸 2035년 감축목표에서 파리협정 6조의 자발적 협력을 쓰겠다고 밝혔다. 그러나 국외감축으로 채울 양은 적지 않았다. 당사국들은 안탈리아의 6조 결정으로 나라 사이 감축 실적을 주고받는 규칙을 더 갖췄지만, 정부는 그 규칙으로 몇 톤을 채울지 아직 밝히지 않았다.</p>
+<p>기후행동추적(CAT, Climate Action Tracker)은 2025년 12월 29일 한국의 2035년 목표를 종합 「불충분」으로 평가했다. 국내 목표만 따로 보면 「거의 충분」이었다. CAT는 국외 크레딧 기여분 정보가 없어 국내 감축 수준이 불분명하고, 국외 크레딧에 조금이라도 기대면 한국은 1.5도 경로에서 더 벗어난다고 지적했다.</p>
+<h2>한국이 안탈리아에 들고 간 목표</h2>
+<p>정부는 2025년 11월 11일 국무회의에서 2035년 국가 온실가스 감축목표를 2018년 대비 53~61%로 확정했다. 유엔 제출본은 2018년 순배출 7억4230만톤(이산화탄소 환산)을 기준으로 2035년 배출을 3억4890만~2억8950만톤으로 적었다.</p>
+<p>김성환 기후에너지환경부 장관은 11월 17일 COP31 고위급회의 국가발언에서 이 목표와 함께 2050년까지 5년 단위 감축경로를 법으로 정한 일을 소개했다. 국회는 8월 26일 탄소중립기본법 개정안을 통과시켰다. 2030년부터 5년 단위 목표를 상한과 하한을 둔 범위로 정하게 한 법이다. 2024년 8월 헌법재판소의 헌법불합치 결정에 따른 후속 조치다.</p>
+<p>기후에너지환경부는 2040년 목표를 하한 69% 이상, 상한 80% 수준에서 정해 2031년 6월 30일까지 대통령령에 담는다고 밝혔다. 2045년 목표는 하한 84% 이상, 상한 90% 수준이고 기한은 2036년 6월 30일이다.</p>
+<h2>한 해 1200만톤에서 3000만톤으로</h2>
+<p>온실가스종합정보센터가 9월 20일 낸 2025년 잠정 배출량은 총배출 기준 6억8571만톤이다. 2024년보다 610만톤(0.9%) 줄었다. 그러나 산림·토지 흡수량이 경북 산불 영향으로 22.8% 줄면서 순배출은 6억5470만톤으로 오히려 310만톤 늘었다.</p>
+<p>부문별로 보면 전력 배출은 2억2043만톤으로 0.2% 늘었다. 원전 정비·정지일수가 늘어 석탄발전이 2.2% 늘었기 때문이다. 건물은 난방도일이 10.8% 늘어 3.3%, 냉매는 3.9% 늘었다. 산업은 철강·석유화학·시멘트 생산이 줄며 2.1%, 수송은 경유 소비가 6.1% 줄며 2.9% 감소했다.</p>
+<p>같은 자료 붙임표의 2018년 순배출 7억3860만톤과 견주면 2025년까지 8390만톤, 11.4%가 줄었다. 7년 동안 한 해 평균 약 1200만톤이다.</p>
+<p>이 붙임표의 2018년 값은 유엔 제출본 기준값 7억4230만톤과 370만톤 다르고, AI경제저널은 같은 표의 값끼리 셈했다. 정부는 같은 자료에서 더 줄여야 할 양도 계산했다. 2030년 목표까지 1억4900만톤, 2035년 목표까지는 2031~2035년에 1억2700만~1억8200만톤이다. 국제감축을 뺀 순배출 기준이다.</p>
+<p>AI경제저널이 두 기간을 더하면 2026~2035년 10년 동안 2억7600만~3억3100만톤이다. 한 해 2760만~3310만톤이고, 지난 7년 평균의 2.3~2.8배다. 2030년까지 5년만 떼어 보면 한 해 2980만톤을 줄여야 한다.</p>
+<p>유엔 제출본의 2035년 배출량 3억4890만~2억8950만톤을 2025년 순배출에서 바로 빼면 3억580만~3억6520만톤이다. 정부 계산보다 약 3000만~3400만톤 많다. 정부는 국외감축으로 채울 양을 따로 밝히지 않아, 이 차이가 어디서 오는지 공식 자료로는 확인할 수 없다.</p>
+<figure><img src="img/ndc01_03.png" alt="국가 온실가스 순배출량 추이(2018~2025년, 백만톤 CO2eq). 자료 기후에너지환경부 온실가스종합정보센터 「2025년도 국가 온실가스 잠정배출량」(2026.9.20) 붙임 2(2006 IPCC 지침 기준), 그림 AI경제저널." loading="lazy"><figcaption>국가 온실가스 순배출량 추이(2018~2025년, 백만톤 CO2eq). 자료 기후에너지환경부 온실가스종합정보센터 「2025년도 국가 온실가스 잠정배출량」(2026.9.20) 붙임 2(2006 IPCC 지침 기준), 그림 AI경제저널.</figcaption></figure>
+<p>탄소값이 감축을 끌어낼 수 있다는 실증은 있다. 콜머 외(Colmer et al., 2025)는 『리뷰 오브 이코노믹 스터디스』에 실은 논문에서 유럽연합 배출권거래제의 효과를 기업 자료로 분석했다. 규제 대상 제조업 기업의 이산화탄소 배출은 평균 14~16% 줄었고, 경제활동이 줄어든 흔적은 찾지 못했다. 기업들은 생산의 배출 강도를 낮추는 데 투자했다.</p>
+<p>한국 배출권 값도 올랐다. 기후에너지환경부는 배출권 가격이 지난해 평균 1만원 수준에서 올해 8월 20일 3만원대까지 올랐다고 밝혔다. 정부는 2027년 예산안에 재생에너지 금융지원 예산을 6480억원에서 1조5108억원으로 늘려 담았다.</p>
+<figure><img src="img/ndc01_04.png" alt="국가 순배출 한 해 평균 감축량, 실적과 필요량(백만톤). 2018~2025년 실적은 AI경제저널 계산, 2026~2030년·2031~2035년 필요량은 기후에너지환경부 계산을 연수로 나눔. 자료 기후에너지환경부 온실가스종합정보센터(2026.9.20), 그림 AI경제저널." loading="lazy"><figcaption>국가 순배출 한 해 평균 감축량, 실적과 필요량(백만톤). 2018~2025년 실적은 AI경제저널 계산, 2026~2030년·2031~2035년 필요량은 기후에너지환경부 계산을 연수로 나눔. 자료 기후에너지환경부 온실가스종합정보센터(2026.9.20), 그림 AI경제저널.</figcaption></figure>
+<p>안탈리아에서 깨진 것은 국제 문안이고, 한국의 감축 의무는 법과 유엔 제출 목표로 남았다. 지난해 순배출은 오히려 310만톤 늘었다. 정부는 2035년 목표 가운데 국외감축으로 채울 양을 아직 숫자로 내놓지 않았고, 인천시는 2027년 제2차 기본계획을 세운다.</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>한재각(2024). 「발전산업의 탈탄소 전환과 노동조합의 대응」. 『노동리뷰』 229호(2024년 4월호), 한국노동연구원</li><li>Colmer, J., Martin, R., Muûls, M., &amp; Wagner, U. J.(2025). Does Pricing Carbon Mitigate Climate Change? Firm-Level Evidence from the European Union Emissions Trading System. The Review of Economic Studies, 92(3), 1625~1660. doi:10.1093/restud/rdae055</li><li>Climate Action Tracker(2025.12.29). South Korea: 2035 NDC. https://climateactiontracker.org/countries/south-korea/2035-ndc/</li><li>IISD Earth Negotiations Bulletin(2026.11). UN Climate Change Conference – Antalya, November 2026. Summary report. https://enb.iisd.org/antalya-un-climate-change-conference-cop31-summary</li><li>UNFCCC(2026.11). Outcomes of the Antalya Climate Change Conference – Advance Unedited Versions (AUVs). https://unfccc.int/cop31/auvs</li><li>Republic of Korea(2025.12). The Republic of Korea&#x27;s 2035 Nationally Determined Contribution. https://unfccc.int/sites/default/files/2025-12/The%20Republic%20of%20Koreas%202035%20NDC.pdf</li><li>기후에너지환경부 온실가스종합정보센터(2026.9.20). 「2025년도 국가 온실가스 잠정배출량 6억 8571만톤」 보도자료</li><li>기후에너지환경부(2026.11.17). 「김성환 장관, 유엔기후변화 총회에서 한국형 녹색대전환 기반 지구적 협력 확대 강조」 보도자료</li><li>기후에너지환경부(2026.8.26). 「기후위기 대응을 위한 탄소중립기본법 개정안, 기후적응법 제정안 국회 통과」 보도자료</li><li>정책브리핑(2025.11.11). 「정부, &#x27;2035년 온실가스 감축 목표&#x27; 확정…기존 대비 53~61%↓」</li><li>인천광역시(2026.10.12). 「인천시, &#x27;2045 탄소중립&#x27; 이행력 강화 전년 대비 감축 실적 22% 증가」 보도자료</li><li>인천광역시(2024.4). 『인천광역시 탄소중립·녹색성장 기본계획』(발간번호 54-6280000-000576-01)</li><li>기후위기인천비상행동·화석연료를넘어서(2025.9.16). 「영흥석탄화력 조기 폐쇄와 정의로운 재생에너지 전환 요구」 기자회견문(인천환경운동연합 게시)</li><li>기후위기인천비상행동(2026.5.20). 「누더기 특별법으로는 영흥화력의 정의로운 전환을 준비할 수 없다」 성명서(인천환경운동연합 게시)</li><li>인천광역시(2026.10.8). 「인천시, 제62회 시민의 날 기념 기후행동 캠페인 부스 운영」 보도자료</li></ul><h4>[사진 출처]</h4><ul><li>[사진 1] 인천광역시 보도자료 「“청년이 만든다”인천 탄소중립… 27명 실천단 출범」(2026년 4월 12일) 첨부 사진, 공공누리 제1유형(출처표시), <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014525276" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014525276</a></li><li>[사진 2] 인천광역시 보도자료 「인천시, '2045 탄소중립' 이행력 강화 전년 대비 감축 실적 22% 증가」(2026년 10월 12일) 첨부 사진, 공공누리 제1유형(출처표시), <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015732334" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015732334</a></li></ul></div>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="intl07.html">EU·중국 공동의장 탄소시장연합에 한국 가입, 회원 13곳</a></li><li><a href="ets01.html">[기후위기] 탄소값 세 배 가까이, 영흥화력 청구서는 누가 받나</a></li><li><a href="jtr01.html">[기후위기] 석탄발전 노동자 특별법, 폐지의 시계와 법의 시계</a></li><li><a href="enpov01.html">[기후위기] 난방비 5042억원과 집 고칠 3만7000가구</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#기후위기</span><span>#COP31</span><span>#안탈리아</span><span>#온실가스</span><span>#감축목표</span><span>#NDC</span><span>#탄소중립기본법</span><span>#배출권</span><span>#인천</span><span>#경세제민연구소</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p>
+</div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 임시00155(인천광역시) · 등록일 2026년 11월 10일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
