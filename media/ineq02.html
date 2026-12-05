@@ -1,0 +1,101 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[성장과 불평등②] 반도체 생산성 연 11.3%, 실질임금 하락 산업 노동자 53.2% · AI경제저널</title>
+<meta name="description" content="반도체 밖 한계기업 비중 2.6%에서 6.2%로 / 상용 실질 정액급여, 4년 새 7개 시도 감소">
+<link rel="canonical" href="https://weminai.com/media/ineq02.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[성장과 불평등②] 반도체 생산성 연 11.3%, 실질임금 하락 산업 노동자 53.2%">
+<meta property="og:description" content="반도체 밖 한계기업 비중 2.6%에서 6.2%로 / 상용 실질 정액급여, 4년 새 7개 시도 감소">
+<meta property="og:url" content="https://news.weminai.com/media/ineq02.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/ineq02_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">경제</div>
+ <h1>[성장과 불평등②] 반도체 생산성 연 11.3%, 실질임금 하락 산업 노동자 53.2%</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.05</span><span class="dt">업데이트 2026.12.05 18:29</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+    <div class="subs"><p>반도체 밖 한계기업 비중 2.6%에서 6.2%로</p><p>상용 실질 정액급여, 4년 새 7개 시도 감소</p></div>
+ <div class="body"><p><span class="dl">AI경제저널=김갑봉 기자 |</span> 2011년부터 2025년까지 반도체 제조업의 수익생산성은 연평균 11.3%, 반도체 밖 부문은 연평균 1.0% 늘었다. 「성장과 불평등」 둘째 편은 한국개발연구원(KDI) 분석과 고용노동부 사업체노동력조사로 성장이 한 산업에 쏠리는 동안 임금이 어떻게 갈렸는지 사실로 짚는다.</p>
+<p>한국개발연구원(KDI)은 지난달 16일 현안분석을 냈다. KDI는 2026년 상반기 실질임금이 떨어진 산업에서 일하는 노동자가 전체의 53.2%라고 밝혔다. 상용노동자로 좁히면 44.4%다.</p>
+<p>같은 상반기 명목임금은 반도체를 포함한 전자부품 제조업에서 21.6% 올랐다. 금융·보험 관련 서비스업은 12.3% 올랐다. KDI는 명목임금 상승이 일부 고임금 산업에 몰렸다고 밝혔다.</p>
+<p>물가를 뺀 실질 정액급여는 상반기에 0.3% 줄었다. KDI는 정액급여를 비교적 일정해 예측할 수 있는 급여 항목으로 봤다.</p>
+<h2>반도체 생산성 연 11.3%, 나머지 1.0%</h2>
+<p>송호규·정수환 KDI 연구위원은 외부감사 대상 기업의 재무제표로 기업마다 수익생산성을 쟀다. 수익생산성은 노동과 자본을 합친 투입 한 단위가 만든 부가가치다. 기술 수준과 함께 수요·경쟁 여건에 따른 판매가격도 담긴다.</p>
+<p>2011~2025년 반도체 제조업의 수익생산성은 연평균 11.3% 늘었다. 반도체 밖 부문은 연평균 1.0% 늘었다. 2011~2021년에는 각각 12.4%와 1.6%였다. 2021~2025년에는 반도체 밖 부문의 생산성이 줄었다.</p>
+<p>연구진은 반도체 밖 기업을 생산성 수준에 따라 셋으로 나눴다. 2021~2025년 상위 3분의 1의 생산성지수는 누적 0.8% 올랐다. 중위 3분의 1은 2.5%, 하위 3분의 1은 9.7% 내렸다.</p>
+<p>2011년과 견준 누적 생산성 증가율에서 분위 간 차이는 2017년 2%포인트 안팎이었다. 2021년에는 상위와 하위 3분의 1의 차이가 약 26%포인트로 벌어졌다.</p>
+<h2>생산성 10% 오르면 인건비 1년 뒤 1.1%</h2>
+<p>연구진은 생산성이 예상보다 10% 높아진 기업에서 1인당 인건비가 1년 뒤 1.1% 높아졌다고 추정했다. 효과는 차츰 줄어 4년 뒤에는 0.3%다.</p>
+<p>KDI는 산업 단위에서도 생산성 증가율이 높은 산업일수록 실질 정액급여 상승률이 높았다고 밝혔다. 연구진은 44개 산업을 분석했다.</p>
+<p>2021~2025년 생산성 누적 증가율이 10%포인트 높은 산업은 상용노동자 실질 정액급여 누적 상승률이 평균 약 0.9%포인트 높았다.</p>
+<p>석유화학·건설·방송·영상 산업은 생산성과 실질 정액급여가 함께 부진했다. KDI는 석유화학은 중국발 공급과잉, 건설은 인구구조 변화에 따른 수요 둔화와 공사비 상승을 생산성 하락의 주된 요인으로 꼽았다. 방송·영상의 요인으로는 OTT 등 대체 매체 확산을 들었다.</p>
+<h2>반도체 밖 한계기업 비중 2.4배</h2>
+<p>KDI는 3년 내리 영업이익으로 이자비용을 갚지 못한 기업을 한계기업으로 정의했다. 부가가치로 잰 한계기업 비중은 반도체 밖 부문에서 2011년 2.6%, 2021년 3.2%였다. 2025년에는 6.2%로 올랐다.</p>
+<p>2025년 비중은 2011년의 2.4배다(AI경제저널 계산). 같은 기간 반도체 제조업의 한계기업 비중은 1.1%, 0.1%, 0.3%로 움직였다.</p>
+<p>연구진은 반도체 밖 100개 산업을 2021~2025년 생산성 증가율에 따라 셋으로 나눴다. 하위 3분의 1 산업의 한계기업 비중은 평균 7.0%포인트 올랐다. 상위 3분의 1 산업은 평균 1.2%포인트 내렸다.</p>
+<p>KDI는 하위 산업의 상승폭 7.0%포인트 가운데 6.6%포인트를 생산성 요인의 몫으로 분해했다. KDI는 금리 상승보다 생산성 부진의 영향이 컸다고 밝혔다.</p>
+<figure><img src="img/ineq02_c1.png" alt="반도체 제조업과 반도체 밖 부문의 한계기업 비중(부가가치 기준), 2011·2021·2025년. 자료 송호규·정수환, KDI 현안분석(2026.11.16)." loading="lazy"><figcaption>[도표 1] 반도체 제조업과 반도체 밖 부문의 한계기업 비중(부가가치 기준), 2011·2021·2025년. 자료 송호규·정수환, KDI 현안분석(2026.11.16).</figcaption></figure>
+<h2>인천 상용 실질 정액급여 4년 3.2%</h2>
+<p>AI경제저널은 사업체노동력조사의 시도별 상용노동자 정액급여를 시도별 소비자물가지수로 실질화했다. 모든 산업, 상용노동자 1인 이상 사업체 기준이다.</p>
+<p>인천 상용노동자의 월 정액급여는 2021년 292만6591원, 2025년 344만9283원이다. 물가를 빼면 4년 동안 3.2% 늘었다(AI경제저널 계산). 17개 시도 가운데 울산 3.3% 다음이다. 경기는 2.9%, 서울은 2.2%다.</p>
+<p>17개 시도 가운데 7곳은 줄었다. 세종 -1.7%, 광주 -1.3%, 전남 -0.9%, 강원 -0.4%다. 충북·경남·경북은 0.1%가량 줄었다(AI경제저널 계산).</p>
+<p>같은 조사의 산업별 원표로 나라 전체를 계산하면 상용노동자 실질 정액급여는 4년 동안 0.9% 늘었다(AI경제저널 계산). 원표에 실린 산업 중분류 70개 가운데 28개는 줄었다. 방송업은 -5.3%, 영상·오디오 기록물 제작·배급업은 -6.3%다.</p>
+<p>시도별 값은 그 시도 물가로, 나라 전체와 산업별 값은 나라 전체 물가로 실질화했다. 나라 전체 0.9%를 연평균으로 환산하면 0.2%다(AI경제저널 계산). KDI가 밝힌 2011~2021년 상용노동자 실질 정액급여 연평균 상승률은 2.3%다.</p>
+<figure><img src="img/ineq02_c2.png" alt="시도별 상용노동자 실질 정액급여 누적 증감률, 2021~2025년(점선은 나라 전체 0.9%). 자료 고용노동부 「사업체노동력조사」, 국가데이터처 소비자물가지수. 실질화는 AI경제저널 계산." loading="lazy"><figcaption>[도표 2] 시도별 상용노동자 실질 정액급여 누적 증감률, 2021~2025년(점선은 나라 전체 0.9%). 자료 고용노동부 「사업체노동력조사」, 국가데이터처 소비자물가지수. 실질화는 AI경제저널 계산.</figcaption></figure>
+<h2>가구 근로소득 0.7%, 반도체 근로시간 논의</h2>
+<figure><img src="img/ineq02_01.jpg" alt="김영훈 고용노동부 장관이 지난달 26일 경기창조경제혁신센터에서 반도체 연구개발 종사자들과 간담회를 열었다." loading="lazy"><figcaption>김영훈 고용노동부 장관이 지난달 26일 경기창조경제혁신센터에서 반도체 연구개발 종사자들과 간담회를 열었다.</figcaption></figure>
+<p>국가데이터처는 지난 3일 2026년 가계금융복지조사 결과를 발표했다. 2025년 가구 평균 근로소득은 4779만원으로 1년 전보다 0.7% 늘었다.</p>
+<p>류창진 국가데이터처 복지통계과장은 브리핑에서 상용노동자 근로소득의 증가 폭이 줄었다고 밝혔다. 그는 임시·일용노동자 근로소득이 건설업과 사업지원서비스업에서 크게 줄었다고 설명했다.</p>
+<p>고용노동부는 지난달 13일 한국반도체산업협회, 반도체 기업 관계자들과 간담회를 열었다. 연구개발 현장의 근로시간제도 운영 실태를 듣는 자리였다. 고용노동부는 반도체 업계가 근로시간을 더 유연하게 운영할 필요가 있다는 의견을 이어 왔다고 밝혔다.</p>
+<p>김영훈 고용노동부 장관은 이 자리에서 두 과제를 꼽았다. 그는 &quot;반도체 성장이 모두에게 따뜻한 기회가 되기 위해서는 지속적인 혁신과 좋은 일자리 달성이라는 두 가지 과제에 역량을 집중해야 한다&quot;고 말했다.</p>
+<p>한국은행은 오는 9일 2026년 3분기 국민소득(잠정)을 공표한다.</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>송호규·정수환, 「기업 생산성 분석으로 살펴본 실질임금 정체의 배경과 시사점」, KDI 현안분석, 한국개발연구원, 2026.11.16, https://www.kdi.re.kr/research/analysisView?art_no=3830</li><li>&quot;2026년 가계금융복지조사 결과&quot; 브리핑, 국가데이터처(정책브리핑), 2026.12.03, https://www.korea.kr/briefing/policyBriefingView.do?newsId=156792169</li><li>&quot;&quot;사람과 기술이 함께 성장하는 반도체 산업&quot; 김영훈 장관, 반도체 연구개발 현장의 근로시간제도 운영 실태와 애로사항 청취&quot;, 고용노동부, 2026.11.13, https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789141</li><li>&quot;행정구역(시도)/ 산업/규모별 임금 및 근로시간(상용근로자, 상용근로자 1인이상 사업체) DT_118N_MON061&quot;, 고용노동부 사업체노동력조사(국가통계포털), 2026.09.19 조회, https://kosis.kr/statHtml/statHtml.do?orgId=118&amp;tblId=DT_118N_MON061</li><li>&quot;시도별 소비자물가지수(2020=100) DT_1J22003&quot;, 국가데이터처 국가통계포털, 2026.09.19 조회, https://kosis.kr/statHtml/statHtml.do?orgId=101&amp;tblId=DT_1J22003</li><li>&quot;산업/규모별 임금 및 근로시간 DT_118N_MON051&quot;, 고용노동부 사업체노동력조사(국가통계포털), 2026.03.06 갱신, 2026.12.05 조회, https://kosis.kr/statHtml/statHtml.do?orgId=118&amp;tblId=DT_118N_MON051</li><li>&quot;월간통계 공표일정 2026년 12월&quot;, 한국은행, 2026.11.30 조회, https://www.bok.or.kr/portal/stats/statsPublictSchdul/listCldr.do?menuNo=200775&amp;date=2026-12</li></ul><h4>[사진 출처]</h4><ul><li>[사진 1] 고용노동부 제공</li></ul></div>
+</div>
+<div class="af">
+<p class="ai">※ 이 기사는 인공지능기자 위민아이(Wemin_AI)와 협력해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="ineq01.html">[성장과 불평등①] 1~3분기 성장 3.6%, 가구 실질 노동소득 1.1% 감소</a></li><li><a href="ebap02.html">[경제밥상] 수출 1조달러의 열매, 일하는 사람 밥상엔 얼마나</a></li><li><a href="wage01.html">[일자리·임금] 가계소득 늘어난 몫의 69%는 나랏돈이었다</a></li><li><a href="wgr01.html">9월 실질임금 3.4% 증가, 상용·임시일용 격차 309만8000원</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#성장과불평등</span><span>#반도체</span><span>#실질임금</span><span>#수익생산성</span><span>#한계기업</span><span>#정액급여</span><span>#사업체노동력조사</span><span>#한국개발연구원</span><span>#인천임금</span><span>#임금격차</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p>
+</div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
+
