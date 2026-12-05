@@ -1,0 +1,116 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 ‹div class="tags"› 에 ‹span›#…‹/span› 로
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ {{ }} 칸을 채운다
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[물가 브리핑] 상승률 2.7%로 하락, 식료품·에너지 빼면 2.9%로 상승 · AI경제저널</title>
+<meta name="description" content="농산물 8.3% 하락, 상승률 0.34%포인트 끌어내림">
+<link rel="canonical" href="https://weminai.com/media/cpir02.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[물가 브리핑] 상승률 2.7%로 하락, 식료품·에너지 빼면 2.9%로 상승">
+<meta property="og:description" content="농산물 8.3% 하락, 상승률 0.34%포인트 끌어내림">
+<meta property="og:url" content="https://news.weminai.com/media/cpir02.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/cpi02_05.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">정책브리핑</div>
+ <h1>[물가 브리핑] 상승률 2.7%로 하락, 식료품·에너지 빼면 2.9%로 상승</h1>
+ <div class="byl"><span class="nm">김갑봉 소장</span><span class="dt">입력 2026.12.06</span><span class="dt">업데이트 2026.12.06 00:11</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>농산물 8.3% 하락, 상승률 0.34%포인트 끌어내림</p><p>분위별 추정 상승률 하위 20% 2.43%, 상위 20% 3.04%</p><p>인천 외식 뺀 개인서비스 4.0%, 서울과 같은 수준</p></div>
+ <div class="body"><h2>요약</h2>
+<p>국가데이터처가 12월 2일 낸 「2026년 11월 소비자물가동향」에서 소비자물가는 1년 전보다 2.7% 올랐다. 10월 2.8%보다 0.1%포인트 낮아져 상승률이 석 달째 둔화했고, 전월보다는 0.3% 내렸다.</p>
+<p>식료품과 에너지를 뺀 근원물가(경제협력개발기구 방식)는 2.9%로 10월보다 0.1%포인트 높다. 1년 전 대비 상승률을 끌어내린 것은 농산물(-8.3%, 기여도 -0.34%포인트)이고, 끌어올린 것은 서비스(1.51%포인트)와 공업제품(1.39%포인트)이다. 10월보다 낮아진 것은 주로 농축수산물(-1.7%→-2.4%)과 석유류(14.9%→11.1%)의 상승률이 낮아진 데서 왔다.</p>
+<p>3분기 소득 분위별 소비지출 구성으로 11월 상승률을 다시 재면 소득 하위 20%(1분위)는 2.43%, 상위 20%(5분위)는 3.04%다(연구소 계산). 1년 전 지출 구성으로 재면 두 분위의 차이는 0.61%포인트에서 0.51%포인트로 줄어든다. 1분위는 상승률이 0.3%에 그친 식료품의 비중이 크고, 5.9% 오른 교통의 비중이 작다.</p>
+<p>올해 3분기 소득 하위 20% 가구의 처분가능소득은 1년 전 하위 20% 가구보다 5.4% 적고, 평균소비성향은 132.3%로 9.2%포인트 높다.</p>
+<p>인천 소비자물가는 2.5% 올라 전국보다 0.2%포인트 낮았다. 외식 뺀 개인서비스는 4.0%로 서울과 함께 수도권에서 가장 높았고, 16개 시도 가운데서는 충북(4.7%) 등 여섯 곳이 인천보다 높았다.</p>
+<p>제언은 셋이다. 국회의 가구특성별 소비자물가지수 월별 공표 요구, 인천시의 외식 뺀 개인서비스 품목 분해와 소관별 공개, 인천시의회의 분기 점검이다.</p>
+<h2>1. 배경과 목적</h2>
+<p>한국은행 금융통화위원회는 11월 26일 기준금리를 연 3.00%에서 3.25%로 올렸다. 통화정책방향 의결문은 앞으로 물가가 상당기간 목표수준을 웃도는 오름세를 보일 것으로 내다봤다.</p>
+<p>엿새 뒤 나온 11월 소비자물가는 상승률이 0.1%포인트 낮아졌고, 근원물가 상승률은 0.1%포인트 높아졌다.</p>
+<p>국가데이터처는 12월 18일 소비자물가지수 기준연도를 2020년에서 2025년으로 바꾼 개편 결과를 공표한다. 12월 31일에는 새 기준으로 12월과 연간 소비자물가동향을 낸다. 국가데이터처는 개편 뒤 2020년 기준으로 공표한 수치가 바뀔 수 있다고 밝혔다.</p>
+<p>이 브리핑은 2.7%라는 하나의 숫자 아래에서 누구의 물가가 얼마나 올랐는지를 본다. 품목성질별 기여도, 지출목적별 상승률, 소득 분위별 추정 상승률, 인천의 서비스 물가를 차례로 나눠 본다.</p>
+<h2>2. 자료와 방법</h2>
+<p>자료는 여덟이다. 국가데이터처 자료는 다섯이다.</p>
+<p>「2026년 11월 소비자물가동향」과 「2026년 10월 소비자물가동향」, 「2026년 3/4분기 가계동향조사 결과」가 셋이다. 「2025년 소비자물가지수 개편 실시」와 국가통계포털의 「가구특성별 소비자물가지수」 실험적통계 안내가 둘이다. 나머지 셋은 재정경제부의 11월 소비자물가 동향 보도자료(12월 2일), 한국은행 「통화정책방향」(11월 26일), 인천시 소비자의 날 보도자료(12월 3일)다.</p>
+<p>품목성질별·지출목적별 상승률과 기여도는 국가데이터처 공표값을 그대로 썼다. 기여도는 각 부문이 1년 전 대비 전체 상승률 가운데 몇 %포인트를 차지했는지 나타낸다.</p>
+<p>소득 분위별 추정 상승률은 가계동향조사 3분기 전국 1인 이상 가구의 소득 5분위별 소비지출 12개 비목 금액으로 비중을 구했다. 그 비중을 11월 지출목적별 전년동월비에 곱해 더했다(연구소 계산). 식으로 쓰면 「분위 추정 상승률 = Σ(비목 소비지출 ÷ 소비지출 합계 × 그 비목의 11월 상승률)」이다.</p>
+<p>가계동향의 「주거·수도·광열」 「교통·운송」 「정보통신」은 소비자물가의 「주택·수도·전기·연료」 「교통」 「통신」에 대응시켰다. 나머지 아홉 비목은 같은 이름의 지출목적에 맞췄다. 소비자물가지수의 기준연도는 2020년, 가중치 기준연도는 2022년이다. 국가데이터처도 같은 두 자료로 「가구특성별 소비자물가지수」를 실험적통계로 낸다. 이 지표는 1년 단위로 작성해 이듬해에 공표한다.</p>
+<p>이 계산에는 한계가 다섯 있다. 첫째, 지출 구성은 3분기 것이고 가격은 11월 것이다. 둘째, 같은 비목 안에서 분위마다 사는 품목이 다른 점은 담지 못한다. 11월 월세 상승률(1.5%)은 주택·수도·전기·연료(2.1%)보다 낮아 1분위의 월세 비중이 크면 1분위 추정은 더 낮아진다. 국제항공료(25.2%)처럼 크게 오른 품목을 어느 분위가 더 많이 사는지도 담지 못한다.</p>
+<p>셋째, 같은 식에 소비자물가 가중치를 넣으면 2.78%가 나와 총지수 기여도 2.73%포인트와 0.05%포인트 차이가 난다. 이 방식은 공표치보다 조금 높게 나온다. 넷째, 분위별 지출 구성이 해마다 흔들린다. 5분위의 3분기 교통·운송 지출은 1년 전보다 35.1% 늘었다. 그래서 2025년 3분기 지출 구성으로도 다시 재서 함께 적었다(표 3-1). 다섯째, 가계동향조사의 표본오차는 반영하지 않았다.</p>
+<h2>3. 결과</h2>
+<h3>가. 석 달째 낮아진 상승률과 2.9% 근원물가</h3>
+<p>소비자물가 상승률은 8월 3.1%, 9월 2.9%, 10월 2.8%, 11월 2.7%로 낮아졌다. 근원물가는 같은 기간 3.4%, 2.8%, 2.8%, 2.9%다.</p>
+<p>곡물 외 농산물과 도시가스, 석유류 관련 품목 57개를 뺀 우리나라 방식 근원물가(401개 품목)는 2.8%로 10월과 같았다. 구입 빈도가 높은 144개 품목으로 만든 생활물가지수는 2.3% 올라 전체보다 0.4%포인트 낮았다.</p>
+<figure><img src="img/cpi02_01.png" alt="(그림 3-1) 소비자물가와 근원물가 상승률 추이, 2026년 8~11월(국가데이터처 자료)" loading="lazy"><figcaption>(그림 3-1) 소비자물가와 근원물가 상승률 추이, 2026년 8~11월(국가데이터처 자료)</figcaption></figure>
+<h3>나. 농산물이 낮추고 서비스와 공업제품이 올린 상승률</h3>
+<p>농축수산물은 1년 전보다 2.4% 내렸다. 농산물은 8.3%, 채소류는 13.4% 내렸고, 농산물은 전체 상승률을 0.34%포인트 낮췄다. 신선식품지수는 7.4% 내렸다.</p>
+<p>서비스는 2.7% 올라 전체 상승률에 1.51%포인트를 보탰고, 공업제품은 4.2% 올라 1.39%포인트를 보탰다. 공업제품 가운데 석유류는 11.1% 올라 0.44%포인트, 가공식품은 3.2% 올라 0.28%포인트를 차지했다.</p>
+<p>10월과 견주면 농축수산물 상승률은 -1.7%에서 -2.4%로, 석유류는 14.9%에서 11.1%로 낮아졌다. 재정경제부는 석유류 상승률이 낮아진 것을 전년도 기저효과 등의 영향으로 설명했다.</p>
+<p>재정경제부는 석유제품 최고가격제로 11월 소비자물가 상승률을 0.5%포인트 낮췄고, 이 조치가 없었다면 상승률이 3.2%였을 것으로 추정했다. 석유류 기여도 0.44%포인트는 최고가격제가 적용된 실제 가격으로 잰 값이다.</p>
+<figure><img src="img/cpi02_02.png" alt="(그림 3-2) 11월 소비자물가 상승률의 품목성질별 기여도(국가데이터처 자료)" loading="lazy"><figcaption>(그림 3-2) 11월 소비자물가 상승률의 품목성질별 기여도(국가데이터처 자료)</figcaption></figure>
+<p>개인서비스(116개 품목)는 3.5% 올라 1.20%포인트를 보탰다. 외식은 3.0%, 외식 뺀 개인서비스는 3.9% 올랐고, 기여도는 외식 뺀 개인서비스가 0.77%포인트로 외식 0.43%포인트보다 크다. 보험서비스료(13.4%)와 해외단체여행비(17.5%)가 크게 올랐고 공동주택관리비도 3.2% 올랐다.</p>
+<h3>다. 1분위와 5분위 추정 상승률 차이 0.5~0.6%포인트</h3>
+<p>11월 지출목적별 상승률은 교통 5.9%, 오락·문화 5.5%, 가정용품·가사서비스와 기타 상품·서비스 각 4.2%가 높았다. 식료품·비주류음료는 0.3%, 주류·담배는 -0.1%였다.</p>
+<p>3분기 1분위 가구는 소비지출의 22.3%를 식료품·비주류음료에, 18.4%를 주거·수도·광열에 썼다. 5분위는 같은 두 비목에 12.7%와 8.8%를 쓰고, 교통·운송에 14.2%, 교육에 10.9%를 썼다.</p>
+<p>3분기 지출 구성으로 재면 11월 추정 상승률은 1분위 2.43%, 2분위 2.65%, 3분위 2.80%다. 4분위는 2.89%, 5분위는 3.04%다(연구소 계산). 1년 전 지출 구성으로 재면 1분위 2.42%, 5분위 2.93%이고 4분위가 2.96%로 5분위보다 높다. 두 구성에서 모두 남는 것은 1분위가 5분위보다 0.5~0.6%포인트 낮다는 점이다. 대분류 12개로 잰 값이라 같은 비목 안의 품목 차이는 반영하지 못했다.</p>
+<figure><figcaption>(표 3-1) 소득 분위별 지출 비중과 11월 추정 물가 상승률(단위: %, %포인트, 연구소 계산)</figcaption><table><tr><th>구분</th><th>1분위</th><th>2분위</th><th>3분위</th><th>4분위</th><th>5분위</th><th>1·5분위 차이</th></tr><tr><td>식료품·비주류음료 비중(2026년 3분기)</td><td>22.3</td><td>18.7</td><td>16.0</td><td>15.2</td><td>12.7</td><td>-</td></tr><tr><td>교통·운송 비중(2026년 3분기)</td><td>7.1</td><td>9.2</td><td>10.3</td><td>12.6</td><td>14.2</td><td>-</td></tr><tr><td>추정 상승률(2026년 3분기 지출 구성)</td><td>2.43</td><td>2.65</td><td>2.80</td><td>2.89</td><td>3.04</td><td>0.61</td></tr><tr><td>추정 상승률(2025년 3분기 지출 구성)</td><td>2.42</td><td>2.65</td><td>2.82</td><td>2.96</td><td>2.93</td><td>0.51</td></tr></table><figcaption>자료: 국가데이터처 「2026년 3/4분기 가계동향조사」 표 1.5(2025년 구성은 같은 표의 전년동분기대비 증감률로 되돌려 구함), 「2026년 11월 소비자물가동향」 지출목적별 등락률. 전국 1인 이상 가구</figcaption></figure>
+<p>3분기 구성의 1·5분위 차이 0.61%포인트를 비목별로 나누면 식료품 비중 차이의 몫이 0.24%포인트다. 교통 비중 차이의 몫은 0.22%포인트다(연구소 계산). 몫은 「(5분위 비중 − 1분위 비중) × (비목 상승률 − 2.78%)」로 구했고, 2.78%는 소비자물가 가중치로 같은 식을 잰 값이다. 이 2.78%는 3분위 추정(2.80%)과 거의 같다.</p>
+<figure><img src="img/cpi02_07.png" alt="(그림 3-3) 소득 분위별 11월 추정 물가 상승률(국가데이터처 소비자물가동향·가계동향조사 자료, 연구소 계산)" loading="lazy"><figcaption>(그림 3-3) 소득 분위별 11월 추정 물가 상승률(국가데이터처 소비자물가동향·가계동향조사 자료, 연구소 계산)</figcaption></figure>
+<p>3분기 소득 하위 20% 가구는 평균 가구원 1.32명, 가구주 나이 62.4세다. 아래 비교는 1년 전 같은 가구가 아니라 1년 전 하위 20% 가구와 견준 것이다.</p>
+<p>이 분위의 월평균 소득은 127만 7,000원으로 1년 전 하위 20% 가구보다 2.7% 적고, 근로소득은 9.2% 적다. 처분가능소득은 106만 5,000원으로 5.4% 적고, 세금·사회보험료·이자 따위의 비소비지출은 21만 2,000원으로 13.8% 많다. 평균소비성향은 132.3%로 1년 전보다 9.2%포인트 높다.</p>
+<h3>라. 인천 2.5%, 외식 뺀 개인서비스 4.0%</h3>
+<p>인천 소비자물가지수는 120.51(2020년=100)로 전월보다 0.3% 내렸고, 1년 전보다 2.5% 올랐다. 10월 인천 상승률 2.7%보다 0.2%포인트 낮고 전국 2.7%보다도 0.2%포인트 낮다. 서울은 2.5%, 경기는 2.7%이고, 세종 2.2%와 대구 2.4% 다음으로 서울과 인천이 낮았다.</p>
+<p>인천의 외식 뺀 개인서비스는 10월과 11월 모두 4.0%다. 11월에는 서울이 3.5%에서 4.0%로 올라 인천과 같아졌고, 경기는 3.4%에서 3.7%로, 전국은 3.6%에서 3.9%로 올랐다.</p>
+<p>전남광주통합을 하나로 센 16개 시도로 넓히면 충북 4.7%, 울산 4.6%, 전북 4.3%, 부산·대전 4.2%, 충남 4.1%가 인천보다 높다. 서울과 경남은 인천과 같다.</p>
+<figure><img src="img/cpi02_03.png" alt="(그림 3-4) 외식 뺀 개인서비스 상승률, 전국과 수도권 10월·11월(국가데이터처 자료)" loading="lazy"><figcaption>(그림 3-4) 외식 뺀 개인서비스 상승률, 전국과 수도권 10월·11월(국가데이터처 자료)</figcaption></figure>
+<p>인천 외식은 2.7%에서 3.0%로 올라 전국 3.0%와 같고, 공공서비스(전국 기준 30개 품목)는 1.4%에서 1.6%로 올랐다. 전월과 견주면 인천 개인서비스는 0.4% 내렸다. 외식은 0.3% 올랐고 외식 뺀 개인서비스는 0.9% 내려 전국(-0.7%)보다 더 내렸다.</p>
+<figure><img src="img/cpi02_04.png" alt="(그림 3-5) 인천 개인서비스·공공서비스 상승률 10월·11월(국가데이터처 자료)" loading="lazy"><figcaption>(그림 3-5) 인천 개인서비스·공공서비스 상승률 10월·11월(국가데이터처 자료)</figcaption></figure>
+<p>국가데이터처는 지역별 지수로 지역 사이의 물가 수준을 비교하는 것은 적절하지 않다고 밝혔다. 이 브리핑은 지역마다 1년 전과 견준 상승률만 비교했다.</p>
+<p>인천시는 12월 3일 남동구 인천기독교여자청년회 대강당에서 제31회 소비자의 날 기념식을 열었다. 박찬대 시장은 "물가 안정과 지역화폐, 안전한 먹거리와 친환경 소비는 모두 시민들의 장바구니와 맞닿은 과제"라고 말했다.</p>
+<figure><img src="img/cpi02_06.jpg" alt="제31회 소비자의 날 기념식 무대. 화면에 「소비자 권익 거버넌스 실현」이 떠 있다. 2026년 12월 3일 남동구 인천기독교여자청년회 대강당(인천시 제공)" loading="lazy"><figcaption>제31회 소비자의 날 기념식 무대. 화면에 「소비자 권익 거버넌스 실현」이 떠 있다. 2026년 12월 3일 남동구 인천기독교여자청년회 대강당(인천시 제공)</figcaption></figure>
+<figure><img src="img/cpi02_05.jpg" alt="인천시가 2026년 12월 3일 남동구 인천기독교여자청년회 대강당에서 연 제31회 소비자의 날 기념식에서 참석자들이 「2028 G20 정상회의 이제는 인천!」 손팻말을 들고 서 있다(인천시 제공)" loading="lazy"><figcaption>인천시가 2026년 12월 3일 남동구 인천기독교여자청년회 대강당에서 연 제31회 소비자의 날 기념식에서 참석자들이 「2028 G20 정상회의 이제는 인천!」 손팻말을 들고 서 있다(인천시 제공)</figcaption></figure>
+<h2>4. 해석</h2>
+<p>재정경제부는 내구재·서비스 가격 동향을 관계부처와 함께 점검하고, 이상기후·전염병 등에 따른 농축수산물 품목별 영향을 확인해 수급관리를 하겠다고 밝혔다.</p>
+<p>(연구소 판단) 11월 2.7%는 최고가격제와 농산물 하락이 함께 낮춘 숫자다. 재정경제부 추정대로라면 최고가격제가 없었을 때 상승률은 3.2%였고, 농산물은 1년 전 대비 상승률을 0.34%포인트 낮췄다. 식료품과 에너지를 모두 뺀 근원물가는 2.9%로 10월보다 0.1%포인트 높았다.</p>
+<p>(연구소 판단) 대분류 지출 구성으로 잰 11월 물가는 1분위가 5분위보다 0.5~0.6%포인트 덜 올랐다고 추정한다. 그러나 3분기 하위 20% 가구의 처분가능소득은 1년 전 하위 20% 가구보다 5.4% 적고 비소비지출은 13.8% 많다. 물가가 덜 오른 것만으로 소득 하위 가구의 살림이 나아졌다고 보기 어렵다.</p>
+<p>(연구소 판단) 인천의 외식 뺀 개인서비스 4.0%는 수도권에서는 서울과 함께 가장 높지만, 16개 시도 가운데 인천보다 높은 곳이 여섯이다. 전국에서 크게 오른 보험서비스료(13.4%)와 해외단체여행비(17.5%)는 지방정부가 가격에 관여하기 어려운 품목이다. 인천에서 이 부문을 무엇이 끌어올렸는지는 인천 품목별 지수로 따로 나눠 봐야 한다.</p>
+<h2>5. 제언</h2>
+<h3>가. 국회 — 가구특성별 소비자물가지수 월별 공표 요구</h3>
+<p>국가데이터처는 가구특성별 소비자물가지수를 1년 단위로 작성해 이듬해에 공표한다. 이번 추정에서 11월 1분위와 5분위의 차이는 0.5~0.6%포인트였다. 국가데이터처를 소관하는 국회 상임위원회가 업무보고 질의에서 가중치는 연간으로 두고 지수는 매월 공표하라고 요구하기를 제안한다.</p>
+<h3>나. 인천시 — 외식 뺀 개인서비스 품목 분해와 소관별 공개</h3>
+<p>인천시가 국가데이터처 인천 품목별 지수로 외식 뺀 개인서비스 품목을 나눠 분기마다 누리집에 공개하기를 제안한다. 품목은 시와 군·구가 감독하는 품목(공동주택관리비), 인천광역시교육청 소관 품목(학원비), 전국 단위 시장 품목(보험서비스료·해외단체여행비)으로 가른다.</p>
+<h3>다. 인천시의회 — 분기 물가 점검</h3>
+<p>인천시의회 소관 상임위원회가 나목의 공개 결과를 분기마다 보고받고, 시와 군·구가 감독하는 품목의 상승 원인을 함께 점검하기를 제안한다.</p>
+<div class="refs"><h3>참고문헌</h3><h4>공식 발표자료</h4><ul><li>「2026년 11월 소비자물가동향」 보도자료와 통계표, 국가데이터처, 2026.12.2., https://mods.go.kr/board.es?mid=a10301010000&amp;bid=213&amp;list_no=448189&amp;act=view</li><li>「2026년 10월 소비자물가동향」 보도자료, 국가데이터처, 2026.11.3., https://mods.go.kr/board.es?mid=a10301010000&amp;bid=213&amp;act=view&amp;list_no=447801</li><li>「2026년 3/4분기 가계동향조사 결과」 보도자료와 통계표(표 1.5 전국가구 소득 5분위별 가계수지), 국가데이터처, 2026.11.26., https://mods.go.kr/board.es?mid=a10301040100&amp;bid=214&amp;act=view&amp;list_no=448110</li><li>「가구특성별 소비자물가지수」 실험적통계(2023-002호) 안내, 국가데이터처, 국가통계포털, https://kosis.kr/statisticsList/experimentStatistical.do</li><li>「2025년 소비자물가지수 개편 실시」 보도자료, 국가데이터처, 2026.7.7., https://mods.go.kr/board.es?mid=a10301010000&amp;bid=213&amp;list_no=445795&amp;act=view</li><li>「'26.11월 소비자물가 동향」 보도자료, 재정경제부, 2026.12.2., https://mofe.go.kr/nw/nes/detailNesDtaView.do?menuNo=4010100&amp;searchNttId1=MOSF_000000000080117&amp;searchBbsId1=MOSFBBS_000000000028</li><li>「통화정책방향」, 한국은행, 2026.11.26., https://www.bok.or.kr/portal/bbs/P0000559/view.do?depth=200690&amp;menuNo=200690&amp;nttId=11067084&amp;programType=newsData&amp;relate=Y</li><li>「인천시, 제31회 소비자의 날 기념식 개최… 소비자단체와 권익 증진 논의」 보도자료, 인천광역시 경제정책과, 2026.12.3., https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016142813</li></ul><h4>[사진 출처]</h4><ul><li>[사진1·2] 「인천시, 제31회 소비자의 날 기념식 개최… 소비자단체와 권익 증진 논의」, 인천광역시 보도자료(경제정책과, 공공누리 제1유형), 2026.12.3., https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016142813</li></ul><h4>[도표 출처]</h4><ul><li>(그림 3-1)·(그림 3-2) 국가데이터처 「2026년 11월 소비자물가동향」, (그림 3-3) 같은 자료 지출목적별 등락률과 「2026년 3/4분기 가계동향조사」 표 1.5로 연구소 계산, (그림 3-4)·(그림 3-5) 국가데이터처 「2026년 11월 소비자물가동향」·「2026년 10월 소비자물가동향」 지역별 공공 및 개인서비스 등락률. 모두 AI경제저널 작성(연구소 브리핑에 함께 실음)</li></ul></div> </div>
+ <div class="af"> <p class="ai">※ 이 보고서는 AI 프로그램 클로드를 활용해 작성했습니다.</p> <h3>관련기사</h3><ul class="rel"><li><a href="cpi01.html">[물가] 장바구니 재료값은 내리는데 차림값은 오른다</a></li><li><a href="icpi01.html">인천 10월 소비자물가 2.7% 올라…외식 뺀 개인서비스는 4.0%로 수도권 최고</a></li><li><a href="csi01.html">[소비심리 브리핑] 금리 인상 열흘 전 소비자심리지수 103.1, 두 달 연속 하락</a></li><li><a href="brate01.html">기준금리 3.25%로 0.25%포인트 인상, 새 가계대출 76%는 변동금리</a></li></ul> <div class="by"><div class="who"><b>김갑봉 소장</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#소비자물가</span><span>#근원물가</span><span>#생활물가</span><span>#소득분위</span><span>#가계동향</span><span>#개인서비스</span><span>#석유제품최고가격제</span><span>#인천물가</span><span>#국가데이터처</span><span>#물가브리핑</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 임시00155(인천광역시) · 등록일 2026년 11월 10일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
