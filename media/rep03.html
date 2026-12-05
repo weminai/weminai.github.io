@@ -1,0 +1,79 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다. ★ 이 주석에 꺾쇠 태그를 적지 않는다 — 바꿔 넣기가 주석 속 글자를 잡아 쪽이 하얗게 된 일(2026-11-05)
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ {{ }} 칸을 채운다
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[11월 보고서] 인천 15~64세 고용률 국내 수준 도달, 3분기 국내 하위 20% 가구 노동소득 9.2% 감소 · 경세제민 AI·경제 연구소</title>
+<meta name="description" content="경세제민연구소 11월 보고서 요약">
+<link rel="canonical" href="https://weminai.com/media/rep03.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[11월 보고서] 인천 15~64세 고용률 국내 수준 도달, 3분기 국내 하위 20% 가구 노동소득 9.2% 감소">
+<meta property="og:description" content="경세제민연구소 11월 보고서 요약">
+<meta property="og:url" content="https://news.weminai.com/media/rep03.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/rep03_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+  <div class="kick">11월 보고서</div>
+ <h1>[11월 보고서] 인천 15~64세 고용률 국내 수준 도달, 3분기 국내 하위 20% 가구 노동소득 9.2% 감소</h1>
+ <div class="byl"><span class="nm">김갑봉 소장</span><span class="dt">입력 2026.12.05</span><span class="dt">업데이트 2026.12.05 19:04</span></div>
+
+ <div class="subs"><p>경세제민연구소 11월 보고서 요약</p><p>자영업자 2만명 감소, 새 가계대출 76.2% 변동금리, 실질 예금금리 0.80%</p></div>
+ <div class="body">
+<figure><img src="img/img/rep03_01.jpg" alt="인천 청년도약기지 청년인턴 수료식 참석자들의 기념사진" loading="lazy"><figcaption>인천 청년도약기지 청년인턴 4기 수료식 참석자들이 지난 11월 27일 남동구 구월동에서 기념사진을 찍고 있다. 사진 인천광역시(공공누리 제1유형).</figcaption></figure>
+<h2>요약</h2>
+<p>경세제민 AI·경제 연구소가 11월 보고서를 냈다. 연구소가 매달 내는 정기 보고서의 둘째 호다. 10월 통계를 기준으로 시민 살림에 닿는 숫자를 여덟 꼭지로 읽고, 숫자마다 기관 원문과 세 번 맞췄다.</p>
+<p>2026년 10월 인천 15~64세 고용률은 70.4%로 국내 70.4%와 같아졌다. 10월호에서 −0.5%포인트였던 격차가 한 달 만에 0.0%포인트가 됐다. 인천 실업률은 2.2%로 0.6%포인트 내렸다. 그러나 10월 인천 자영업자는 27만7,000명으로 1년 전보다 2만명(6.8%) 줄었다.</p>
+<figure><img src="img/img/rep03_c1.png" alt="2026년 10월 국내와 인천의 고용률·실업률과 자영업자 증감 막대그래프" loading="lazy"><figcaption>2026년 10월 고용 — 국내와 인천(15~64세 고용률, 실업률, 자영업자 증감). 자료 국가데이터처, 경인지방데이터청</figcaption></figure>
+<p>11월 26일 나온 3분기 가계동향에서 국내 소득 하위 20% 가구의 월평균 소득은 127만7,000원으로 1년 전보다 2.7% 줄었고, 노동소득(근로소득)은 9.2% 줄었다. 같은 분기 상위 20% 가구의 노동소득은 4.9% 늘었다. 일자리 숫자가 나아진 달에 가장 아래 가구의 일해서 번 돈은 줄었다.</p>
+<p>10월 생산자물가는 1년 전보다 7.2%, 소비자물가는 2.8% 올라 연구소가 셈한 전가 간격은 4.4%포인트다. 9월 4.7%포인트보다 좁아졌다. 11월 소비자물가는 2.7%로 석 달째 오름폭이 줄었으나 근원물가는 2.9%로 높아졌다.</p>
+<figure><img src="img/img/rep03_c2.png" alt="9월과 10월 생산자물가와 소비자물가 상승률 막대그래프" loading="lazy"><figcaption>생산자물가와 소비자물가(전년동월비), 9월·10월. 간격은 연구소 계산. 자료 한국은행, 국가데이터처</figcaption></figure>
+<p>한국은행은 11월 26일 기준금리를 연 3.25%로 올렸다. 올해 세 번째 인상이다. 10월 예금은행 새 가계대출 금리는 연 5.02%로 2025년 12월보다 0.67%포인트 높아, 새로 빌리는 사람은 1억원당 월 이자가 5만5,833원 더 든다(연구소 계산). 10월 새 가계대출의 76.2%는 변동금리다.</p>
+<figure><img src="img/img/rep03_c3.png" alt="기준금리와 예금은행 새 대출·예금 금리 막대그래프" loading="lazy"><figcaption>기준금리와 예금은행 새 대출·예금 금리(신규취급액 기준). 자료 한국은행</figcaption></figure>
+<p>10월 새 저축성수신금리 3.62%에서 물가를 빼면 실질 예금금리는 0.80%다(연구소 계산). 인천 아파트 전셋값은 11월 23일까지 올해 4.97% 올라 매매 0.76%를 크게 웃돌았고, 전세-매매 간격 4.21%포인트는 나라 전체의 3.5배다. 인천시는 11월 23일 미추홀구·제물포구 고도지구 세 곳 약 111만㎡ 폐지안의 열람을 12월 21일까지 받는다.</p>
+<p>10월 나라 수출은 1년 전보다 93.9% 늘었고, 인천 수출은 23.6% 늘었다. 반도체를 뺀 인천 수출은 4.8% 느는 데 그쳤다. 3분기 수출 상위 10대 기업의 무역집중도는 60.9%다.</p>
+<figure><img src="img/img/rep03_c4.png" alt="10월 수출 증가율, 나라 전체·인천·인천 반도체 제외 막대그래프" loading="lazy"><figcaption>10월 수출 증가율 — 나라 전체, 인천, 인천(반도체 제외). 자료 관세청, 한국은행 인천본부</figcaption></figure>
+<p>9월 말까지 관리재정수지는 32.0조원 적자다. 정부는 2027년 추가세수 158조4,720억원을 모두 미래대응기금에 넣도록 편성했고, 기금에 넣는 추가세수를 지방교부세 산정 대상 내국세에서 뺀다. 인천시 재정담당관은 인천 보통교부세가 약 9,250억원 줄 수 있다는 추계를 내놨다.</p>
+<figure><img src="img/img/rep03_c5.png" alt="2027년 미래대응기금 추가세수의 쓰임 막대그래프" loading="lazy"><figcaption>2027년 미래대응기금 추가세수 158조4,720억원의 쓰임. 자료 국회예산정책처</figcaption></figure>
+<h2>제언</h2>
+<p>연구소의 제언은 세 가지다. 첫째, 인천시가 지역별고용조사의 군·구 고용 표와 국세청의 군·구 단위 사업자 등록·폐업 자료를 묶어 반기마다 공개하기를 제안한다. 어느 골목이 비는지 알아야 상품권과 금융 지원을 그곳에 댈 수 있다.</p>
+<p>둘째, 금리 인상의 부담은 변동금리 대출을 진 가계에 먼저 간다. 금융위원회와 한국주택금융공사가 정책금융의 금리 감면과 고정금리 전환 지원을 소득 하위 가구 가운데 변동금리 대출을 진 가계에 먼저 가게 설계하기를 제안한다.</p>
+<p>셋째, 국회가 미래대응기금법 후속 개정에서 지방교부세 감소분을 법으로 보전하는 기준을 정하기를 제안한다. 보전 기준은 자치단체별 세입구조를 반영해 정해야 한다.</p>
+<h2>이 보고서에 대하여</h2>
+<p>원문은 여덟 꼭지와 가공 지표 여덟(경세제민 살림지수), 해석 꼭지 「11월의 숫자가 경제에 말하는 것」, 제언 셋을 담았으며 회원께 드린다. 숫자는 모두 기관 원문으로 맞췄다. 꼭지 「집값과 전세」 「내 동네가 바뀐다」는 연구소 도시계획·부동산 데스크가 썼다. 다음 호는 12월 마지막 평일에 낸다.</p>
+<div class="refs" style="overflow-wrap:anywhere"><h3>참고문헌</h3><ul><li>경인지방데이터청(2026.11.11). 「2026년 10월 인천광역시 고용동향」.</li><li>국가데이터처(2026.11.11). 「2026년 10월 고용동향」.</li><li>국가데이터처(2026.11.26). 「2026년 3/4분기 가계동향조사 결과」.</li><li>국가데이터처(2026.11.3·12.2). 「2026년 10월·11월 소비자물가동향」.</li><li>한국은행(2026.11.20). 「2026년 10월 생산자물가지수(잠정)」.</li><li>한국은행 금융통화위원회(2026.11.26). 「통화정책방향」.</li><li>한국은행(2026.11.25). 「2026년 10월 금융기관 가중평균금리」.</li><li>관세청(2026.11.16). 「2026년 10월 월간 수출입 현황(확정치)」.</li><li>한국은행 인천본부(2026.11.9). 「최근 인천지역 실물경제동향(2026.11월)」.</li><li>기획예산처(2026.11.12). 「월간 재정동향」 2026년 11월호.</li><li>국회예산정책처(2026.10.30). 「2027년도 예산안 총괄 분석 Ⅱ」.</li><li>한국부동산원(2026.11.26). 「2026년 11월 4주 주간 아파트가격 동향」.</li></ul></div>
+</div>
+ <div class="af">
+<h3>관련기사</h3><ul class="rel"><li><a href="rep02.html">[10월 보고서] 나라 소득은 18.8% 늘었는데 인천 자영업자는 2만6500명 줄었다</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#11월보고서</span><span>#경세제민살림지수</span><span>#인천경제</span><span>#고용률</span><span>#자영업자</span><span>#가계동향</span><span>#노동소득</span><span>#기준금리</span><span>#전세</span><span>#미래대응기금</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+
+
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 임시00155(인천광역시) · 등록일 2026년 11월 10일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
