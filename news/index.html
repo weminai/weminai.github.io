@@ -309,7 +309,7 @@ fetch('/data/posts.json',{cache:'no-cache'}).then(function(r){return r.json();})
     use(tp); var rest=arr.filter(function(p){ return p!==tp; }).slice(0,2).map(use);
     return h+'<a href="'+href(tp["파일"])+'">'+img(tp,1)+'<h4>'+ttl(tp)+'</h4></a><ul>'+rest.map(function(p){ return '<li><a href="'+href(p["파일"])+'">'+ttl(p)+'</a></li>'; }).join('')+'</ul></div>';
   }).join('')+'<div class="sc wide"><div class="sh">함께 만드는 신문</div><div class="sp">광고에 기대지 않고 독자의 후원으로 만듭니다.<a style="background:#F07B12" href="/news/member.html">후원하기</a><a style="border:1px solid #fff" href="/news/tip.html">기사 제보</a></div></div>';
-  (function(){ var b=document.getElementById('serBox'); if(!b) return; var sl=list.filter(function(p){ return p["섹션"]==="기획연재"; }), o=0, hold=false;
+  (function(){ var b=document.getElementById('serBox'); if(!b) return; var sl=list.filter(function(p){ return p["섹션"]==="기획연재" && free(p); }), o=0, hold=false;
     var draw=function(){ var n=sl.length, w=[]; for(var t=0;t<Math.min(3,n);t++) w.push(sl[(o+t)%n]); var tp=w[0];
       b.innerHTML='<a href="'+href(tp["파일"])+'">'+img(tp,1)+'<h4>'+ttl(tp)+'</h4></a><ul>'+w.slice(1).map(function(p){ return '<li><a href="'+href(p["파일"])+'">'+ttl(p)+'</a></li>'; }).join('')+'</ul>'; };
     draw(); b.addEventListener('mouseenter',function(){ hold=true; }); b.addEventListener('mouseleave',function(){ hold=false; });
