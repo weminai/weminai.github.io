@@ -1,0 +1,91 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>2025년 영업이익 8811억원 인천공항공사, 자회사 노조 1인 시위 · AI경제저널</title>
+<meta name="description" content="세 자회사 위수탁 거래 7154억원, 공사 별도 매출 대비 24.1%">
+<link rel="canonical" href="https://news.weminai.com/media/icsub01.html">
+<meta property="og:type" content="article"><meta property="og:title" content="2025년 영업이익 8811억원 인천공항공사, 자회사 노조 1인 시위">
+<meta property="og:description" content="세 자회사 위수탁 거래 7154억원, 공사 별도 매출 대비 24.1%">
+<meta property="og:url" content="https://news.weminai.com/media/icsub01.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/icsub01_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "2025년 영업이익 8811억원 인천공항공사, 자회사 노조 1인 시위", "datePublished": "2026-12-07T14:48:00+09:00", "dateModified": "2026-12-07T14:48:00+09:00", "author": {"@type": "Person", "name": "김갑봉", "url": "https://news.weminai.com/"}, "publisher": {"@type": "Organization", "name": "AI경제저널", "url": "https://news.weminai.com/"}, "mainEntityOfPage": "https://news.weminai.com/media/icsub01.html", "image": ["https://news.weminai.com/media/img/icsub01_01.jpg"], "description": "인천국제공항공사가 2025년 연결 영업이익 8811억원을 낸 해, 세 자회사와 위수탁 거래는 7154억원으로 공사 별도 매출 대비 24.1%였고 두 자회사는 적자를 냈다. 공사 이사회 결산 안건에서는 자회사 적자를 두고 「낙관적 예산편성」 발언이 나왔고, 자회사 노조는 12월 7일 1인 시위를 시작했다."}</script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">경제</div>
+ <h1>2025년 영업이익 8811억원 인천공항공사, 자회사 노조 1인 시위</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.07</span><span class="dt">업데이트 2026.12.07 14:48</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>세 자회사 위수탁 거래 7154억원, 공사 별도 매출 대비 24.1%</p><p>적자 자회사 두 곳, 이사회 참석자 「낙관적 예산편성」 발언</p><p>쟁의행위 찬성 86.12%, 12월 성수기 투쟁 예고</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 2026년 12월 7일 오전 인천공항 제1여객터미널 교통센터에 피켓 하나가 섰다. 「노동자들이 죽어가는 인천공항 이재명 정부가 해결하라!」. 민주노총 공공운수노조 인천공항지역지부(지부장 정안석)가 이날 시작한 1인 시위다.</p>
+<p>지부는 연속 야간노동을 강제하는 교대제와 인력 부족을 인천국제공항공사가 방치한다고 주장했다. 공사가 「불법 파견 소지가 있다」 「자회사 경영권에 해당한다」 「원청교섭 의제가 아니다」라며 책임을 피해 왔다는 것이 지부 설명이다.</p>
+<figure><img src="img/icsub01_01.jpg" alt="12월 7일 오전 인천공항 제1여객터미널 교통센터에 선 민주노총 공공운수노조 인천공항지역지부 1인 시위 피켓." loading="lazy"><figcaption>12월 7일 오전 인천공항 제1여객터미널 교통센터에 선 민주노총 공공운수노조 인천공항지역지부 1인 시위 피켓.</figcaption></figure>
+<h2>공사 매출 4분의 1 가까운 세 자회사 위수탁 거래</h2>
+<p>공사는 2025년 연결 기준 매출 3조672억원, 영업이익 8811억원을 올렸다. 연결이 아닌 공사 별도 결산서상 매출은 2조9684억원으로 1년 전보다 16.5% 늘었다.</p>
+<p>2025년 한 해 공사와 세 자회사 사이 위수탁 거래액은 7154억5700만원이다. 인천공항시설관리 3318억원, 인천국제공항보안 2390억원, 인천공항운영서비스 1446억원이고, 모두 수의계약이다.</p>
+<p>세 자회사 위수탁 거래액은 공사 별도 매출 대비 24.1%다. 세 곳은 공사가 2017~2020년 용역 노동자를 정규직으로 전환하며 세운 100% 자회사다.</p>
+<h2>적자 두 곳과 이사회 참석자 발언</h2>
+<p>공사 자회사 일곱 곳 가운데 2025년 적자를 낸 곳은 둘이다. 인천공항시설관리가 당기순손실 4억원, 인천공항운영서비스가 26억원을 냈다. 인천국제공항보안은 19억원 흑자였다.</p>
+<p>지부가 보도자료에 붙인 공사 이사회 자료에는 2025회계연도 결산서 승인 안건 참석자 발언 요지가 있다. 「연결 경영성과 중 자회사 적자 발생 관련하여, 낙관적 예산편성에 기인한 것으로 보이므로 경영정상화 계획 수립 등 개선 필요」.</p>
+<p>이사회는 결산서를 원안대로 의결했다. 같은 첨부자료 의결 제2026-22호는 공사 직원 복지에 쓰는 사내근로복지기금 출연안이다. 이사회는 재정경제부가 8월 18일 확정해 통보한 대로 2025년 조정 세전순이익의 1.05%인 89억8000만원을 출연하는 안을 받아들였다.</p>
+<p>지부는 「인천공항공사의 위탁사업비 외에 별도의 수익구조가 존재하지 않는 자회사의 경영악화는 곧 모·자회사 불공정계약 구조에서 기인」한다고 주장했다.</p>
+<p>지부는 기금 출연을 자회사 임금 동결·복지 축소와 맞세웠다. 세 자회사는 2025년 임금을 동결하고 복지를 줄였으며, 2026년에도 경영악화를 이유로 적정임금 인상과 복리후생 차별 해소가 어렵다는 입장이라고 지부는 밝혔다.</p>
+<figure><img src="img/icsub01_02.jpg" alt="인천국제공항 전경." loading="lazy"><figcaption>인천국제공항 전경.</figcaption></figure>
+<h2>3조2교대 개편 둘러싼 원청교섭</h2>
+<p>지부 요구는 주간·주간·야간·야간·비번·휴식의 3조2교대를 주간·야간·비번·휴식의 4조2교대로 바꾸는 것이다. 경인일보는 10월 29일 탑승교 운영 노동자 2명이 10월 잇따라 쓰러졌다고 전했다.</p>
+<p>개정 노동조합법은 3월 10일부터 근로계약 당사자가 아니어도 근로조건을 실질적이고 구체적으로 지배·결정할 수 있는 지위에 있는 자를 그 범위에서 사용자로 본다.</p>
+<p>인천지방노동위원회는 4월 8일 공사와 7개 하청 노조가 낸 교섭단위 분리 신청 사건을 결정하며 산업안전 의제에서 원청인 공사의 사용자성을 인정했다고 뉴시스가 전했다.</p>
+<p>김범호 당시 사장 직무대행은 10월 22일 국정감사에서 공사 정규직과 자회사 노동자 사이 교대제 차이 지적에 「관련법과 절차에 따라 검토하겠다」고 답했다고 경인일보가 전했다.</p>
+<p>공사는 10월 23일 자회사 하루 파업 때 낸 보도자료에서 인천공항시설관리·인천공항운영서비스 노동자 6000여명 가운데 900여명 참여를 예상하고, 노조 요구를 「근로시간 및 교대제 운영 방식 개편 등」으로 적었다.</p>
+<p>공사는 11월 10일 7차 실무교섭에서 「산업안전 의제에 한해 교섭하며, 교대제 개편은 산업안전 의제가 아니다」라는 입장을 지켰다고 인천투데이가 11월 18일 전했다. 같은 보도를 보면 인천지방노동위원회는 11월 12일 노사 입장 차가 크다며 조정을 끝냈다.</p>
+<p>공사는 7일 오후 2시 35분 현재 이번 시위에 관한 입장을 누리집에 내지 않았다. 공사에 따로 입장을 묻지는 않았다.</p>
+<p>지부는 11월 26일부터 12월 2일까지 공사를 상대로 쟁의행위 찬반투표를 해 투표율 83.55%, 찬성률 86.12%로 가결했다. 9일 세 자회사와 본교섭, 10일 국토교통부 간담회를 거쳐 다음 주부터 12월 성수기 투쟁 수위를 높인다고 지부는 밝혔다.</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>민주노총 공공운수노조 인천공항지역지부, 「죽음의 공항, 이대로 방치할 것인가? 인천공항공사 규탄·정부책임 촉구 행동 돌입!」 보도자료(첨부 인천국제공항공사 이사회 2026-3차·10차 자료), 2026.12.7., <a href="https://t.me/kptu1218/716" target="_blank" rel="noopener">https://t.me/kptu1218/716</a></li><li>민주노총 공공운수노조 인천공항지역지부 홍보채널, 쟁의행위 찬반투표 일정·성수기 투쟁 예고 공지, 2026.11.18., <a href="https://t.me/kptu1218/709" target="_blank" rel="noopener">https://t.me/kptu1218/709</a></li><li>민주노총 공공운수노조 인천공항지역지부, 「‘야간노동자 건강 보호 방안’ 발표 환영! 인천국제공항 자회사 노동자 교대제 개편 시급」 보도자료, 2026.12.1., <a href="https://t.me/kptu1218/712" target="_blank" rel="noopener">https://t.me/kptu1218/712</a></li><li>민주노총 공공운수노조 인천공항지역지부 홍보채널, 쟁의행위 찬반투표 결과 공지(투표율 83.55%, 찬성률 86.12%), 2026.12.2., <a href="https://t.me/kptu1218/715" target="_blank" rel="noopener">https://t.me/kptu1218/715</a></li><li>인천국제공항공사, 「요약 손익계산서(2026년 3/4분기 공시, 2026년 반기 실적까지)」, ALIO, 2026.12.7. 확인, <a href="https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0105&amp;reportFormRootNo=3130" target="_blank" rel="noopener">https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0105&amp;reportFormRootNo=3130</a></li><li>인천국제공항공사, 「투자 및 출자 현황(2026년 1/4분기 공시, 기준일 2025.12.31)」 해당연도 타법인 투·출자 현황·연간 주요 거래내역, ALIO, 2026.12.7. 확인, <a href="https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0105&amp;reportFormRootNo=31901" target="_blank" rel="noopener">https://www.alio.go.kr/item/itemReportTerm.do?apbaId=C0105&amp;reportFormRootNo=31901</a></li><li>인천국제공항공사, 「인천공항공사, 자회사 파업 대비 비상대응체계 구축」 보도자료, 2026.10.23., <a href="https://www.airport.kr/bbs/co_ko/84/139646/artclView.do" target="_blank" rel="noopener">https://www.airport.kr/bbs/co_ko/84/139646/artclView.do</a></li><li>인천국제공항공사, 보도자료 목록, 2026.12.7. 14시 35분 확인, <a href="https://www.airport.kr/co_ko/664/subview.do" target="_blank" rel="noopener">https://www.airport.kr/co_ko/664/subview.do</a></li><li>「노동조합 및 노동관계조정법」 제2조 [시행 2026.3.10.] [법률 제21045호, 2025.9.9., 일부개정], 국가법령정보센터, <a href="https://www.law.go.kr/법령/노동조합및노동관계조정법" target="_blank" rel="noopener">https://www.law.go.kr/법령/노동조합및노동관계조정법</a></li></ul><h4>[사진 출처]</h4><ul><li>[사진1] 민주노총 공공운수노조 인천공항지역지부 제공(2026.12.7. 보도자료 첨부 사진)</li><li>[사진2] 인천국제공항공사 2026.10.23. 보도자료 별첨 「인천공항 전경 사진」, <a href="https://www.airport.kr/bbs/co_ko/84/139646/artclView.do" target="_blank" rel="noopener">https://www.airport.kr/bbs/co_ko/84/139646/artclView.do</a></li></ul></div>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="gil02.html">[경세제민의 길] 공사 4조2교대 자회사 3조2교대, 인천공항의 두 얼굴</a></li><li><a href="nwg01.html">야간노동 자율 권고, 국정과제 75번 문구와 대조</a></li><li><a href="avb02.html">[항공 브리핑] 인천공항공사 상반기 영업이익 4954억원, 42.9% 증가</a></li><li><a href="icsyn01.html">박남춘 인천공항사장 취임, 연말 총파업 예고와 허브 과제</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#인천국제공항공사</span><span>#인천공항자회사</span><span>#인천공항시설관리</span><span>#인천공항운영서비스</span><span>#인천국제공항보안</span><span>#위수탁계약</span><span>#사내근로복지기금</span><span>#원청교섭</span><span>#쟁의행위</span><span>#연속야간노동</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p>
+</div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 임시00155(인천광역시) · 등록일 2026년 11월 10일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
