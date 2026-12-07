@@ -75,7 +75,7 @@ section.blk:has(#t10a) .li{padding-top:7px}
 .side ol li a{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.45;font-weight:600}
 .side ol li a:before{counter-increment:n;content:counter(n);color:var(--red);font-weight:900;font-size:17px;min-width:14px}
 .card{background:#fff;border:1px solid var(--line);padding:14px;margin-top:18px}.card.rep{border-top:3px solid var(--cob)}
-.card .cimg{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 30%;margin:8px 0 2px;background:#eee}.card.col a{display:block;color:inherit;text-decoration:none}.card.col .ci{transition:opacity .5s}.card.col .ci.fade{opacity:0}.card.col .dots{margin-top:8px;display:flex;gap:5px}.card.col .dots i{width:6px;height:6px;border-radius:50%;background:#ccc}.card.col .dots i.on{background:var(--acc)}
+.card .cimg{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 30%;margin:8px 0 2px;background:#eee}.card.col a{display:block;color:inherit;text-decoration:none}.card.col .ci{transition:opacity .5s}.card.col .ci.fade{opacity:0}.card.col .dots{margin-top:8px;display:flex;gap:5px}.card.col .dots i{cursor:pointer;width:6px;height:6px;border-radius:50%;background:#ccc}.card.col .dots i.on{background:var(--acc)}
 .card .cl{font-size:12px;font-weight:900;letter-spacing:1px;color:var(--acc)}.card.rep .cl{color:var(--cob)}
 .card h5{font-family:"Noto Serif KR","Noto Serif CJK KR",serif;font-size:16px;margin:6px 0;line-height:1.4}.card p{font-size:12.5px;color:var(--sub);margin:0}.card .who{margin-top:8px;font-size:12px;color:var(--mute);font-weight:700}
 .tipbox{background:var(--deep);color:#fff;padding:16px;margin-top:18px;font-size:13.5px;line-height:1.55}.tipbox b{color:#F4C95D}
@@ -266,12 +266,20 @@ fetch('/data/posts.json',{cache:'no-cache'}).then(function(r){return r.json();})
     if(p) use(p); return [s,p]; }); });
   var row=function(x){ var s=x[0], p=x[1]; if(!p) return '<a class="li" href="'+K(s)+'"><div><div class="k"><span class="s">'+esc(s)+'</span></div><span class="t">'+esc(MSG0[s]||"첫 기사를 준비하고 있습니다")+'</span></div></a>';
     return '<a class="li" href="'+href(p["파일"])+'"><div>'+K3(p,s)+'<span class="t">'+ttl(p)+'</span></div>'+img(p,1)+'</a>'; };
+  // 좌우로 밀기 — 2026-12-07 소장님 「슬라이드로 좌우로 밀기가 가능해야 합니다」. 돌아가는 칸(칼럼·기획연재·심층·이어서 읽기)을 손가락·마우스로 좌우로 밀면 다음·앞 글로 넘긴다. 세로 스크롤은 그대로
+  var sw=function(el,go){ if(!el) return; el.style.touchAction='pan-y'; var x0=null,y0=0,mv=false;
+    el.addEventListener('pointerdown',function(e){ x0=e.clientX; y0=e.clientY; mv=false; });
+    el.addEventListener('pointerup',function(e){ if(x0===null) return; var dx=e.clientX-x0, dy=e.clientY-y0; x0=null; if(Math.abs(dx)>40 && Math.abs(dx)>Math.abs(dy)*1.2){ mv=true; go(dx<0?1:-1); } });
+    el.addEventListener('pointercancel',function(){ x0=null; });
+    el.addEventListener('click',function(e){ if(mv){ e.preventDefault(); e.stopPropagation(); mv=false; } },true);
+    el.addEventListener('dragstart',function(e){ e.preventDefault(); }); };
   var box=document.getElementById('t10a'); box.innerHTML=pg.map(function(g,k){ return '<div class="abp"'+(k?' hidden':'')+'>'+g.map(row).join('')+'</div>'; }).join('');
   var cur=0, btn=[].slice.call(document.querySelectorAll('#abt button')), pan=[].slice.call(box.children), hold=false;
   var show=function(k){ cur=k; pan.forEach(function(e,i){ e.hidden=(i!==k); }); btn.forEach(function(b,i){ b.classList.toggle('on',i===k); }); };
   btn.forEach(function(b,i){ b.addEventListener('click',function(){ show(i); }); });
   box.addEventListener('mouseenter',function(){ hold=true; }); box.addEventListener('mouseleave',function(){ hold=false; });
   setInterval(function(){ if(!hold && !document.hidden) show(1-cur); },10000);
+  sw(box,function(){ show((cur+1)%pan.length); });
   // 편집국 추천(소장님 「편집국 추천 이라고만 쓰라」) — 번호 없이, 섹션 이름과 작은 사진. 섹션마다 하나
   // 2026-11-08 밤 소장님 「여기엔 정말 추천할 만한 기사를 넣으라」 「단순 보도자료 기사 넣지 말라」 — posts.json 갈래 「발표」(보도자료 기사)는 넣지 않는다. 이어 소장님 「승인」 — 제목에 기획·분석 머리표([…])가 달린 글과 갈래 「분석」 글만 건다
   var ps={}, pick=list.filter(function(p){ var k=kind(p); if(p["분야"]==="연구보고서"||p["갈래"]==="발표"||!(/^\[/.test(String(p["제목"]||""))||p["갈래"]==="분석")||!free(p)||!pic(p)||(ps[secOf(p)]||0)>=2||!/분석|해설|서평|칼럼|연구보고서/.test(k)) return false; ps[secOf(p)]=(ps[secOf(p)]||0)+1; return true; }).slice(0,5).map(use); /* 2026-11-14 소장님 승인 「최적의 방안」 — 편집국 추천 10편→5편(오른쪽 칸을 이어서 읽기 바닥에 맞춤) */
@@ -286,13 +294,13 @@ fetch('/data/posts.json',{cache:'no-cache'}).then(function(r){return r.json();})
   var ccard=function(p){ var cl=/경세제민의 눈|경세제민의 길|정치밥상|경제밥상|경세사초/.exec(String(p["하위"]||"")+" "+String(p["묶음"]||""))[0];
     return '<a class="ci" href="'+href(p["파일"])+'"><span class="cl">'+esc(cl)+'</span>'+(p["대표그림"]?'<img class="cimg" src="'+href(p["대표그림"])+'" alt=""'+fp(p)+' loading="lazy">':'')+'<h5>'+esc(p["제목"])+'</h5>'+(p["부제"]?'<p>'+esc(p["부제"])+'</p>':'')+'</a>'; };
   var cShow=function(){ if(!cols.length){ cBox.innerHTML='<span class="cl">칼럼</span><h5>준비 중입니다</h5>'; return; } cBox.innerHTML=ccard(cols[c0%cols.length])+(cols.length>1?'<div class="dots">'+cols.map(function(_,t){ return '<i class="'+(t===c0%cols.length?'on':'')+'"></i>'; }).join('')+'</div>':''); };
-  cShow(); cBox.addEventListener('mouseenter',function(){ cHold=true; }); cBox.addEventListener('mouseleave',function(){ cHold=false; });
+  cShow(); sw(cBox,function(d){ var n=cols.length; if(n<2) return; c0=((c0+d)%n+n)%n; cShow(); }); cBox.addEventListener('click',function(e){ var i=e.target.closest&&e.target.closest('.dots i'); if(!i) return; e.preventDefault(); c0=[].indexOf.call(i.parentNode.children,i); cShow(); }); cBox.addEventListener('mouseenter',function(){ cHold=true; }); cBox.addEventListener('mouseleave',function(){ cHold=false; });
   if(cols.length>1) setInterval(function(){ if(cHold) return; var a=cBox.querySelector('.ci'); if(a) a.classList.add('fade'); setTimeout(function(){ c0++; cShow(); },500); },8000);
   // 기획연재 칸 — 섹션 「기획연재」 글만, 연재(묶음)마다 가장 새 글 한 편, 10초마다 한 칸씩 돌아간다(2026-11-02 소장님 「여기는 기획연재만 넣으라」 「기획연재 각 시리즈가 순환하게」 「심층을 빼고」)
   var dcard=function(p){ return '<a href="'+href(p["파일"])+'">'+img(p,1)+'<div class="k"><span class="s">'+esc(p["묶음"])+'</span></div><h4>'+esc(String(p["제목"]).replace(/^\[[^\]]+\]\s*/,''))+'</h4>'+(p["부제"]?'<p>'+esc(p["부제"])+'</p>':'')+'</a>'; };
   var dG=document.getElementById('deepG'), d0=0, dHold=false;
   var dShow=function(){ var n=deep.length, k=Math.min(4,n), out=[]; for(var t=0;t<k;t++) out.push(deep[(d0+t)%n]); dG.innerHTML=out.map(dcard).join(''); };
-  dShow(); dG.addEventListener('mouseenter',function(){ dHold=true; }); dG.addEventListener('mouseleave',function(){ dHold=false; });
+  dShow(); sw(dG,function(d){ var n=deep.length; if(n<2) return; d0=((d0+d)%n+n)%n; dShow(); }); dG.addEventListener('mouseenter',function(){ dHold=true; }); dG.addEventListener('mouseleave',function(){ dHold=false; });
   if(deep.length>1) setInterval(function(){ if(!dHold && !document.hidden){ d0=(d0+1)%deep.length; dShow(); } },10000);
   var ph={}, photo=list.filter(function(p){ if(!free(p)||!pic(p)||ph[secOf(p)]) return false; ph[secOf(p)]=1; return true; }).slice(0,4).map(use);
   document.getElementById('photoG').innerHTML=photo.map(function(p){ return '<a href="'+href(p["파일"])+'">'+img(p,1)+'<span class="t">'+ttl(p)+'</span></a>'; }).join('');
@@ -312,7 +320,7 @@ fetch('/data/posts.json',{cache:'no-cache'}).then(function(r){return r.json();})
   (function(){ var b=document.getElementById('serBox'); if(!b) return; var sl=list.filter(function(p){ return p["섹션"]==="기획연재" && free(p); }), o=0, hold=false;
     var draw=function(){ var n=sl.length, w=[]; for(var t=0;t<Math.min(3,n);t++) w.push(sl[(o+t)%n]); var tp=w[0];
       b.innerHTML='<a href="'+href(tp["파일"])+'">'+img(tp,1)+'<h4>'+ttl(tp)+'</h4></a><ul>'+w.slice(1).map(function(p){ return '<li><a href="'+href(p["파일"])+'">'+ttl(p)+'</a></li>'; }).join('')+'</ul>'; };
-    draw(); b.addEventListener('mouseenter',function(){ hold=true; }); b.addEventListener('mouseleave',function(){ hold=false; });
+    draw(); sw(b,function(d){ var n=sl.length; if(n<2) return; o=((o-d)%n+n)%n; draw(); }); b.addEventListener('mouseenter',function(){ hold=true; }); b.addEventListener('mouseleave',function(){ hold=false; });
     if(sl.length>1) setInterval(function(){ if(!hold && !document.hidden){ o=(o-1+sl.length)%sl.length; draw(); } },10000);
   })();
   // 왼쪽 빈자리 채우기 — 2026-11-02 소장님 「이 여백을 어떻게 할 것인지 대책을 제시하라」. 오른쪽 칸이 왼쪽보다 길면 「이어서 읽기」 아래에 1면에 아직 안 걸린 새 글을 한 줄씩 더해 높이를 맞춘다(최대 열 줄, 두 칸이 나란할 때만)
