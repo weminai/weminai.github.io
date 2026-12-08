@@ -1,0 +1,84 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>대한항공·HD현대중공업, 수출 함정용 무인기 공동 개발 협약 · AI경제저널</title>
+<meta name="description" content="K-DEX 2026 첫날 체결, 해외 사업 공동 발굴">
+<link rel="canonical" href="https://news.weminai.com/media/kdx01.html">
+<meta property="og:type" content="article"><meta property="og:title" content="대한항공·HD현대중공업, 수출 함정용 무인기 공동 개발 협약">
+<meta property="og:description" content="K-DEX 2026 첫날 체결, 해외 사업 공동 발굴">
+<meta property="og:url" content="https://news.weminai.com/media/kdx01.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/kdx01_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "대한항공·HD현대중공업, 수출 함정용 무인기 공동 개발 협약", "datePublished": "2026-12-08T23:30:00+09:00", "dateModified": "2026-12-08T23:30:00+09:00", "author": {"@type": "Person", "name": "김갑봉", "url": "https://news.weminai.com/"}, "publisher": {"@type": "Organization", "name": "AI경제저널", "url": "https://news.weminai.com/"}, "mainEntityOfPage": "https://news.weminai.com/media/kdx01.html", "image": ["https://news.weminai.com/media/img/kdx01_01.jpg"], "description": "K-DEX 2026 첫날 체결, 해외 사업 공동 발굴"}</script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">항공</div>
+ <h1>대한항공·HD현대중공업, 수출 함정용 무인기 공동 개발 협약</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.08</span><span class="dt">업데이트 2026.12.08 23:30</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>K-DEX 2026 첫날 체결, 해외 사업 공동 발굴</p><p>여러 기종 무인체계 통합운용 개념 첫 공개</p><p>국내 무인함정용 국산 무인기로 협력 확대 모색</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 대한항공이 HD현대중공업과 수출 함정에 실을 무인항공기를 함께 개발하기로 했다. 두 회사는 12월 8일 오후 경기도 고양시 킨텍스에서 열린 대한민국 국제지상군방위산업전(K-DEX 2026) 행사장에서 업무협약을 맺었다.</p>
+<p>대한항공은 무인기 제작과 체계개발 역량을, HD현대중공업은 함정 건조 기술력을 갖췄다. 두 회사는 수출형 함정에 탑재할 무인기를 개발하고 해외 사업 기회를 함께 찾기로 했다.</p>
+<figure><img src="img/kdx01_01.jpg" alt="박희돈 대한항공 경영전략 부문 부사장(오른쪽)과 주원호 HD현대중공업 사장(왼쪽)이 8일 「수출 함정용 무인기 개발 및 사업 협력을 위한 MOU」 체결식에서 기념사진을 찍고 있다" loading="lazy"><figcaption>박희돈 대한항공 경영전략 부문 부사장(오른쪽)과 주원호 HD현대중공업 사장(왼쪽)이 8일 「수출 함정용 무인기 개발 및 사업 협력을 위한 MOU」 체결식에서 기념사진을 찍고 있다</figcaption></figure>
+<h2>수출 함정용 무인기 공동 개발 협약</h2>
+<p>협약식에는 박희돈 대한항공 경영전략 부문 부사장과 주원호 HD현대중공업 사장(함정·중형선사업대표) 등이 참석했다. 협약 이름은 「수출 함정용 무인기 개발 및 사업 협력을 위한 MOU」다.</p>
+<p>두 회사는 앞으로 국내 무인함정에서 운용할 국산 무인기 체계로 협력 범위를 넓히는 방안도 찾을 계획이다. 대한항공 관계자는 "향후 무인함정용 국산 무인기 분야까지 사업 영역을 확대하고 글로벌 방산시장에서 경쟁력을 강화해 나가겠다"고 말했다.</p>
+<h2>AI 다영역 무인체계 임무플랫폼 공개</h2>
+<p>K-DEX는 한국방위산업진흥회와 대한민국육군협회, 한국방위산업MICE협회가 함께 여는 국제 방위산업 전시회다. 올해 전시는 12월 8일부터 11일까지 킨텍스 제2전시장 6·7·8·9B홀에서 「피지컬 AI, 전장을 지배하다」를 주제로 열린다.</p>
+<p>대한항공은 이번 전시에서 AI 기반 다영역 무인체계 임무플랫폼을 중심에 놓았다. 대한항공 설명을 보면 이 플랫폼은 육·해·공 무인전력을 한 작전체계로 묶어 통합 운용하려고 개발 중인 AI 기반 소프트웨어다.</p>
+<p>대한항공은 여러 기종 무인체계를 통합운용하려는 개발 개념을 처음 공개했다. 무인전력이 협력해 임무를 수행하는 미래 운용개념은 영상으로 보여 준다.</p>
+<figure><img src="img/kdx01_02.jpg" alt="K-DEX 2026 대한항공 전시 부스 전경. AI 표적기(AI TARGET DRONE)와 중고도 정찰 무인항공기(MUAV), 수직이착륙형 무인기 모형을 전시했다" loading="lazy"><figcaption>K-DEX 2026 대한항공 전시 부스 전경. AI 표적기(AI TARGET DRONE)와 중고도 정찰 무인항공기(MUAV), 수직이착륙형 무인기 모형을 전시했다</figcaption></figure>
+<p>자체 개발 AI 파일럿 기술과 다목적 무인기, 중고도 정찰 무인항공기, 수직이착륙형(VTOL, Vertical Take-Off and Landing) 무인기도 전시한다. 대한항공은 모듈형 설계를 적용한 아음속 표적기를 내놓아 다목적 무인기 플랫폼으로 넓힐 수 있음을 보여 주고, 군 무인기 후속 소요에 대응할 기술도 내보인다고 밝혔다.</p>
+<p>군용기 창정비와 성능개량 분야도 함께 소개한다. 대한항공은 우리 군 주력 헬리콥터 UH-60과 특수임무기(SMA) 사업, 항공기 성능개량과 항공전자체계 통합 기술을 선보인다.</p>
+<h2>대한항공 무인기 사업 흐름</h2>
+<p>대한항공은 2025년 10월 20일 서울 국제 항공우주 및 방위산업 전시회(ADEX 2025)에서 저피탐 무인편대기(LOWUS) 시제기와 중형 타격 무인기 시제기, 소형 협동 무인기(KUS-FX) 실물 크기 모형을 처음 공개했다. 2026년 4월 8일에는 부산 강서구 대한항공 테크센터에서 방위사업청 주관, 대한항공과 LIG디펜스&amp;에어로스페이스·한화시스템 공동 주최로 중고도 정찰용 무인항공기(MUAV) 양산 1호기 출고기념식을 열었다.</p>
+<p>대한항공은 2026년 9월 3일부터 이틀 동안 부산에서 「피지컬 AI가 여는 미래 전장」을 주제로 무인기 기술교류회를 열어 고속형 다목적 무인기와 AI 파일럿 개발 현황을 발표했다. 9월 16일에는 국방부가 경기 포천 승진훈련장에서 연 「2026 국방 드론 기술전」에서 자체 개발한 AI 드론 22대로 군집비행과 군집타격을 시연했다. 대한항공은 군집 드론 시연 때 자율 군집제어와 군집 동시타격, AI 기반 종합 모니터링을 자체 개발한 통합전장관리시스템으로 운용한다고 밝혔다.</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>대한항공, 「대한항공, 'K-DEX 2026' 참가… HD현대중공업과 수출 함정용 무인기 개발 맞손」 보도자료, 2026년 12월 8일, <a href="https://news.koreanair.com/%eb%8c%80%ed%95%9c%ed%95%ad%ea%b3%b5-k-dex-2026-%ec%b0%b8%ea%b0%80-hd%ed%98%84%eb%8c%80%ec%a4%91%ea%b3%b5%ec%97%85%ea%b3%bc-%ec%88%98%ec%b6%9c-%ed%95%a8%ec%a0%95%ec%9a%a9-%eb%ac%b4%ec%9d%b8/" target="_blank" rel="noopener">https://news.koreanair.com/%eb%8c%80%ed%95%9c%ed%95%ad%ea%b3%b5-k-dex-2026-%ec%b0%b8%ea%b0%80-hd%ed%98%84%eb%8c%80%ec%a4%91%ea%b3%b5%ec%97%85%ea%b3%bc-%ec%88%98%ec%b6%9c-%ed%95%a8%ec%a0%95%ec%9a%a9-%eb%ac%b4%ec%9d%b8/</a></li><li>K-DEX 2026 대한민국 국제지상군방위산업전, 「전시개요」, 2026년 12월 8일 확인, <a href="https://k-dex.kr/about/overview/" target="_blank" rel="noopener">https://k-dex.kr/about/overview/</a></li><li>대한항공, 「대한항공, ADEX 2025에서 무인기 3종 최초 공개」 보도자료, 2025년 10월 20일, <a href="https://news.koreanair.com/%eb%8c%80%ed%95%9c%ed%95%ad%ea%b3%b5-adex-2025%ec%97%90%ec%84%9c-%eb%ac%b4%ec%9d%b8%ea%b8%b0-3%ec%a2%85-%ec%b5%9c%ec%b4%88-%ea%b3%b5%ea%b0%9c/" target="_blank" rel="noopener">https://news.koreanair.com/%eb%8c%80%ed%95%9c%ed%95%ad%ea%b3%b5-adex-2025%ec%97%90%ec%84%9c-%eb%ac%b4%ec%9d%b8%ea%b8%b0-3%ec%a2%85-%ec%b5%9c%ec%b4%88-%ea%b3%b5%ea%b0%9c/</a></li><li>대한항공, 「대한항공, 중고도 정찰용 무인항공기(MUAV) 1호기 출고」 보도자료, 2026년 4월 8일, <a href="https://news.koreanair.com/%eb%8c%80%ed%95%9c%ed%95%ad%ea%b3%b5-%ec%a4%91%ea%b3%a0%eb%8f%84-%ec%a0%95%ec%b0%b0%ec%9a%a9-%eb%ac%b4%ec%9d%b8%ed%95%ad%ea%b3%b5%ea%b8%b0muav-1%ed%98%b8%ea%b8%b0-%ec%b6%9c%ea%b3%a0/" target="_blank" rel="noopener">https://news.koreanair.com/%eb%8c%80%ed%95%9c%ed%95%ad%ea%b3%b5-%ec%a4%91%ea%b3%a0%eb%8f%84-%ec%a0%95%ec%b0%b0%ec%9a%a9-%eb%ac%b4%ec%9d%b8%ed%95%ad%ea%b3%b5%ea%b8%b0muav-1%ed%98%b8%ea%b8%b0-%ec%b6%9c%ea%b3%a0/</a></li><li>대한항공, 「'2026 대한항공 무인기 기술교류회' 개최」 보도자료, 2026년 9월 3일, <a href="https://news.koreanair.com/2026-%eb%8c%80%ed%95%9c%ed%95%ad%ea%b3%b5-%eb%ac%b4%ec%9d%b8%ea%b8%b0-%ea%b8%b0%ec%88%a0%ea%b5%90%eb%a5%98%ed%9a%8c-%ea%b0%9c%ec%b5%9c/" target="_blank" rel="noopener">https://news.koreanair.com/2026-%eb%8c%80%ed%95%9c%ed%95%ad%ea%b3%b5-%eb%ac%b4%ec%9d%b8%ea%b8%b0-%ea%b8%b0%ec%88%a0%ea%b5%90%eb%a5%98%ed%9a%8c-%ea%b0%9c%ec%b5%9c/</a></li><li>대한항공, 「대한항공, 국산 기술로 자체 개발한 AI 드론 군집비행·군집타격 성공리에 선보여」 보도자료, 2026년 9월 17일, <a href="https://news.koreanair.com/%eb%8c%80%ed%95%9c%ed%95%ad%ea%b3%b5-%ea%b5%ad%ec%82%b0-%ea%b8%b0%ec%88%a0%eb%a1%9c-%ec%9e%90%ec%b2%b4-%ea%b0%9c%eb%b0%9c%ed%95%9c-ai-%eb%93%9c%eb%a1%a0-%ea%b5%b0%ec%a7%91%eb%b9%84%ed%96%89%c2%b7/" target="_blank" rel="noopener">https://news.koreanair.com/%eb%8c%80%ed%95%9c%ed%95%ad%ea%b3%b5-%ea%b5%ad%ec%82%b0-%ea%b8%b0%ec%88%a0%eb%a1%9c-%ec%9e%90%ec%b2%b4-%ea%b0%9c%eb%b0%9c%ed%95%9c-ai-%eb%93%9c%eb%a1%a0-%ea%b5%b0%ec%a7%91%eb%b9%84%ed%96%89%c2%b7/</a></li></ul><h4>[사진 출처]</h4><ul><li>[사진1] 대한항공, 2026년 12월 8일 보도자료 사진1 「수출 함정용 무인기 개발 및 사업 협력 위한 MOU 체결식」</li><li>[사진2] 대한항공, 2026년 12월 8일 보도자료 사진2 「K-DEX 2026 대한항공 전시 부스 전경」</li></ul></div>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="avb03.html">[항공 브리핑] 1~10월 국가 수출 57.2% 인천공항으로, 품목 집중</a></li><li><a href="icsub01.html">연속 야간 3조2교대 인천공항 자회사, 쟁의 찬성 86.12%</a></li><li><a href="rst01.html">경인·수인선 인천 역 21곳 하루 평균 15만명 승차, 철도파업 앞두고 인천시 버스 집중배차</a></li><li><a href="okcv01.html">재외동포청 인천 존치 범시민 비대위 출범, 서명운동·대정부 항의 예고</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#대한항공</span><span>#HD현대중공업</span><span>#함정용무인기</span><span>#KDEX2026</span><span>#무인기</span><span>#무인함정</span><span>#피지컬AI</span><span>#다영역무인체계</span><span>#방위산업</span><span>#킨텍스</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p>
+</div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 임시00155(인천광역시) · 등록일 2026년 11월 10일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
