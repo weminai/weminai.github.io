@@ -1,0 +1,107 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 끝 .af 의 tags 칸에 span 하나씩 # 붙여 넣는다. ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다(2026-11-05)
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ {{ }} 칸을 채운다
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[경제밥상] 늘어난 나라 소득 198조원, 가계 밥상엔 22조원 · AI경제저널</title>
+<meta name="description" content="가계 몫 56.7%에서 46.4%로, 네 분기 내리 하락 총영업잉여 56.2% 늘 때 피용자보수는 10.2%">
+<link rel="canonical" href="https://news.weminai.com/media/ebap03.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[경제밥상] 늘어난 나라 소득 198조원, 가계 밥상엔 22조원">
+<meta property="og:description" content="가계 몫 56.7%에서 46.4%로, 네 분기 내리 하락 총영업잉여 56.2% 늘 때 피용자보수는 10.2%">
+<meta property="og:url" content="https://news.weminai.com/media/ebap03.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/ebap03_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "[경제밥상] 늘어난 나라 소득 198조원, 가계 밥상엔 22조원", "datePublished": "2026-12-10T14:15:00+09:00", "dateModified": "2026-12-10T14:15:00+09:00", "author": {"@type": "Person", "name": "김갑봉", "url": "https://news.weminai.com/"}, "publisher": {"@type": "Organization", "name": "AI경제저널", "url": "https://news.weminai.com/"}, "mainEntityOfPage": "https://news.weminai.com/media/ebap03.html", "image": ["https://news.weminai.com/media/img/ebap03_01.jpg"], "description": "당규 징계를 '숙청'이라 부른 12월 1일 가구 실질소득 2.1% 감소, 인천 순자산 시·도 최저"}</script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">오피니언</div>
+ <h1>[경제밥상] 늘어난 나라 소득 198조원, 가계 밥상엔 22조원</h1>
+ <div class="byl"><span class="nm">김갑봉 편집국장</span><span class="dt">입력 2026.12.10</span><span class="dt">업데이트 2026.12.10 14:15</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+  <div class="subs"><p>가계 몫 56.7%에서 46.4%로, 네 분기 내리 하락</p><p>총영업잉여 56.2% 늘 때 피용자보수는 10.2%</p><p>늘어난 총저축 180조원, 대부분 국외투자로</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 편집국장 |</span> 지난 4일 서울에서 제63회 무역의 날 기념식이 열렸다. 무대 화면에는 「함께 이룬 수출 1조 달러」라는 글자가 떴다. 이재명 대통령과 내빈들은 그 글자 아래에서 출항 세리머니를 했다.</p>
+<p>닷새 뒤인 지난 9일 한국은행이 3분기 국민소득(잠정)을 발표했다. 명목 국내총생산(GDP)은 1년 전보다 29.7% 늘었고, 실질 국민총소득(GNI)은 18.7% 늘었다.</p>
+<p>경제밥상은 몫을 묻는다. 함께 이뤘다면 함께 나눴는가. 늘어난 소득은 누구 밥상에 올랐나.</p>
+<figure><img src="img/ebap03_01.jpg" alt="제63회 무역의 날 기념식 출항 세리머니" loading="lazy"><figcaption>이재명 대통령이 12월 4일 서울에서 열린 제63회 무역의 날 기념식에서 내빈들과 함께 수출 1조달러 달성을 자축하는 출항 세리머니를 하고 있다.</figcaption></figure>
+<h2>늘어난 198조원 가운데 가계 몫 22조원</h2>
+<p>나라 전체가 한 분기에 쓸 수 있는 소득이 국민총처분가능소득이다. 한국은행 자료를 보면 이 소득은 지난해 3분기 676조9000억원, 올해 3분기 874조8000억원이다(계절조정, 명목).</p>
+<p>올해 3분기 소득은 1년 전 같은 분기보다 197조9000억원 많다(AI경제저널 계산). 가계(가계에 봉사하는 비영리단체 포함) 몫, 곧 가계총처분가능소득은 405조5000억원으로 1년 전 383조8000억원보다 21조7000억원 많다.</p>
+<p>늘어난 나라 소득 가운데 가계 몫은 11.0%다(AI경제저널 계산). 나머지 89.0%는 기업과 정부 몫이다.</p>
+<p>나라 소득에서 가계가 차지하는 몫은 지난해 3분기 56.7%였다. 이 몫은 지난해 4분기 55.3%, 올해 1분기 50.3%, 2분기 47.8%, 3분기 46.4%로 네 분기 내리 떨어졌다(AI경제저널 계산).</p>
+<p>가계를 뺀 기업과 정부 몫은 469조3000억원으로 1년 전 293조1000억원보다 60.1% 많다. 같은 기간 가계 소득 증가율은 5.7%에 그쳤다(계절조정, 명목, AI경제저널 계산).</p>
+<p>물가를 뺀 실질 가계총처분가능소득은 1년 전보다 1.9% 많다(원계열). 실질 GNI 증가율 18.7%의 10분의 1 수준이다.</p>
+<p>가구 단위로 봐도 같다. 국가데이터처 3분기 가계동향조사에서 가구당 월평균 소득은 548만원으로 1년 전보다 0.8% 늘었고, 처분가능소득은 430만6000원으로 1.7% 줄었다. 소득 1분위 가구 소득은 2.7% 줄었고, 5분위는 1.4% 늘었다.</p>
+<h2>증가율 5.5배 차이, 영업잉여와 피용자보수</h2>
+<p>소득이 처음 갈리는 자리는 생산이다. 총영업잉여에는 기업 영업이익과 자영업 소득, 감가상각에 해당하는 고정자본소모가 들어간다. 3분기 총영업잉여는 1년 전보다 56.2% 많다(명목, 원계열).</p>
+<p>피용자보수는 임금과 고용주의 사회부담금을 합한 돈이다. 피용자보수는 같은 기준으로 10.2% 늘었다. 이 증가율도 낮지 않다. 하지만 총영업잉여 증가율은 피용자보수 증가율의 5.5배다(AI경제저널 계산).</p>
+<p>명목 성장의 대부분은 값에서 나왔다. 물가를 뺀 실질 GDP는 1년 전보다 3.5% 늘었다. 생산물 값의 변화를 재는 GDP 디플레이터는 1년 전보다 25.3% 올랐다.</p>
+<p>값을 끌어올린 쪽은 수출 가격이다. 수출 디플레이터는 60.5%, 수입 디플레이터는 15.9% 올랐다. 재고를 뺀 내수 디플레이터는 3.2% 오르는 데 그쳤다.</p>
+<p>한국은행은 3분기 실질 GNI가 2분기보다 3.8% 늘어난 까닭을 교역조건 개선에서 찾았다. 실질무역손익은 2분기 58조5000억원 이익에서 3분기 75조1000억원 이익으로 늘었다(계절조정, 2020년 연쇄가격). 1년 전 3분기에는 13조2000억원 손실이었다.</p>
+<p>산업별로도 갈린다. 1년 전과 견준 실질 생산 증가율은 ICT 산업 17.9%, 그 밖의 산업 1.4%다(원계열).</p>
+<h2>저축률 47.4%, 1.1% 늘어난 소비</h2>
+<p>늘어난 소득은 소비보다 저축으로 갔다. 3분기 총저축률은 47.4%로 1년 전 34.7%보다 12.7%포인트 높다.</p>
+<p>총저축률은 2분기보다 1.8%포인트 올랐다. 한국은행은 국민총처분가능소득 증가율(2분기 대비, 명목 3.5%)이 최종소비지출 증가율(0.1%)을 웃돈 데서 까닭을 찾았다.</p>
+<p>총저축은 414조6000억원으로 1년 전 234조9000억원보다 179조7000억원 많다. 늘어난 나라 소득의 90.8%에 해당한다(AI경제저널 계산).</p>
+<p>가계 총저축은 68조5000억원으로 1년 전 60조8000억원보다 7조7000억원 많다. 늘어난 총저축 가운데 나머지 172조원은 기업과 정부의 저축이다(AI경제저널 계산).</p>
+<p>늘어난 저축의 대부분은 나라 밖 자산으로 쌓였다. 국외투자는 저축 가운데 국내 투자에 쓰고 남아 나라 밖 순자산이 된 돈이다. 국외투자를 국민총처분가능소득으로 나눈 국외투자율은 1년 전 6.1%에서 올해 3분기 23.4%로 올랐다.</p>
+<p>국외투자를 금액으로 따지면 205조원 안팎으로 1년 전 41조원 남짓보다 약 163조원 많다. 늘어난 저축의 91% 안팎이다(AI경제저널 계산).</p>
+<p>소비는 소득만큼 늘지 않았다. 실질 민간소비는 1년 전보다 1.1% 많다(원계열). 2분기와 견주면 0.2% 적다(계절조정). 2분기보다 승용차·가전제품 같은 재화와 금융·음식 같은 서비스가 함께 줄었다.</p>
+<p>도소매·숙박음식점업 생산은 1년 전보다 1.0% 많다(원계열). 2분기와 견주면 숙박음식점업은 2.2%, 도소매업은 0.5% 적다(계절조정, 실질).</p>
+<p>두 업종에는 동네 식당과 가게가 속한다. 국가데이터처 3분기 지역경제동향을 보면 소매판매는 1년 전보다 0.5% 적고, 광주와 전남이 합쳐진 16개 시·도 가운데 13곳이 뒷걸음쳤다.</p>
+<p>생산과 소비의 간격은 인천에서도 보인다. 인천 광공업생산은 1년 전보다 9.5% 많다. 인천 소매판매는 서울과 함께 늘어난 두 곳에 들었지만, 0.3% 느는 데 그쳤다.</p>
+<h2>한국은행 연구진이 짚은 「복합 양극화」</h2>
+<p>한국은행 조사국 이재호·김민정·곽법준 연구진은 지난 6월 BOK 이슈노트 「우리 경제 가계 양극화의 실태와 파급영향」을 냈다. 연구진은 IT 제조업 호조와 다른 부문의 성장 정체가 엇갈리는 K자형 성장으로 산업 간 소득 격차가 커지고 있다고 진단했다.</p>
+<p>연구진에 따르면 부동산 가격 상승으로 순자산 지니계수는 2017년 0.584에서 2025년 0.625로 올랐다. 연구진은 자산 격차와 소득 격차가 맞물린 이 상황을 「복합 양극화」라 불렀다.</p>
+<p>국가데이터처가 지난 3일 발표한 2026년 가계금융복지조사에서 순자산 지니계수는 0.633으로 1년 전보다 0.008 올랐다.</p>
+<p>연구진은 복합 양극화가 소비성향이 높은 저소득·청년 가계의 경제활동 기반을 약하게 해 내수 활력을 떨어뜨린다고 분석했다. 혁신과 구조 전환 과정에서 어느 정도의 격차 확대는 불가피한 측면이 있다고도 적었다.</p>
+<p>다만 연구진은 여러 차원의 양극화가 동시에 깊어지는 상황은 경제의 지속적 발전을 해칠 우려가 매우 크다고 봤다.</p>
+<p>연구진은 가계 사이의 격차를 봤다. 앞서 짚은 가계와 기업·정부 사이의 몫 문제와는 다른 축이다. 그래도 ICT 산업과 그 밖의 산업이 17.9%와 1.4%로 갈린 3분기 생산은 연구진이 말한 K자 흐름과 맞닿아 있다.</p>
+<h2>기업·정부에 남은 소득, 밥상으로 옮기려면</h2>
+<p>늘어난 나라 소득 197조9000억원 가운데 가계 소득은 21조7000억원이다. 나머지는 기업과 정부 소득으로 남았고, 그 대부분이 저축이 됐다. 이 소득은 아직 일하는 사람들 밥상에 오르지 않았다.</p>
+<p>앞서 본 대로 명목 성장의 대부분은 수출 값에서 나왔다. 값이 꺾이면 가계 몫 비율은 예전 수준으로 돌아올 수 있다. 그러나 이번에 늘어난 이윤은 임금과 하청 단가, 세금과 사회보장으로 나뉘지 않으면 가계 소득이 되지 않는다.</p>
+<p>연구진 분석에 비춰 보면 소비성향이 높은 저소득·청년 가계에 소득이 닿아야 동네 식당과 가게도 살아난다. 가계 몫을 늘리는 일은 분배이면서 내수를 살리는 일이다.</p>
+<p>수출값 상승으로 불어난 영업잉여가 협력업체 단가로 이어지지 않으면 산업 사이의 격차는 더 커질 수 있다. 내년 임금교섭과 하도급 납품대금 협상, 법인세수의 쓰임이 그 시험대다. 무대 화면의 글자처럼 함께 이룬 1조달러라면, 밥상도 함께 차려야 한다.</p>
+<div class="refs" style="overflow-wrap:anywhere"><h3>참고문헌</h3><ul>
+<li>한국은행, 「2026년 3/4분기 국민소득(잠정)」 보도자료(공보 2026-12-08호), 2026.12.9. <a href="https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067596&amp;menuNo=201264" target="_blank" rel="noopener">https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067596&amp;menuNo=201264</a></li>
+<li>이재호·김민정·곽법준, 「우리 경제 가계 양극화의 실태와 파급영향」, BOK 이슈노트 제2026-14호, 한국은행, 2026.6.11. <a href="https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=10098430&amp;menuNo=200433" target="_blank" rel="noopener">https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=10098430&amp;menuNo=200433</a></li>
+<li>국가데이터처, 「2026년 3/4분기 가계동향조사 결과」 보도자료, 2026.11.26. <a href="https://eiec.kdi.re.kr/policy/materialView.do?num=290203" target="_blank" rel="noopener">https://eiec.kdi.re.kr/policy/materialView.do?num=290203</a></li>
+<li>국가데이터처, 「2026년 가계금융복지조사 결과」 부처 브리핑, 정책브리핑, 2026.12.3. <a href="https://www.korea.kr/briefing/policyBriefingView.do?newsId=156792169" target="_blank" rel="noopener">https://www.korea.kr/briefing/policyBriefingView.do?newsId=156792169</a></li>
+<li>국가데이터처, 「2026년 3/4분기 지역경제동향」 보도자료, 정책브리핑, 2026.11.18. <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789740" target="_blank" rel="noopener">https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789740</a></li>
+</ul><h4>[사진 출처]</h4><ul><li>[사진1] 사진 청와대, 「제63회 무역의 날 기념식」(2026년 12월 4일 촬영), 정책브리핑. <a href="https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74675" target="_blank" rel="noopener">https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74675</a></li></ul></div>
+</div>
+<div class="af">
+<h3>관련기사</h3><ul class="rel"><li><a href="ebap02.html">[경제밥상] 수출 1조달러의 열매, 일하는 사람 밥상엔 얼마나</a></li><li><a href="ebap01.html">[경제밥상] 배당 48조원 시대의 밥상, 상위 1%에 몰린 숟가락</a></li><li><a href="ineq02.html">[성장과 불평등②] 반도체 생산성 연 11.3%, 실질임금 하락 산업 노동자 53.2%</a></li><li><a href="hfw01.html">인천 가구 순자산 3억2450만원, 2년 내리 시·도 최저</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 편집국장</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#경제밥상</span><span>#국민소득</span><span>#가계소득</span><span>#처분가능소득</span><span>#영업잉여</span><span>#피용자보수</span><span>#총저축률</span><span>#민간소비</span><span>#양극화</span><span>#AI경제저널</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+
+
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
