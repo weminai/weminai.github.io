@@ -1,0 +1,90 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>한남정맥 지나는 봉오~경명 도로 42m 절토, KDI 터널화·선형 조정 검토 권고 · AI경제저널</title>
+<meta name="description" content="시민사회단체 28곳, 봉오~경명 혼잡도로 절토 철회 요구하며 릴레이 1인 시위">
+<link rel="canonical" href="https://news.weminai.com/media/bgrd01.html">
+<meta property="og:type" content="article"><meta property="og:title" content="한남정맥 지나는 봉오~경명 도로 42m 절토, KDI 터널화·선형 조정 검토 권고">
+<meta property="og:description" content="시민사회단체 28곳, 봉오~경명 혼잡도로 절토 철회 요구하며 릴레이 1인 시위">
+<meta property="og:url" content="https://news.weminai.com/media/bgrd01.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/bgrd01_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "한남정맥 지나는 봉오~경명 도로 42m 절토, KDI 터널화·선형 조정 검토 권고", "datePublished": "2026-12-10T12:00:00+09:00", "dateModified": "2026-12-10T12:00:00+09:00", "author": {"@type": "Person", "name": "김갑봉", "url": "https://news.weminai.com/"}, "publisher": {"@type": "Organization", "name": "AI경제저널", "url": "https://news.weminai.com/"}, "mainEntityOfPage": "https://news.weminai.com/media/bgrd01.html", "image": ["https://news.weminai.com/media/img/bgrd01_01.jpg"], "description": "인천 시민사회단체 28곳이 2026년 12월 10일 봉오~경명 혼잡도로 절토 계획 철회를 요구했다. KDI 예비타당성조사 보고서는 최대 42.31m 절토 구간이 지침상 터널화 고려 대상이라며 터널화·선형 조정 검토를 권고했고, 예타 B/C는 1.13이었다."}</script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">인천경제</div>
+ <h1>한남정맥 지나는 봉오~경명 도로 42m 절토, KDI 터널화·선형 조정 검토 권고</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.10</span><span class="dt">업데이트 2026.12.10 12:00</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>시민사회단체 28곳, 봉오~경명 혼잡도로 절토 철회 요구하며 릴레이 1인 시위</p><p>지상 구간 89.2%가 국토환경성 1·2등급, 지침상 터널화 고려 대상</p><p>인천시는 공사비와 내리막 안전 들어 절토안 제시, 예타 B/C 1.13</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 인천 시민사회단체 28곳이 12월 10일 오전 10시 인천시청 앞에서 기자회견을 열었다. 이들은 봉오~경명 혼잡도로 천마산 절토 계획을 철회하라고 요구했다. 터널 구간도 도로 건설 필요성과 생태계 영향을 다시 검토하라고 했다.</p>
+<p>단체들이 꾸린 「한남정맥 훼손하는 봉오–경명도로 저지 시민행동」은 시에 촉구서와 답변 요청서를 냈다. 이진 인천녹색연합 상임대표가 릴레이 1인 시위 첫 주자로 나섰다.</p>
+<figure><img src="img/bgrd01_01.jpg" alt="「한남정맥 훼손하는 봉오–경명도로 저지 시민행동」이 12월 10일 오전 인천시청 앞에서 봉오~경명 혼잡도로 계획 재검토를 촉구하는 기자회견을 열고 있다." loading="lazy"><figcaption>「한남정맥 훼손하는 봉오–경명도로 저지 시민행동」이 12월 10일 오전 인천시청 앞에서 봉오~경명 혼잡도로 계획 재검토를 촉구하는 기자회견을 열고 있다.</figcaption></figure>
+<h2>40m 이상 깎는 구간 300m</h2>
+<p>봉오~경명 혼잡도로는 계양구 효성동과 서해구 공촌동을 잇는 4차로 2.9㎞ 도로다. 1.5㎞는 천마산 밑 터널이다.</p>
+<p>인천시는 7월 7일 이 사업이 예비타당성조사를 통과해 총사업비 2098억원 가운데 국비 977억원을 확보했다고 밝혔다. 시는 약 28만명 규모 신도시 개발로 늘 교통 수요를 처리하고, 인천시청에서 검단 주요 지역까지 13분 줄인다고 했다.</p>
+<p>한국개발연구원(KDI)이 7월 31일 펴낸 예비타당성조사 보고서를 보면 터널을 지난 산지부는 최대 42.31m를 깎는다. 40m 이상 깎는 구간은 300m 이상으로 추정됐다.</p>
+<p>KDI가 인용한 건설교통부·환경부 「환경친화적인 도로건설 지침」(2004)은 절토고 40m 이상이 200m 이상 이어지면 터널화를 고려하게 했다. KDI가 대안을 묻자 인천시는 2025년 12월 23일 회신에서 터널로 바꾸면 공사비가 늘어난다고 답했다.</p>
+<p>터널을 내려고 종단경사를 높이면 종점 교차로 앞 내리막이 산지부 기준인 6%가 돼 사고 위험이 크다고도 했다. 시는 평지 기준인 4% 이하로 맞추려 절토를 택했다고 답했다.</p>
+<p>KDI는 시 원안을 기준으로 비용을 산출했다. 다만 정책제언 첫머리에 고절토 구간 터널화와 선형 조정을 종합 검토하라고 적었다. 기본·실시설계 단계에서 절토와 터널화 대안의 환경영향과 안전성, 공사비를 비교해 최적안을 고르라고 했다.</p>
+<figure><img src="img/bgrd01_02.jpg" alt="시민행동 관계자들이 12월 10일 기자회견 뒤 손민호 인천시 균형발전보좌관에게 촉구서를 전달하고 있다." loading="lazy"><figcaption>시민행동 관계자들이 12월 10일 기자회견 뒤 손민호 인천시 균형발전보좌관에게 촉구서를 전달하고 있다.</figcaption></figure>
+<h2>터널로도 다 풀리지 않는 영향</h2>
+<p>주무부처인 국토교통부가 KDI에 낸 환경성 평가는 일부 산림 구간을 터널로 만들어 산림생태축을 보전할 수 있게 계획했다고 적었다. KDI는 1.5㎞ 터널이 지표 훼손과 생태축 단절을 일부 줄일 가능성은 있다고 봤다.</p>
+<p>보고서에 실린 국토환경성평가 등급을 보면 터널 밖 지상 구간은 1등급 42.2%, 2등급 47.0%로 모두 89.2%다. 터널 구간은 99.3%가 1등급이다.</p>
+<p>다만 KDI는 주무부처가 내놓은 터널 계획만으로 입·출구부와 접속도로, 공사용 진입도로의 잔여 영향이 모두 해소된다고 보기 어렵다고 평가했다.</p>
+<h2>B/C 1.13, 비용 20% 늘면 0.94</h2>
+<p>시가 한국교통연구원에 맡긴 사전타당성조사는 비용 대비 편익(B/C)을 1.42로 셈했다. 예타는 B/C 1.13, 계층화분석(AHP) 0.637이었다.</p>
+<p>기준 할인율 4.5%를 5.5%로 올리면 B/C는 1.01이다. 비용이 20% 늘면 0.94로 1을 밑돈다. KDI는 터널화와 내화시설, 접속부 구조 변경, 보상 범위 확대를 총사업비에 영향을 줄 요인으로 꼽고 비용 증가를 관리하라고 했다.</p>
+<p>KDI는 도로가 생기면 2033년 부평구 마장로 중앙금속 앞 교통량이 하루 5만1356대에서 5만6085대로 4729대(9.2%) 는다고 내다봤다.</p>
+<p>같은 표에서 서곶로 국제대로입구는 5279대, 경명대로 징매이고개는 2659대 준다. 시민행동은 마장로 수치만으로 혼잡 악화를 단정할 수는 없다면서도 교통 부담이 다른 생활권으로 옮겨 갈 수 있다고 했다.</p>
+<p>이들은 시가 2015년 인천을 남북으로 잇는 검단장수간도로 계획을 환경·경관 문제와 사회적 갈등을 이유로 도시기본계획안에서 뺐다고 짚었다.</p>
+<p>시민행동은 시가 두 요구에 답할 때까지 1인 시위를 이어 가겠다고 밝혔다. 10일 오전 인천시 누리집 보도·설명자료 게시판에는 시 입장이 올라오지 않았다.</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>한국개발연구원, 「봉오-경명 혼잡도로 건설사업」 예비타당성조사보고서(유재광·사지원), 2026년 7월 31일, <a href="https://www.kdi.re.kr/research/reportView?pub_no=19305" target="_blank" rel="noopener">https://www.kdi.re.kr/research/reportView?pub_no=19305</a></li><li>건설교통부·환경부, 「환경친화적인 도로건설 지침」, 2004년(한국개발연구원 예비타당성조사보고서 제Ⅱ장 기술적 검토 인용)</li><li>한남정맥 훼손하는 봉오–경명도로 저지 시민행동, 「&quot;한남정맥 대규모 절토 계획 철회하라&quot; 시민행동, 봉오–경명도로 재검토 촉구」 보도자료와 기자회견문, 2026년 12월 10일(인천녹색연합 전자우편 배포)</li><li>인천광역시, 「봉오대로-경명대로 혼잡도로 건설사업 예비타당성 조사 통과」 보도자료, 2026년 7월 8일, <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015107218" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015107218</a></li><li>인천광역시, 「인천시, &#x27;봉오–경명 혼잡도로 예타 대상 선정&#x27;…도심 남북축 연결 본격화」 보도자료, 2025년 8월 21일, <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000012973645" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000012973645</a></li></ul><h3>사진 출처</h3><ul><li>[사진1] 한남정맥 훼손하는 봉오–경명도로 저지 시민행동, 2026년 12월 10일 보도자료 배포 사진(인천시청 앞 기자회견)</li><li>[사진2] 한남정맥 훼손하는 봉오–경명도로 저지 시민행동, 2026년 12월 10일 보도자료 배포 사진(인천시에 촉구서 전달)</li></ul></div>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="ghr01.html">인천시 건의 철도 5개 국가철도망 반영... 강화 철도는 과제</a></li><li><a href="icbus01.html">인천 광역버스 첫 대광위 준공영제, 계양·검단 2개 노선 국비 50%</a></li><li><a href="icbud03.html">영종구 하늘대로 밤 9시 이후 이륜차 95dB 제한, 기후부 첫 평가 우수</a></li><li><a href="rst01.html">경인·수인선 인천 역 21곳 하루 평균 15만명 승차, 철도파업 앞두고 인천시 버스 집중배차</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#봉오경명혼잡도로</span><span>#한남정맥</span><span>#천마산</span><span>#절토</span><span>#터널화</span><span>#예비타당성조사</span><span>#한국개발연구원</span><span>#국토환경성평가</span><span>#인천녹색연합</span><span>#인천시</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p>
+</div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 임시00155(인천광역시) · 등록일 2026년 11월 10일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
