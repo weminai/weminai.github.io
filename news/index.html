@@ -261,9 +261,9 @@ fetch('/data/posts.json',{cache:'no-cache'}).then(function(r){return r.json();})
     if(i===8){ if(opDay){ LBL[i]="오피니언"; p=list.filter(function(q){ return secOf(q)==="오피니언" && pic(q); })[0]; } else { LBL[i]="기획연재"; p=list.filter(function(q){ return q["섹션"]==="기획연재" && pic(q) && slots.indexOf(q)<0; })[0]; } got[i]=p||null; if(p) used[p.id]=1; return; }
     if(i===10){ LBL[i]="기획·학술"; p=list.filter(function(q){ return free(q) && pic(q) && secOf(q)==="기획·학술" && q["섹션"]!=="기획연재"; })[0]; }
     else p=bySec(s,i>=6);
-    if(fresh(p)){ use(p); got[i]=p; } else { got[i]=null; stale[i]=p||null; } });
+    if(fresh(p)){ use(p); got[i]=p; } else { if(p) use(p); got[i]=p||null; stale[i]=p||null; } }); /* 하루 넘긴 섹션 글도 일단 그 칸에 잡아 두어 같은 섹션 두 칸이 한 글을 다투지 않게 한다 */
   Object.keys(stale).forEach(function(k){ var i=+k, f=list.filter(function(q){ return free(q) && (i<6||pic(q)) && fresh(q) && q["섹션"]!=="기획연재" && secOf(q)!=="오피니언"; })[0];
-    if(f){ use(f); got[i]=f; LBL[i]=secOf(f); } else if(stale[i] && free(stale[i])){ use(stale[i]); got[i]=stale[i]; } });
+    if(f){ if(stale[i]) delete used[stale[i].id]; use(f); got[i]=f; LBL[i]=secOf(f); } });
   var EMP=function(s,ph){ return '<a href="'+K(s)+'">'+(ph?'<div class="ph emp"></div>':'')+'<div class="k"><span class="s">'+esc(s)+'</span></div><h3>'+esc(MSG0[s]||"첫 기사를 준비하고 있습니다")+'</h3></a>'; };
   var MSG0={"기획·학술":"논문 해설과 역사·문학·철학 연재가 이 자리에 실립니다","인문·학술":"논문 해설과 역사·문학·철학 연재가 이 자리에 실립니다","기획연재":"연재는 아래 「기획연재」 칸에서 돌아가며 보입니다"};
   var K3=function(p,s){ return '<div class="k"><span class="s">'+esc(s)+'</span><span class="d">'+esc(dstr(p["날짜"]))+'</span></div>'; };
