@@ -249,12 +249,26 @@ fetch('/data/posts.json',{cache:'no-cache'}).then(function(r){return r.json();})
   var bySec=function(s,needPic){ if(s==="오피니언"){ return list.filter(function(p){ return secOf(p)==="오피니언" && (!needPic||pic(p)); })[0]; } if(s==="기획·학술"){ var a=list.filter(function(p){ return free(p) && (!needPic||pic(p)) && secOf(p)===s && p["섹션"]!=="기획연재"; })[0]; if(a) return a; s="기획연재"; } if(s==="기획연재"){ var q=list.filter(function(p){ return p["섹션"]==="기획연재" && !serUsed[p.id] && (!needPic||pic(p)); })[0]; if(q) serUsed[q.id]=1; return q; }
     return list.filter(function(p){ return free(p) && (!needPic||pic(p)) && secOf(p)===s; })[0]; };
   var fill=function(needPic){ return list.filter(function(p){ return free(p) && (!needPic||pic(p)); })[0]; };
-  var got=FIX.map(function(s,i){ var p=bySec(s,i>=6); if(p) use(p); return p; });
+  /* 2026-12-12 소장님 1면 배치 규칙 다시 세움(「섹션 고정이 첫 원칙이다」 「그 섹션이 하루 이상 고정되면 안된다」 「오피니언도 중요한데」 「기획연재도 중요하고」 「월 오피니언 화 기획연재 수 오피니언 목 기획연재 금 오피니언 토 기획연재 일 기획연재」 「일요일도 가장 새 연재글」, AI경제저널 데스킹 임석)
+     1. 열두 칸은 칸마다 섹션 고정. 그 섹션에서 1면에 안 걸린 가장 새 글
+     2. 그 글이 24시간(한국시각)을 넘겼으면 1면에 안 걸린 24시간 안의 가장 새 글(기획연재·오피니언 뺌)에 자리를 내주고 칸 이름은 그 글의 섹션. 24시간 안 글이 없으면 섹션 글 그대로
+     3. 사진 칸 아홉째(위 줄 오른쪽)는 요일 칸 — 월·수·금 가장 새 오피니언, 화·목·토·일 가장 새 기획연재(톱·헤드라인에 선 글 뺌). 하루 규칙을 걸지 않는다
+     4. 사진 칸 열하나째(옛 기획연재 칸)는 기획·학술(연재 아닌 학술 글) 섹션 칸으로 돌리고 1·2를 따른다 */
+  var nowK=Date.now()+9*36e5, DAY=864e5, fresh=function(p){ return !!p && (nowK-tm(p))<=DAY; };
+  var wd=new Date(nowK).getUTCDay(), opDay=(wd===1||wd===3||wd===5);
+  var LBL=FIX.slice(), got=[], stale={};
+  FIX.forEach(function(s,i){ var p;
+    if(i===8){ if(opDay){ LBL[i]="오피니언"; p=list.filter(function(q){ return secOf(q)==="오피니언" && pic(q); })[0]; } else { LBL[i]="기획연재"; p=list.filter(function(q){ return q["섹션"]==="기획연재" && pic(q) && slots.indexOf(q)<0; })[0]; } got[i]=p||null; if(p) used[p.id]=1; return; }
+    if(i===10){ LBL[i]="기획·학술"; p=list.filter(function(q){ return free(q) && pic(q) && secOf(q)==="기획·학술" && q["섹션"]!=="기획연재"; })[0]; }
+    else p=bySec(s,i>=6);
+    if(fresh(p)){ use(p); got[i]=p; } else { got[i]=null; stale[i]=p||null; } });
+  Object.keys(stale).forEach(function(k){ var i=+k, f=list.filter(function(q){ return free(q) && (i<6||pic(q)) && fresh(q) && q["섹션"]!=="기획연재" && secOf(q)!=="오피니언"; })[0];
+    if(f){ use(f); got[i]=f; LBL[i]=secOf(f); } else if(stale[i] && free(stale[i])){ use(stale[i]); got[i]=stale[i]; } });
   var EMP=function(s,ph){ return '<a href="'+K(s)+'">'+(ph?'<div class="ph emp"></div>':'')+'<div class="k"><span class="s">'+esc(s)+'</span></div><h3>'+esc(MSG0[s]||"첫 기사를 준비하고 있습니다")+'</h3></a>'; };
   var MSG0={"기획·학술":"논문 해설과 역사·문학·철학 연재가 이 자리에 실립니다","인문·학술":"논문 해설과 역사·문학·철학 연재가 이 자리에 실립니다","기획연재":"연재는 아래 「기획연재」 칸에서 돌아가며 보입니다"};
   var K3=function(p,s){ return '<div class="k"><span class="s">'+esc(s)+'</span><span class="d">'+esc(dstr(p["날짜"]))+'</span></div>'; };
-  document.getElementById('t6').innerHTML=got.slice(0,6).map(function(p,i){ return p?'<a href="'+href(p["파일"])+'">'+K3(p,FIX[i])+'<h3>'+ttl(p)+'</h3>'+(p["부제"]?'<p>'+esc(p["부제"])+'</p>':'')+'</a>':EMP(FIX[i],0); }).join('');
-  document.getElementById('p6').innerHTML=got.slice(6).map(function(p,i){ return p?'<a href="'+href(p["파일"])+'">'+img(p,1)+K3(p,FIX[i+6])+'<h3>'+ttl(p)+'</h3></a>':EMP(FIX[i+6],1); }).join('');
+  document.getElementById('t6').innerHTML=got.slice(0,6).map(function(p,i){ return p?'<a href="'+href(p["파일"])+'">'+K3(p,LBL[i])+'<h3>'+ttl(p)+'</h3>'+(p["부제"]?'<p>'+esc(p["부제"])+'</p>':'')+'</a>':EMP(LBL[i],0); }).join('');
+  document.getElementById('p6').innerHTML=got.slice(6).map(function(p,i){ return p?'<a href="'+href(p["파일"])+'">'+img(p,1)+K3(p,LBL[i+6])+'<h3>'+ttl(p)+'</h3></a>':EMP(LBL[i+6],1); }).join('');
   // 이어서 읽기 — A판·B판(2026-11-02 소장님 「여기도 화면이 두번 바뀌게 하라」 「11개섹션인데」 「A판 B판인데」 「인천경제를 빼면 10개다」)
   // 인천경제를 뺀 열 섹션을 메뉴 차례로 다섯씩 나누고, 판마다 맨 위에 인천경제 한 편을 더해 여섯 편씩(소장님 「인천경제를 뺀 10개를 5개로 나누어 A판 5개 B판에 5개」 「그리고 인천경제는 기사가 6개씩 A와 B판에」)
   // A판 — 인천경제·경제·교통경제·해양·항공·도시·부동산 / B판 — 인천경제·기후·에너지·AI·국제·학술·기획연재(위 열두 칸과 같은 짜임). 섹션마다 아직 1면에 안 걸린 가장 새 글 한 편. 두 판이 번갈아 바뀐다(10초, 마우스를 올리면 멈춤, 단추로 고름)
