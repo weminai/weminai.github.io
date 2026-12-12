@@ -1,0 +1,99 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 끝 .af 의 tags 칸에 span 하나씩 # 붙여 넣는다. ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다(2026-11-05)
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ {{ }} 칸을 채운다
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[경세제민의 길] 묻지마 경인선 지하화, 누굴 위한 부동산 개발 · AI경제저널</title>
+<meta name="description" content="인천 구간 예상 공사비 6조5000억원 이상 용적률·공원 기준 완화와 부담금 감면">
+<link rel="canonical" href="https://news.weminai.com/media/gil03.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[경세제민의 길] 묻지마 경인선 지하화, 누굴 위한 부동산 개발">
+<meta property="og:description" content="인천 구간 예상 공사비 6조5000억원 이상 용적률·공원 기준 완화와 부담금 감면">
+<meta property="og:url" content="https://news.weminai.com/media/gil03.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/gil03_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "[경세제민의 길] 묻지마 경인선 지하화, 누굴 위한 부동산 개발", "datePublished": "2026-12-12T23:45:00+09:00", "dateModified": "2026-12-12T23:45:00+09:00", "author": {"@type": "Person", "name": "김갑봉", "url": "https://news.weminai.com/"}, "publisher": {"@type": "Organization", "name": "AI경제저널", "url": "https://news.weminai.com/"}, "mainEntityOfPage": "https://news.weminai.com/media/gil03.html", "image": ["https://news.weminai.com/media/img/gil03_01.jpg"], "description": "인천 구간 예상 공사비 6조5000억원 이상 용적률·공원 기준 완화와 부담금 감면"}</script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">오피니언</div>
+ <h1>[경세제민의 길] 묻지마 경인선 지하화, 누굴 위한 부동산 개발</h1>
+ <div class="byl"><span class="nm">김갑봉 편집국장</span><span class="dt">입력 2026.12.12</span><span class="dt">업데이트 2026.12.12 23:45</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+  <div class="subs"><p>인천 구간 예상 공사비 6조5000억원 이상</p><p>용적률·공원 기준 완화와 부담금 감면</p><p>지방 4극3특 광역철도에 쓸 국비</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 편집국장 |</span> 지난달 19일 박찬대 인천시장이 기자회견을 열었다. 국토교통부가 공청회에서 발표한 철도지하화 종합계획안에 경인선 인천역~온수역 17개 역 전 구간이 담겼다고 알렸다.</p>
+<p>박 시장은 &quot;선로 옆 주민들은 127년 동안 소음과 진동 속에 살았다&quot;고 했다. 경인선 지하화가 2006년 처음 공약으로 나온 뒤 &quot;번번이 사업비의 벽에 막혔다&quot;고도 했다.</p>
+<p>그는 지상을 시민께 돌려드리겠다고 약속했다. 20년 동안 물음은 지하화를 하느냐뿐이었다. 철길이 내려간 땅을 누구를 위해 개발하느냐는 물음은 뒤로 밀려 있다.</p>
+<figure><img src="img/gil03_01.jpg" alt="경인선 동인천역 승강장을 오가는 시민" loading="lazy"><figcaption>지난 7월 8일 경인선 동인천역 승강장.</figcaption></figure>
+<h2>땅값으로 갚는 공사비</h2>
+<p>철도지하화 특별법은 지하화 비용을 철도부지 개발 수익으로 충당하는 것을 원칙으로 한다. 사업시행자가 채권으로 공사비를 먼저 마련하고, 철길과 역, 둘레 땅을 개발한 이익으로 갚는다.</p>
+<p>박 시장은 인천 구간에만 6조5000억원 이상이 들 것으로 내다봤다. 그래서 &quot;상부개발이 무엇보다 중요하다&quot;는 게 그의 설명이다. 땅값이 곧 공사비라는 말이다.</p>
+<p>이 구조에서는 땅값이 오를수록 사업이 잘 굴러간다. 정부는 국비를 아끼고, 시행자는 빚을 빨리 갚고, 둘레 땅 주인은 시세차익을 얻는다. 누구도 땅값 오름을 누를 까닭이 없다.</p>
+<h2>특별법이 열어 둔 고밀 개발의 문</h2>
+<p>특별법 제12조는 시·도지사가 대통령령 범위에서 완화된 기준을 정해 시행할 수 있게 한다. 대상은 용도지역·용도지구 건축 제한, 건폐율, 용적률, 도시공원·녹지 확보기준, 주차장 기준이다.</p>
+<p>제16조는 국가나 지방정부가 사업시행자에게 개발부담금과 서울의 과밀부담금을 감면하거나 물리지 않을 수 있게 한다. 사업시행자는 더 높이 짓고, 공원은 덜 두고, 부담금은 깎아 받을 수 있다.</p>
+<p>이 사업은 철도의 얼굴을 했지만 뼈대는 부동산 개발이다. 인천시 상부 활용안에도 공원·녹지, 생활편의시설과 함께 업무·상업시설이 들어 있다.</p>
+<h2>국비 보조 개정안과 서울공화국</h2>
+<p>지난 7일 이건태 의원 등 10명이 개정안을 냈다. 개발수익만으로 비용을 대기 어려운 경우 등 대통령령으로 정하는 경우에 국가도 사업시행자에게 비용 일부를 보조·융자할 수 있게 한다.</p>
+<p>제안이유는 수익성 위주 고밀도 개발을 피하자고 적는다. 개정안 조문에는 수도권과 지방을 가르는 기준이 없다. 수도권 철길에 국비를 넣으면 서울공화국, 경기민국은 더 굳어진다.</p>
+<p>5극3특은 정부의 국가균형성장 전략이다. 5극은 수도권·동남권·대경권·중부권·호남권, 3특은 제주·강원·전북 특별자치도다. 이재명 대통령은 지난해 7월 수도권 1극 체제를 극복할 균형발전을 내걸었다.</p>
+<p>5극에는 수도권도 들지만, 1극 체제를 넘으려면 국비는 수도권 밖 4극과 3특의 광역철도에 써야 한다. 수도권 지하화 비용은 수도권 땅의 가치로 갚되, 그 가치를 누가 갖느냐를 따져야 한다.</p>
+<h2>앵커시설이 부를 도심 양극화</h2>
+<p>서울 경의선은 2005년 지하화를 시작했다. 서울시는 그 지상 폐철길 6.3km에 경의선숲길을 만들었다. 고나연·김한배 연구진은 2016년 한국조경학회 학술대회 논문에서 공사 전후를 견줬다.</p>
+<p>연남동 주거지에서는 공원 둘레 두 블록 안 표준지 공시지가가 20% 올랐다. 숲길 연남동 구간에 걸친 동교동 표준지 25곳에서는 상업용 표준지 공시지가가 최대 45% 올랐다.</p>
+<p>공원만 들어선 길 둘레에서도 공사 전후 공시지가가 이만큼 올랐다. 업무·상업시설 같은 앵커시설이 몰리면 세입자와 영세 상인은 더 빨리 밀려날 수 있다.</p>
+<p>사람과 돈이 철길 축으로 쏠리면 축 밖 골목은 더 빌 수 있다. 수도권이 지방을 빨아들이는 구조가 도심 안에서 되풀이되는 꼴이다. 앵커시설을 몰아넣는 상부개발은 도심 양극화를 부추긴다.</p>
+<h2>공공이 거둘 땅값, 시민에게 돌아갈 지상</h2>
+<p>다만 지난 9월 법 개정으로 지방정부는 내년 3월 23일부터 특별회계를 두고 영향구역을 지정할 수 있다. 특별회계에는 개발부담금 지방 귀속분과 재산세 일부를 조례로 넣을 수 있다.</p>
+<p>개발부담금을 깎아 주면 특별회계에 들어올 돈도 준다. 사업시행자에게 깎아 줄 까닭이 없다. 둘레 땅값이 오르는 몫은 특별회계로 거두고, 철길 위 땅은 공공이 쥐고 빌려줘야 한다.</p>
+<p>사업시행자의 중심은 국가철도공단과 정부출자기업체다. 공공이라면 사업이 끝난 뒤에도 땅을 팔지 말고 오래 빌려줘 수익을 거둬야 한다. 빚을 빨리 갚으려 땅을 팔면 지상은 시민 몫에서 멀어진다.</p>
+<p>철길 위는 앵커시설을 몰아넣는 자리가 아니다. 공공임대주택과 공원, 작은 공장과 가게, 생활시설을 17개 역에 고르게 나눠야 둘레 동네도 함께 산다.</p>
+<p>연말로 예정된 종합계획 고시와 국회 개정안 심사가 첫 갈림길이다. 누구를 위한 개발인지 묻지 않고 가면 지하화는 부동산 개발로 끝난다. 오른 땅값은 공공이 거두고 지상은 시민에게 돌려야 박 시장도 약속을 지킨다.</p>
+<div class="refs" style="overflow-wrap:anywhere"><h3>참고문헌</h3><ul>
+<li>국회입법예고, 「철도지하화 및 철도부지 통합개발에 관한 특별법 일부개정법률안(이건태의원 등 10인)」(의안번호 2223609), 2026.12.7. 제안, 입법예고 2026.12.9.~12.18. <a href="https://pal.assembly.go.kr/napal/lgsltpa/lgsltpaOngoing/view.do?lgsltPaId=PRC_0A4793128B6146D2973C99D10A4D66" target="_blank" rel="noopener">https://pal.assembly.go.kr/napal/lgsltpa/lgsltpaOngoing/view.do?lgsltPaId=PRC_0A4793128B6146D2973C99D10A4D66</a></li>
+<li>국토교통부, 「철길이 내려간 자리, 국민의 생각으로 채웁니다」 보도참고자료, 정책브리핑, 2026.11.16. <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789385" target="_blank" rel="noopener">https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789385</a></li>
+<li>인천광역시, 「경인선 철도지하화, &quot;국토교통부 종합계획(안)에 담겨&quot;」 보도자료, 2026.11.19. <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016040637" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016040637</a></li>
+<li>인천광역시, 「인천시, 경인선 철도지하화 국가 종합계획 반영 본격 대응」 보도자료, 2026.12.3. <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016144903" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016144903</a></li>
+<li>인천광역시장실, 「[26.11.19] 경인선 지하화(철도 지하화) 종합계획 반영 관련 기자회견」, 2026.11.19. <a href="https://www.incheon.go.kr/mayor_9/MA01010000/3095502" target="_blank" rel="noopener">https://www.incheon.go.kr/mayor_9/MA01010000/3095502</a></li>
+<li>「철도지하화 및 철도부지 통합개발에 관한 특별법」 제9조·제12조·제13조·제13조의2·제14조·제15조·제16조 [법률 제20177호, 2024.1.30. 제정; 2026.9.22. 개정, 시행 2027.3.23.], 국가법령정보센터. <a href="https://www.law.go.kr/법령/철도지하화및철도부지통합개발에관한특별법" target="_blank" rel="noopener">https://www.law.go.kr/법령/철도지하화및철도부지통합개발에관한특별법</a></li>
+<li>「수도권정비계획법」 제12조, 국가법령정보센터. <a href="https://www.law.go.kr/법령/수도권정비계획법" target="_blank" rel="noopener">https://www.law.go.kr/법령/수도권정비계획법</a></li>
+<li>「수도권정비계획법 시행령」 제16조, 국가법령정보센터. <a href="https://www.law.go.kr/법령/수도권정비계획법시행령" target="_blank" rel="noopener">https://www.law.go.kr/법령/수도권정비계획법시행령</a></li>
+<li>문화체육관광부, 「&#x27;5극 3특&#x27;, 국가균형성장 지역거점 대학 키워 서울대 10개 만들기」, 정책브리핑, 2025.7.29. <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148946609" target="_blank" rel="noopener">https://www.korea.kr/news/policyNewsView.do?newsId=148946609</a></li>
+<li>고나연·김한배, 「경의선숲길 공원조성에 따른 주변도시의 경제적, 사회적 변화 - 와우교, 연남동을 중심으로 -」, 『한국조경학회 2016 추계학술대회 논문집』, 한국조경학회, 2016, 10~11쪽. <a href="https://koreascience.kr/article/CFKO201629368422421.pdf" target="_blank" rel="noopener">https://koreascience.kr/article/CFKO201629368422421.pdf</a></li>
+<li>서울특별시, 「연남동・염리동・새창고개 경의선숲길 공원개방했습니다」, 서울시 주택분야 누리집, 2018.11.8. <a href="https://news.seoul.go.kr/citybuild/archives/228518" target="_blank" rel="noopener">https://news.seoul.go.kr/citybuild/archives/228518</a></li>
+</ul><h4>[사진 출처]</h4><ul><li>[사진1] Striker9498, 「20260708 동인천역 승강장.jpg」(2026.7.8. 촬영), CC0, 위키미디어 공용(사진 출처). <a href="https://commons.wikimedia.org/wiki/File:20260708_동인천역_승강장.jpg" target="_blank" rel="noopener">https://commons.wikimedia.org/wiki/File:20260708_동인천역_승강장.jpg</a></li></ul></div>
+</div>
+<div class="af">
+<h3>관련기사</h3><ul class="rel"><li><a href="rgil01.html">경인선 지하화 6조5000억원, 나라 전체 사업비는 개발이익보다 11조원 많아</a></li><li><a href="gil02.html">[경세제민의 길] 공사 4조2교대 자회사 3조2교대, 인천공항의 두 얼굴</a></li><li><a href="rnet03.html">5차 철도망 신규사업 103조6000억원, 내년 공단 철도건설 정부안 15% 감액</a></li><li><a href="urb08.html">[부동산 브리핑] 인천 세입자 보증금 불안 31.0%, 17개 시도 중 1위</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 편집국장</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#경세제민의길</span><span>#경인선지하화</span><span>#철도지하화</span><span>#상부개발</span><span>#부동산개발</span><span>#5극3특</span><span>#균형발전</span><span>#경의선숲길</span><span>#원도심</span><span>#AI경제저널</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+
+
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
