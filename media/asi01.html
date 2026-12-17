@@ -1,0 +1,101 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>역사 속으로 사라진 호남기업 아시아나항공 38년 · AI경제저널</title>
+<meta name="description" content="전두환 퇴임 마지막 날 받은 제2민항 면허">
+<link rel="canonical" href="https://news.weminai.com/media/asi01.html">
+<meta property="og:type" content="article"><meta property="og:title" content="역사 속으로 사라진 호남기업 아시아나항공 38년">
+<meta property="og:description" content="전두환 퇴임 마지막 날 받은 제2민항 면허">
+<meta property="og:url" content="https://news.weminai.com/media/asi01.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/asi01_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "역사 속으로 사라진 호남기업 아시아나항공 38년", "datePublished": "2026-12-17T12:50:00+09:00", "dateModified": "2026-12-17T12:50:00+09:00", "author": {"@type": "Person", "name": "김갑봉", "url": "https://news.weminai.com/"}, "publisher": {"@type": "Organization", "name": "AI경제저널", "url": "https://news.weminai.com/"}, "mainEntityOfPage": "https://news.weminai.com/media/asi01.html", "image": ["https://news.weminai.com/media/img/asi01_01.jpg"], "description": "아시아나항공이 2026년 12월 17일 대한항공에 흡수합병돼 38년 역사를 마쳤다. 광주에서 출발한 금호그룹이 1988년 2월 서울항공으로 세웠고, 교통부는 전두환 대통령 임기 마지막 날인 2월 24일 면허를 내줬다. 색동 날개로 대한항공 독점을 깨고 국내 항공사 최초로 스카이트랙스 5성과 올해의 항공사상을 받았다."}</script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">항공</div>
+ <h1>역사 속으로 사라진 호남기업 아시아나항공 38년</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.17 12:50</span><span class="dt">업데이트 2026.12.17 12:50</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>전두환 퇴임 마지막 날 받은 제2민항 면허</p><p>색동 날개로 독점 깬 경쟁자, 대한항공에 합병</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 2026년 12월 16일 밤 10시30분께 도쿄 나리타발 OZ1073편이 인천국제공항에 내렸다. 아시아나항공 이름으로 운항한 마지막 항공편이다. 1990년 1월 아시아나항공 첫 국제선 목적지도 도쿄였다.</p>
+<p>조원태 한진그룹 회장 등 임원은 비행을 마친 승무원에게 꽃다발을 건넸다. 17일 0시 아시아나항공 운항증명(AOC, Air Operator Certificate)은 효력을 잃었다.</p>
+<p>대한항공이 아시아나항공을 흡수합병한 통합 대한항공이 출범했다. 1988년 2월 서울항공으로 문을 연 지 38년 만이다. 광주에서 일어선 금호그룹이 세운 호남기업 항공사가 역사 속으로 사라졌다.</p>
+<figure><img src="img/asi01_01.jpg" alt="17일 인천국제공항에서 통합 대한항공 출범 기념 특별 도장 여객기 앞에 선 홍지선 국토교통부 장관, 조원태 한진그룹 회장, 박찬대 인천시장 등 참석자.(대한항공 제공)" loading="lazy"><figcaption>17일 인천국제공항에서 통합 대한항공 출범 기념 특별 도장 여객기 앞에 선 홍지선 국토교통부 장관, 조원태 한진그룹 회장, 박찬대 인천시장 등 참석자.(대한항공 제공)</figcaption></figure>
+<h2>퇴임 마지막 날 받은 면허</h2>
+<p>아시아나항공 뿌리는 광주다. 금호그룹 창업주 박인천은 1946년 광주에서 택시 2대로 사업을 시작했다. 1948년에는 광주여객자동차(현 금호고속)를 세워 버스 운송에 나섰다.</p>
+<p>교통부는 1988년 2월 12일 금호그룹에 제2민항 설립을 인가했다. 금호는 2월 17일 자본금 50억원으로 서울항공을 세웠다. 교통부는 2월 24일 서울항공에 국내·국제 정기·부정기 항공운송사업 면허를 내줬다.</p>
+<p>2월 24일은 전두환 대통령 임기 마지막 날이었다. 전두환은 1980년 5월 광주 시민을 무력으로 진압하고 그해 9월 대통령에 올랐다. 1987년 4·13 호헌조치로 간선제를 지키려다 6월 항쟁에 밀려 직선제 개헌 요구를 받아들였다.</p>
+<p>대법원은 1997년 4월 17일 그에게 반란수괴·내란목적살인 등으로 무기징역을 확정했다. 그는 2021년 11월 23일 숨질 때까지 5·18 유혈 진압을 사과하지 않았다. 광주를 짓밟은 대통령이 물러나는 날, 광주에서 자란 기업이 하늘길 면허를 받았다.</p>
+<p>서울항공은 그해 8월 아시아나항공으로 이름을 바꿨다. 12월 23일 첫 여객기가 김포에서 부산과 광주로 떴다. 1969년 대한항공 민영화 뒤 19년 독점이 끝나고 복수 민항 시대가 열렸다.</p>
+<h2>색동 날개와 서비스 경쟁</h2>
+<p>아시아나항공은 꼬리날개에 색동 무늬를 입혔다. 색동 날개는 회사를 대표하는 상징이 됐다. 후발 주자는 서비스로 승부를 걸었다.</p>
+<p>아시아나항공은 1994년 국제선 전 노선에서 기내 담배 판매를 멈췄고, 1995년 1월 1일 모든 노선에서 기내 금연을 시작했다. 대한항공은 1999년에야 국제선 전 노선으로 금연을 넓혔다. 필자는 한국 국적항공사 기내서비스 품격을 끌어올린 원조가 아시아나항공이라고 본다.</p>
+<figure><img src="img/asi01_02.jpg" alt="2016년 9월 인천국제공항에 선 아시아나항공 여객기. 꼬리날개 색동 무늬는 아시아나항공을 상징했다.(G B_NZ, 위키미디어 공용, CC BY-SA 2.0)" loading="lazy"><figcaption>2016년 9월 인천국제공항에 선 아시아나항공 여객기. 꼬리날개 색동 무늬는 아시아나항공을 상징했다.(G B_NZ, 위키미디어 공용, CC BY-SA 2.0)</figcaption></figure>
+<h2>국내 최초 5성 항공사와 올해의 항공사</h2>
+<p>서비스 경쟁은 상으로 돌아왔다. 아시아나항공은 2007년 영국 항공서비스 평가기관 스카이트랙스(Skytrax)에서 국내 항공사로는 처음 5성 항공사 인증을 받았다.</p>
+<p>2009년 2월에는 미국 항공전문지 에어 트랜스포트 월드(ATW, Air Transport World) 올해의 항공사상을 국내 항공사 가운데 처음 받았다. 2010년 5월에는 스카이트랙스 올해의 항공사상도 국내 항공사로는 처음 거머쥐었다.</p>
+<figure><img src="img/asi01_03.jpg" alt="아시아나항공이 2012년 12월 나리타~인천 노선 비즈니스석에서 낸 비빔밥 기내식.(Jun Seita, 위키미디어 공용, CC BY 2.0)" loading="lazy"><figcaption>아시아나항공이 2012년 12월 나리타~인천 노선 비즈니스석에서 낸 비빔밥 기내식.(Jun Seita, 위키미디어 공용, CC BY 2.0)</figcaption></figure>
+<h2>서두른 장거리 경쟁</h2>
+<p>교통부는 1990년 10월 「정기항공운송사업자 지도육성지침」을 만들어 일본·동남아 신규 노선은 아시아나항공에 더 주되 취항 지역은 미국·일본·동남아·서남아로 묶었다.</p>
+<p>아시아나항공은 1991년 서울~로스앤젤레스(LA) 노선을 열었다. 정부는 1994년 8월 「국적항공사 경쟁력강화지침」으로 취항 지역 제한을 풀었다. 아시아나항공은 그 뒤 1994년 12월 베이징·상하이, 1995년 브뤼셀·빈·시드니로 하늘길을 넓혔다.</p>
+<p>아시아나항공은 외환위기가 덮친 1997년 12월, 첫 유럽 노선을 연 지 2년 남짓 만에 서울발 유럽 노선 운항을 모두 멈췄다.</p>
+<p>건설교통부는 1998년 「21세기 항공운송산업 정책방향」을 마련하며 신규 항로 가운데 장거리는 대한항공, 단거리는 아시아나항공에 배정하기로 했다.</p>
+<figure><img src="img/asi01_04.jpg" alt="1998년 2월 홍콩 카이탁공항에 내리는 아시아나항공 보잉 747-400 여객기. 꼬리날개에 창립 때 색동 무늬가 보인다.(simon butler, 위키미디어 공용, CC BY 2.0)" loading="lazy"><figcaption>1998년 2월 홍콩 카이탁공항에 내리는 아시아나항공 보잉 747-400 여객기. 꼬리날개에 창립 때 색동 무늬가 보인다.(simon butler, 위키미디어 공용, CC BY 2.0)</figcaption></figure>
+<p>금호아시아나그룹은 2006년 대우건설, 2008년 대한통운을 사들였다가 세계 금융위기 뒤 유동성 위기를 맞았다. 채권단은 2010년부터 2014년까지 자율협약으로 아시아나항공을 관리했다. 금호는 2019년 4월 아시아나항공 매각을 결정했다.</p>
+<p>필자는 장거리 경쟁을 서두를 까닭이 없었다고 본다. 중단거리 노선에서 힘을 더 키운 뒤 미주·유럽에 진출했어도 늦지 않았다.</p>
+<p>그랬다면 호남광역경제권을 바탕으로 한 국적항공사 지위를 굳게 지키며 대한항공과 선의의 경쟁을 펼치며 한국 항공산업을 이끄는 쌍두마차가 됐을 터다. 무척 아쉽다.</p>
+<h2>통합 대한항공, 효율과 독점 사이</h2>
+<p>HDC현대산업개발 인수가 2020년 9월 무산되자 대한항공이 그해 11월 인수를 결정했고, 2024년 12월 12일 아시아나항공 지분 63.88%를 확보했다.</p>
+<p>대한항공은 자사 항공기가 2025년 말 165대에서 아시아나항공을 합친 2026년 말 232대로, 임직원은 약 2만100명에서 약 2만8100명으로 는다고 밝혔다. 별도 기준 매출은 약 16조5000억원에서 2027년 약 27조원으로 늘어난다고 내다봤다.</p>
+<p>몸집은 커졌지만 국내 대형항공사는 하나만 남았다. 공정거래위원회는 2022년 2월 22일 기업결합을 조건부로 승인하며 국제선 노선 26개와 국내선 노선 14개에 경쟁 제한 우려가 있다고 판단했다.</p>
+<p>공정위는 이 가운데 국제선 노선 26개와 국내선 노선 8개에 새 항공사가 들어오거나 증편하면 두 회사가 10년 동안 국내 공항 슬롯(이착륙 시간대)을 내놓게 했다.</p>
+<p>운수권(운항 권리)도 국제선 노선 11개에서 내놓게 했는데, 5개가 프랑크푸르트·런던·파리·로마·이스탄불 유럽 노선이었다. 운임 인상 제한과 좌석 공급 축소 금지도 걸었다. 규모의 경제로 효율이 좋아질지, 독점 피해가 나타날지 지켜볼 일이다.</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>「통합 대한항공 출범 기념식 개최… &quot;세계 연결하는 더 큰 네트워크로 도약&quot;」 보도자료(참고자료 대한항공 주요 현황 포함), 대한항공 홍보팀, 2026.12.17.</li><li>「대한항공, 통합 항공사 항공운송사업운항증명(AOC·Air Operator Certificate) 승인 받아」 보도자료, 대한항공 홍보팀, 2026.12.16.</li><li>「분기보고서(2021.09)」 연결재무제표 주석(1988년 2월 17일 설립, 2월 24일 정기 및 부정기 항공운송사업면허 취득), 아시아나항공, 한국거래소 기업공시채널, 2021.11.15., <a href="https://kind.krx.co.kr/external/2021/11/15/002732/20211115005896/11013.htm" target="_blank" rel="noopener">https://kind.krx.co.kr/external/2021/11/15/002732/20211115005896/11013.htm</a></li><li>김맹선, 「항공기 사용사업의 활성화 방안연구」, 『항공진흥』 제53호, 2010., 항공정보포털, <a href="https://www.airportal.go.kr/file/htmlOpen/upload/library/jin53_07%EA%B9%80%EB%A7%B9%EC%84%A0.pdf" target="_blank" rel="noopener">https://www.airportal.go.kr/file/htmlOpen/upload/library/jin53_07%EA%B9%80%EB%A7%B9%EC%84%A0.pdf</a></li><li>「제6편 항공연혁」(2000년 항공일지 등 수록), 항공정보포털, <a href="https://www.airportal.go.kr/file/htmlOpen/upload/library/yb02_06%ED%95%AD%EA%B3%B5%EC%97%B0%ED%98%81.pdf" target="_blank" rel="noopener">https://www.airportal.go.kr/file/htmlOpen/upload/library/yb02_06%ED%95%AD%EA%B3%B5%EC%97%B0%ED%98%81.pdf</a></li><li>「제6편 항공연혁」(1999년 항공일지 등 수록), 항공정보포털, <a href="https://www.airportal.go.kr/file/htmlOpen/upload/library/yb00_06%ED%95%AD%EA%B3%B5%EC%97%B0%ED%98%81.pdf" target="_blank" rel="noopener">https://www.airportal.go.kr/file/htmlOpen/upload/library/yb00_06%ED%95%AD%EA%B3%B5%EC%97%B0%ED%98%81.pdf</a></li><li>「공항 &gt; 민항공 체제」, 국가기록원 사진기록 주제, <a href="https://theme.archives.go.kr/next/photo/aviationList.do?subNo=03" target="_blank" rel="noopener">https://theme.archives.go.kr/next/photo/aviationList.do?subNo=03</a></li><li>「기록으로 보는 연표 1988년」(2월 12일 교통부 제2민항 설립 인가, 2월 25일 제13대 대통령 취임), 국가기록원, <a href="https://theme.archives.go.kr/next/chronology/yearRecord.do?year=1988" target="_blank" rel="noopener">https://theme.archives.go.kr/next/chronology/yearRecord.do?year=1988</a></li><li>「기록으로 보는 연표 1980년」(9월 1일 제11대 대통령 취임), 국가기록원, <a href="https://theme.archives.go.kr/next/chronology/yearRecord.do?year=1980" target="_blank" rel="noopener">https://theme.archives.go.kr/next/chronology/yearRecord.do?year=1980</a></li><li>「헌법개정사 제8차 개정(1980년 10월 27일)」, 국가기록원, <a href="https://theme.archives.go.kr/next/rule/sub2_09.do" target="_blank" rel="noopener">https://theme.archives.go.kr/next/rule/sub2_09.do</a></li><li>「금호아시아나그룹」, 한국민족문화대백과사전, 한국학중앙연구원, <a href="https://encykorea.aks.ac.kr/Article/E0008035" target="_blank" rel="noopener">https://encykorea.aks.ac.kr/Article/E0008035</a></li><li>「6월항쟁」, 한국민족문화대백과사전, 한국학중앙연구원, <a href="https://encykorea.aks.ac.kr/Article/E0068343" target="_blank" rel="noopener">https://encykorea.aks.ac.kr/Article/E0068343</a></li><li>「사일삼 호헌조치」, 한국민족문화대백과사전, 한국학중앙연구원, <a href="https://encykorea.aks.ac.kr/Article/E0073741" target="_blank" rel="noopener">https://encykorea.aks.ac.kr/Article/E0073741</a></li><li>「21세기 항공운송산업 정책방향 수립」 보도자료, 건설교통부 항공국 국제항공담당관실, 1998., KDI 경제정책자료, <a href="https://eiec.kdi.re.kr/epic_txt/1998/R9809429.HWP" target="_blank" rel="noopener">https://eiec.kdi.re.kr/epic_txt/1998/R9809429.HWP</a></li><li>&quot;Airline of the Year Winners&quot;(2010 Asiana Airlines), SKYTRAX World Airline Awards, <a href="https://www.worldairlineawards.com/airline-of-the-year-winners/" target="_blank" rel="noopener">https://www.worldairlineawards.com/airline-of-the-year-winners/</a></li><li>대법원 1997. 4. 17. 선고 96도3376 전원합의체 판결, 국가법령정보센터, <a href="https://law.go.kr/precInfoP.do?precSeq=209155" target="_blank" rel="noopener">https://law.go.kr/precInfoP.do?precSeq=209155</a></li><li>&quot;S Korean carriers drop routes&quot;, Flightglobal, 1998.1.14., <a href="https://www.flightglobal.com/s-korean-carriers-drop-routes/19064.article" target="_blank" rel="noopener">https://www.flightglobal.com/s-korean-carriers-drop-routes/19064.article</a></li><li>이성웅, 「동북아 지역의 항공운송 협력방안」(한국 항공정책 변화: 1990년 10월 정기항공운송사업자 지도육성지침 교통부예규 제188호, 1994년 8월 국적항공사 경쟁력강화지침) 발표문, 항공정보포털, <a href="https://www.airportal.go.kr/file/htmlOpen/upload/library/hupyon00_01%EC%9D%B4%EC%84%B1%EC%9B%85.pdf" target="_blank" rel="noopener">https://www.airportal.go.kr/file/htmlOpen/upload/library/hupyon00_01%EC%9D%B4%EC%84%B1%EC%9B%85.pdf</a></li></ul><h4>[사진 출처]</h4><ul><li>사진1: 대한항공 제공(2026.12.17. 보도자료 붙임 「[대한항공] 3.jpg」)</li><li>사진2: G B_NZ, 「Asiana Tails at ICN (29983573366).jpg」, 위키미디어 공용, CC BY-SA 2.0, 2016.9.28. 촬영, <a href="https://commons.wikimedia.org/wiki/File:Asiana_Tails_at_ICN_(29983573366).jpg" target="_blank" rel="noopener">https://commons.wikimedia.org/wiki/File:Asiana_Tails_at_ICN_(29983573366).jpg</a></li><li>사진3: Jun Seita, 「Asiana Airlines NRT to ICN Business Class Lunch- Bibimbap (8300647291).jpg」, 위키미디어 공용, CC BY 2.0, 2012.12.23. 촬영, <a href="https://commons.wikimedia.org/wiki/File:Asiana_Airlines_NRT_to_ICN_Business_Class_Lunch-_Bibimbap_(8300647291).jpg" target="_blank" rel="noopener">https://commons.wikimedia.org/wiki/File:Asiana_Airlines_NRT_to_ICN_Business_Class_Lunch-_Bibimbap_(8300647291).jpg</a></li><li>사진4: simon butler, 「HONG KONG KAI TAK FEB 1998 ASIANA BOEING 747-400 HL7423 (8672129679).jpg」, 위키미디어 공용, CC BY 2.0, <a href="https://commons.wikimedia.org/wiki/File:HONG_KONG_KAI_TAK_FEB_1998_ASIANA_BOEING_747-400_HL7423_(8672129679).jpg" target="_blank" rel="noopener">https://commons.wikimedia.org/wiki/File:HONG_KONG_KAI_TAK_FEB_1998_ASIANA_BOEING_747-400_HL7423_(8672129679).jpg</a></li></ul></div>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="keoz01.html">통합 대한항공 출범 한 달 앞 시정조치 사건 다섯 건 심의</a></li><li><a href="avb04.html">[항공 브리핑] 제7차 공항개발 종합계획(안) 2040년 국제선 전망, 제6차 대비 1,036만명 하향</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#아시아나항공</span><span>#대한항공</span><span>#통합대한항공</span><span>#흡수합병</span><span>#금호그룹</span><span>#호남기업</span><span>#제2민항</span><span>#색동날개</span><span>#스카이트랙스</span><span>#전두환</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p>
+</div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 임시00155(인천광역시) · 등록일 2026년 11월 10일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
