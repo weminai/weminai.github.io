@@ -1,0 +1,104 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[성장과 불평등③] 자영업 노동 넣은 노동소득분배율, 1996~2012년 11.7%포인트 하락 · AI경제저널</title>
+<meta name="description" content="한국은행 방식은 같은 기간 2.9%포인트 하락 / 2022년 이름 바꾼 지표, 새 지표는 미공표">
+<link rel="canonical" href="https://news.weminai.com/media/ineq03.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[성장과 불평등③] 자영업 노동 넣은 노동소득분배율, 1996~2012년 11.7%포인트 하락">
+<meta property="og:description" content="한국은행 방식은 같은 기간 2.9%포인트 하락 / 2022년 이름 바꾼 지표, 새 지표는 미공표">
+<meta property="og:url" content="https://news.weminai.com/media/ineq03.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/ineq03_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">경제</div>
+ <h1>[성장과 불평등③] 자영업 노동 넣은 노동소득분배율, 1996~2012년 11.7%포인트 하락</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.20</span><span class="dt">업데이트 2026.12.20 18:00</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+    <div class="subs"><p>한국은행 방식은 같은 기간 2.9%포인트 하락</p><p>2022년 이름 바꾼 지표, 새 지표는 미공표</p></div>
+ <div class="body"><p><span class="dl">AI경제저널=김갑봉 기자 |</span> 2026년 12월 18일 정부서울청사에서 비상경제장관회의가 열렸다. 이형일 부총리 겸 재정경제부 장관은 이 자리에서 양극화 완화 핵심과제를 논의했다. 정부는 같은 날부터 31일까지 양극화 완화 국민 정책제안을 받는다.</p>
+<p>임금노동자 몫을 재는 한국은행 피용자보수비율에는 자영업자 노동소득이 들어가지 않는다. 이병희 한국노동연구원 선임연구위원이 자영업 노동을 넣어 다시 잰 노동소득분배율은 1996~2012년 11.7%포인트 내렸다. 한국은행 방식 하락폭 2.9%포인트의 네 배다(AI경제저널 계산). ‘성장과 불평등’ 셋째 편은 재는 법에 따라 이 숫자가 어떻게 갈리는지 사실로 짚는다.</p>
+<figure><img src="img/ineq03_01.jpg" alt="2026년 9월 12일 저녁 인천 남동구 구월동 상가 거리. 가게 앞 길에 천막과 탁자가 놓였다(김갑봉 촬영)" loading="lazy"><figcaption>2026년 9월 12일 저녁 인천 남동구 구월동 상가 거리. 가게 앞 길에 천막과 탁자가 놓였다(김갑봉 촬영)</figcaption></figure>
+<h2>2022년 이름 바꾼 한국은행 지표</h2>
+<p>임금노동자가 받은 몫을 재는 한국은행 지표는 피용자보수비율이다. 요소비용 국민소득에서 피용자보수가 차지하는 비중이다. 요소비용 국민소득은 국내총생산에서 순생산·수입세와 고정자본소모를 뺀 가장 좁은 범위의 국민소득이다.</p>
+<p>피용자보수는 임금과 고용주가 내는 사회보험료 같은 부담금을 더한 돈이다. 김복순 한국노동연구원 전문위원이 『노동리뷰』 2023년 6월호에 쓴 글을 보면 이 비율에 자영업자 노동소득은 들어가지 않는다.</p>
+<p>한국은행은 이 비율을 노동소득분배율이라는 이름으로 발표해 왔다. 같은 글을 보면 한국은행은 2022년부터 이름을 피용자보수비율로 바꿔 발표하고 있다.</p>
+<p>한국은행은 2022년 6월 이름을 바꾸며 자영업자 노동소득을 넣은 새 노동소득분배율 지표 공표를 미뤘다. 자영업 소득 가운데 노동소득을 가르는 기준이 정해지지 않았다는 이유였다.</p>
+<p>e-나라지표에 실린 한국은행 피용자보수비율은 2013년 61.0%였다. 2019년 65.4%, 2023년 68.8%까지 올랐고 2025년(잠정)에는 66.8%다.</p>
+<figure><img src="img/ineq03_c1.png" alt="한국은행 피용자보수비율, 2013~2025년(자료 한국은행, e-나라지표)" loading="lazy"><figcaption>[도표 1] 한국은행 피용자보수비율, 2013~2025년(자료 한국은행, e-나라지표)</figcaption></figure>
+<h2>자영업 노동 넣으면 1996년 79.8%</h2>
+<p>자영업자 소득은 국민계정에서 혼합소득이라 불린다. 사업을 꾸린 사람이 일한 대가와 사업에 들인 자본 대가가 한데 섞여 있어서다. 한국은행 방식은 이 소득을 모두 영업잉여, 곧 자본 몫으로 센다.</p>
+<p>홍민기 한국노동연구원 연구위원은 2014년 『노동리뷰』에 쓴 글에서 한국은행 방식을 노동소득분배율 하한값으로 봤다. 자영업자 소득을 모두 노동소득으로 보는 방식은 상한값으로 봤다.</p>
+<p>이병희 한국노동연구원 선임연구위원은 2015년 『노동리뷰』에 쓴 글에서 노동소득분배율을 다시 계산했다. 자영업 소득 안 노동·자본 구성이 다른 부문과 같다고 보는 방법이다. 그는 자영 소득 가운데 얼마가 노동소득인지 알 수 없는 상황에서 이 방법이 현실에 가장 부합한다고 판단했다. 다만 노동집약적인 자영업 특성을 반영하지 못해 값이 다소 낮게 잡힌다고 적었다.</p>
+<p>이 방법으로 계산한 노동소득분배율은 1996년 79.8%에서 2012년 68.1%로 11.7%포인트 내렸다. 같은 기간 한국은행 방식은 62.6%에서 59.7%로 2.9%포인트 내렸다(AI경제저널 계산).</p>
+<p>두 값 차이는 1996년 17.2%포인트에서 2012년 8.4%포인트로 줄었다(AI경제저널 계산).</p>
+<p>대외경제정책연구원(KIEP)은 2019년 보고서에서 자영업 소득을 보정하는 세 방법을 모두 적용했다. 자영업 소득을 모두 노동소득으로 보는 방법, 다른 부문과 같은 비율로 나누는 방법, 자영업자 노동소득을 임금노동자 평균임금과 같다고 보는 방법이다. 1996년부터 2017년까지 한국은행 방식은 62.4%에서 62.9%로 0.5%포인트 올랐다. 보정한 값은 세 방법에서 9.0~13.7%포인트 내렸다(AI경제저널 계산). 두 연구의 1996년 한국은행 방식 값은 62.6%와 62.4%로 서로 다르다.</p>
+<figure><img src="img/ineq03_c2.png" alt="노동소득분배율, 한국은행 방식과 자영업 보정 방식(자료 이병희 2015, 대외경제정책연구원 2019)" loading="lazy"><figcaption>[도표 2] 노동소득분배율, 한국은행 방식과 자영업 보정 방식(자료 이병희 2015, 대외경제정책연구원 2019)</figcaption></figure>
+<h2>자영 부문 줄어든 1996~2012년</h2>
+<p>이병희 선임연구위원은 노동소득분배율 하락이 일차적으로 자영 부문 감소와 소득 하락에서 비롯한 것으로 봤다. 요소비용 국민소득에서 가계·비영리단체 영업잉여 비중은 1996년 21.6%에서 2012년 12.3%로 줄었다. 같은 기간 법인 영업잉여 비중은 14.2%에서 22.7%로 늘었다. 그는 자영 부문 쇠락과 법인 이윤 증가가 함께 작용했다고 분석했다.</p>
+<p>같은 기간 취업자 가운데 임금노동자 비중은 63.3%에서 71.8%로 커졌다. 그러나 피용자보수 비중은 소폭 줄었다고 그는 분석했다.</p>
+<p>KIEP는 한국은행 방식에서는 자영업자 소득이 줄면 노동소득분배율이 올라 잘못된 정책 신호가 전달될 수 있다고 짚었다.</p>
+<figure><img src="img/ineq03_02.jpg" alt="2026년 12월 3일 인천의 한 과일 가게 유리문에 영업 종료와 임대 문의 안내문이 붙어 있다(김갑봉 촬영)" loading="lazy"><figcaption>2026년 12월 3일 인천의 한 과일 가게 유리문에 영업 종료와 임대 문의 안내문이 붙어 있다(김갑봉 촬영)</figcaption></figure>
+<p>국가데이터처 고용동향을 보면 2025년 취업자는 2876만9000명이다. 이 가운데 자영업자와 무급가족종사자를 합한 비임금근로자는 645만1000명, 22.4%다(AI경제저널 계산).</p>
+<p>고용원 없는 자영업자는 418만7000명, 고용원 있는 자영업자는 143만2000명, 무급가족종사자는 83만2000명이다.</p>
+<p>임용빈 한국노동연구원 책임연구원은 2020년 『노동리뷰』에 쓴 글에서 2018년 소득 기준 자영업자 사업소득이 임금노동자 근로소득의 66.3%라고 밝혔다. 가계금융복지조사로 고용주를 뺀 자영업자 1인당 사업소득과 임금노동자 1인당 근로소득을 견준 전 산업 값이다.</p>
+<p>그가 업종별 소득 비율을 반영해 다시 잰 2018년 노동소득분배율은 79.3%다. 산업연관표로 잰 보정 전 값은 64.0%다. 산업연관표는 산업 사이에 오간 재화와 서비스를 한 표로 정리한 통계다. 이 표로 잰 64.0%는 국민소득 통계로 잰 2018년 피용자보수비율 62.8%와 계산식·기준연도가 달라 값이 다르다.</p>
+<h2>ILO 추정, 2023년 한국 58.8%</h2>
+<p>국제노동기구(ILO)는 자영업자 노동소득까지 넣어 나라마다 국내총생산(GDP) 대비 노동소득 몫을 추정해 공개한다. ILO 통계를 보면 2023년 한국은 58.8%다.</p>
+<p>같은 해 일본 54.4%, 미국 55.4%, 영국 55.9%, 프랑스 59.7%, 독일 60.5%다. 세계는 52.2%다.</p>
+<p>이병희 선임연구위원 글을 보면 분모를 국내총생산처럼 넓게 잡을수록 분배율은 낮게 잡힌다. ILO 수치는 국내총생산 대비, 한국은행 수치는 요소비용 국민소득 대비다. ILO 수치는 모두 ILO 모형 추정치이고, 한국과 미국 값은 빈 자료를 다른 자료로 메운 대체 추정치다.</p>
+<p>이병희 선임연구위원은 자기 방법으로 잰 2012년 한국 노동소득분배율이 비교 27개국 단순평균보다 낮고 열째로 낮다고 분석했다. 1996~2012년 하락폭은 비교 21개국 가운데 둘째로 컸다.</p>
+<p>KIEP 보고서를 보면 경제협력개발기구(OECD)가 추정한 2018년 한국 자영업 비율은 25.1%로 조사대상 37개국 평균 18.2%보다 높았다. KIEP는 자영업 소득을 고려하지 않으면 나라에 따라 노동소득분배율이 최대 7~21%포인트 낮게 측정된다고 분석했다.</p>
+<h2>양극화 작업반 다섯, 국민 제안 31일까지</h2>
+<p>정부는 11월 12일부터 양극화 대응 TF(태스크포스, 전담조직)를 가동하고 있다. 국민 제안은 노동시장, 산업·기업, 지역, 세대, 사회 격차 완화 5개 작업반에 나눠 관계부처가 검토한다.</p>
+<p>이형일 부총리는 “국민들의 제안을 면밀히 검토하여 실효성 있는 과제를 발굴하고 정책에 반영하겠다”고 말했다. 정부는 이날 논의한 2027년 경제정책방향을 조속히 마련해 발표할 예정이다.</p>
+<p>양극화 완화 국민 정책제안은 온라인 설문으로 받는다. 참여 링크는 재정경제부 누리집과 국민참여 플랫폼 모두의 광장(소통24) 등에 올린다.</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>이병희, 「노동소득분배율 측정 쟁점과 추이」, 『노동리뷰』 2015년 1월호(통권 118호), 한국노동연구원, 2015.1., 25~42쪽, https://repository.kli.re.kr/bitstream/2021.oak/6106/2/%eb%85%b8%eb%8f%99%eb%a6%ac%eb%b7%b0_no.118_2015.1_3.pdf</li><li>홍민기, 「산업구조 변화와 노동소득 분배율」, 『노동리뷰』 2014년 4월호(통권 109호), 한국노동연구원, 2014.4., 50~62쪽, https://repository.kli.re.kr/bitstream/2021.oak/6040/2/%eb%85%b8%eb%8f%99%eb%a6%ac%eb%b7%b0_no.109_2014.4_5.pdf</li><li>임용빈, 「산업연관표를 활용한 노동소득분배율 분석」, 『노동리뷰』 2020년 9월호(통권 186호), 한국노동연구원, 2020.9., 47~62쪽, https://repository.kli.re.kr/bitstream/2021.oak/6729/2/%eb%85%b8%eb%8f%99%eb%a6%ac%eb%b7%b0_no.186_2020.9_5.pdf</li><li>김복순, 「최근 피용자보수비율과 임금불평등」, 『노동리뷰』 2023년 6월호(통권 219호), 한국노동연구원, 2023.6., 111~114쪽, https://repository.kli.re.kr/bitstream/2021.oak/7019/2/%eb%85%b8%eb%8f%99%eb%a6%ac%eb%b7%b0_no.219_2023.6_8.pdf</li><li>안성배·한민수·김수빈·이진희, 「주요국의 노동소득분배율 결정요인 비교 분석」, 연구보고서 19-23, 대외경제정책연구원, 2019.12.30., https://www.kiep.go.kr/galleryDownload.es?bid=0001&amp;list_no=2428&amp;seq=1</li><li>&quot;피용자보수비율&quot;, e-나라지표, 한국은행 자료, 2026.12.20. 조회, https://www.index.go.kr/unify/idx-info.do?idxCd=5038</li><li>&quot;Labour income share as a percent of GDP (LAP_2GDP_NOC_RT_A)&quot;, 국제노동기구(ILO) ILOSTAT, 2026.12.20. 조회, https://rplumber.ilo.org/data/indicator/?id=LAP_2GDP_NOC_RT_A</li><li>유엔 통계처(UNSD), &quot;SDG Indicator 10.4.1 Metadata(Labour share of GDP)&quot;, https://unstats.un.org/sdgs/metadata/files/Metadata-10-04-01.pdf</li><li>국가데이터처, &quot;2025년 12월 및 연간 고용동향&quot; 보도자료, 2026.1.14., https://mods.go.kr/boardDownload.es?bid=210&amp;list_no=443017&amp;seq=1</li><li>재정경제부, &quot;이형일 부총리, 비상경제장관회의 주재하여 ‘27년 경제정책방향, 양극화 완화 핵심과제 논의&quot; 보도자료, 2026.12.18., https://eiec.kdi.re.kr/policy/materialView.do?num=291641</li></ul><h4>[사진 출처]</h4><ul><li>[사진 1] 김갑봉 촬영, 2026년 9월 12일, 인천 남동구 구월동</li><li>[사진 2] 김갑봉 촬영, 2026년 12월 3일, 인천</li><li>[도표 1·2] AI경제저널 작성(자료 한국은행 e-나라지표, 이병희 2015, 대외경제정책연구원 2019)</li></ul></div>
+</div>
+<div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="ineq02.html">[성장과 불평등②] 반도체 생산성 연 11.3%, 실질임금 하락 산업 노동자 53.2%</a></li><li><a href="ineq01.html">[성장과 불평등①] 1~3분기 성장 3.6%, 가구 실질 노동소득 1.1% 감소</a></li><li><a href="lab05.html">노동 몫 줄어든 원천, 기계값·이윤 폭·집값 셋으로 갈린다</a></li><li><a href="ebap03.html">[경제밥상] 늘어난 나라 소득 198조원, 가계 밥상엔 22조원</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#성장과불평등</span><span>#노동소득분배율</span><span>#피용자보수비율</span><span>#자영업자</span><span>#혼합소득</span><span>#한국은행</span><span>#한국노동연구원</span><span>#국제노동기구</span><span>#양극화완화</span><span>#국민계정</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p>
+</div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
+
