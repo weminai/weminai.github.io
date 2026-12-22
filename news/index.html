@@ -243,7 +243,7 @@ fetch('/data/posts.json',{cache:'no-cache'}).then(function(r){return r.json();})
   // 칸마다 그 섹션에서 아직 1면에 안 걸린 가장 새 글 한 편. 그 섹션에 걸 글이 없으면 다른 섹션 글로 메우지 않고 「준비 중」 칸을 둔다(칸과 상단 섹션이 늘 일치)
   // 기획연재 글은 아래 「기획연재」 칸에만 건다 — 먼저 떼어 둔다(2026-11-02 소장님 「연재는 기획연재 칸에만」, 「내 지시다」 경세제민연구소 홈페이지 관리 회차). 위 칸의 기획연재 자리는 안내만
   var deepAll=list.filter(function(p){ return p["섹션"]==="기획연재"; }) /* 2026-12-19 코너마다 최신 — 위에 걸린 연재 글도 기획연재 칸에 선다 */ /* 2026-12-05 기사쓰기용 661행 「1면은 한 기사 한 번」 — 톱·헤드라인에 선 글은 기획연재 칸에서 뺀다 */, sbx={}; var deep=deepAll.filter(function(p){ if(sbx[p["묶음"]]) return false; sbx[p["묶음"]]=1; return true; }); deepAll.forEach(function(p){ if(deep.length<4 && deep.indexOf(p)<0) deep.push(p); }); deep=deep.map(use);   // 2026-11-08 밤 소장님 「여기 기획연재 빈공간 채우라 기획연재로」 — 연재마다 한 편을 먼저 걸고, 네 칸이 안 차면 기획연재의 다음 새 글로 채운다
-  var FIX=["인천경제","경제","정치·국제","교통물류","정치·국제","AI","인천경제","교통물류","오피니언","정치·국제","기획·학술","교통물류"]; /* 2026-11-23 소장님 「오피니언을 이 화면에 넣으라」 「내 지시가 우선이다」 — 사진 칸 아홉째(위 줄 오른쪽) 경제 → 오피니언. 11-14 오피니언 제외 줄은 이 칸에서만 푼다 */ /* 2026-11-14 섹션 여덟 — 교통물류 셋, 인천경제·경제·국제 둘, 정치사회·AI·기획·학술 하나. 기획·학술 칸은 연재 아닌 학술 글 */ // 2026-11-14 소장님 승인 — 아홉째 칸 오피니언 → 인천경제   // 2026-11-08 밤 소장님 「학술과 인문학을 합치라」 「인문(점)학술」 「인문학은 학술 앞에」 — 섹션 열하나, 열두 칸 끝은 경제 한 편 더   // 2026-11-08 밤 소장님 「인문학을 추가해주세요」 「해양항공은 교통물류에 넣어 버립시다」 「최대한 섹션은 폭 넓게」   // 2026-11-08 섹션 열둘 개편   // 아래 여섯 첫 칸 인천경제 → 지방자치(2026-11-02 소장님)
+  var FIX=["인천경제","경제","정치·국제","교통물류","정치·국제","중요기사","인천경제","교통물류","오피니언","정치·국제","기획·학술","교통물류"]; /* 2026-11-23 소장님 「오피니언을 이 화면에 넣으라」 「내 지시가 우선이다」 — 사진 칸 아홉째(위 줄 오른쪽) 경제 → 오피니언. 11-14 오피니언 제외 줄은 이 칸에서만 푼다 */ /* 2026-11-14 섹션 여덟 — 교통물류 셋, 인천경제·경제·국제 둘, 정치사회·AI·기획·학술 하나. 기획·학술 칸은 연재 아닌 학술 글 */ // 2026-11-14 소장님 승인 — 아홉째 칸 오피니언 → 인천경제   // 2026-11-08 밤 소장님 「학술과 인문학을 합치라」 「인문(점)학술」 「인문학은 학술 앞에」 — 섹션 열하나, 열두 칸 끝은 경제 한 편 더   // 2026-11-08 밤 소장님 「인문학을 추가해주세요」 「해양항공은 교통물류에 넣어 버립시다」 「최대한 섹션은 폭 넓게」   // 2026-11-08 섹션 열둘 개편   // 아래 여섯 첫 칸 인천경제 → 지방자치(2026-11-02 소장님)
   // 기획연재 자리는 아래 기획연재 칸과 겹쳐도 가장 새 기획연재 글을 건다(2026-11-02 소장님 「기획연재는 최신 기획연재 기사를 넣으라」). 열두 칸과 B판이 같은 글을 두 번 걸지 않게 따로 센다
   var serUsed={};
   var bySec=function(s,needPic){ if(s==="오피니언"){ return list.filter(function(p){ return secOf(p)==="오피니언" && (!needPic||pic(p)); })[0]; } if(s==="기획·학술"){ var a=list.filter(function(p){ return free(p) && (!needPic||pic(p)) && secOf(p)===s && p["섹션"]!=="기획연재"; })[0]; if(a) return a; s="기획연재"; } if(s==="기획연재"){ var q=list.filter(function(p){ return p["섹션"]==="기획연재" && !serUsed[p.id] && (!needPic||pic(p)); })[0]; if(q) serUsed[q.id]=1; return q; }
@@ -258,12 +258,17 @@ fetch('/data/posts.json',{cache:'no-cache'}).then(function(r){return r.json();})
   var wd=new Date(nowK).getUTCDay(), opDay=(wd===1||wd===3||wd===5);
   var LBL=FIX.slice(), got=[], stale={};
   FIX.forEach(function(s,i){ var p;
+    if(i===5) return; /* 2026-12-22 소장님 “AI로 고정하지 말라” — 여섯째 칸은 아래에서 맨 나중에 채운다 */
     if(i===8){ if(opDay){ LBL[i]="오피니언"; p=list.filter(function(q){ return secOf(q)==="오피니언" && pic(q); })[0]; } else { LBL[i]="기획연재"; p=list.filter(function(q){ return q["섹션"]==="기획연재" && pic(q) && slots.indexOf(q)<0; })[0]; } got[i]=p||null; if(p) used[p.id]=1; return; }
     if(i===10){ LBL[i]="기획·학술"; p=list.filter(function(q){ return free(q) && pic(q) && secOf(q)==="기획·학술" && q["섹션"]!=="기획연재"; })[0]; }
     else p=bySec(s,i>=6);
     if(fresh(p)){ use(p); got[i]=p; } else { if(p) use(p); got[i]=p||null; stale[i]=p||null; } }); /* 하루 넘긴 섹션 글도 일단 그 칸에 잡아 두어 같은 섹션 두 칸이 한 글을 다투지 않게 한다 */
-  Object.keys(stale).forEach(function(k){ var i=+k, f=list.filter(function(q){ return free(q) && (i<6||pic(q)) && fresh(q) && q["섹션"]!=="기획연재" && secOf(q)!=="오피니언"; })[0];
+  /* 2026-12-22 소장님 “이기사 한 자리에 너무 올래 머물러 있는 거 아닌가?”(aisemi01, 12.13 AI 칸 아흐레) “다른 기사로 채우라” — 2항에서 24시간 안 글이 모자라 하루 넘긴 섹션 글이 그대로 남으면, 1면에 안 걸린 글 가운데 그 글보다 새 가장 새 글(기획연재·오피니언 뺌)로 채운다. 칸 이름은 그 글의 섹션. 그보다 새 글이 없을 때만 섹션 글 그대로 */
+  Object.keys(stale).forEach(function(k){ var i=+k, ok=function(q){ return free(q) && (i<6||pic(q)) && q["섹션"]!=="기획연재" && secOf(q)!=="오피니언"; }, f=list.filter(function(q){ return ok(q) && fresh(q); })[0];
+    if(!f) f=list.filter(function(q){ return ok(q) && (!stale[i] || tm(q)>tm(stale[i])); })[0];
     if(f){ if(stale[i]) delete used[stale[i].id]; use(f); got[i]=f; LBL[i]=secOf(f); } });
+  /* 2026-12-22 소장님 “AI로 고정하지 말라” “중요기사로 채우라” — 제목 칸 여섯째(옛 AI 칸)는 섹션을 고정하지 않는다. 다른 칸을 다 채운 뒤 1면에 안 걸린 글 가운데 가장 중요한 글을 건다. 중요도는 11-01 1면 배치 원칙 「중요도 순」(날짜·시각이 새 차례, 같은 때는 섹션 중요도 순)을 따르고 기획연재·오피니언은 뺀다. 칸 이름은 그 글의 섹션 */
+  (function(){ var p=list.filter(function(q){ return free(q) && q["섹션"]!=="기획연재" && secOf(q)!=="오피니언"; })[0]; got[5]=p||null; if(p){ use(p); LBL[5]=secOf(p); } })();
   var EMP=function(s,ph){ return '<a href="'+K(s)+'">'+(ph?'<div class="ph emp"></div>':'')+'<div class="k"><span class="s">'+esc(s)+'</span></div><h3>'+esc(MSG0[s]||"첫 기사를 준비하고 있습니다")+'</h3></a>'; };
   var MSG0={"기획·학술":"논문 해설과 역사·문학·철학 연재가 이 자리에 실립니다","인문·학술":"논문 해설과 역사·문학·철학 연재가 이 자리에 실립니다","기획연재":"연재는 아래 「기획연재」 칸에서 돌아가며 보입니다"};
   var K3=function(p,s){ return '<div class="k"><span class="s">'+esc(s)+'</span><span class="d">'+esc(dstr(p["날짜"]))+'</span></div>'; };
