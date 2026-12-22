@@ -1,0 +1,101 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[송도유원지⑤] 대관람차 빠진 부영 테마파크, 식물원 변경안 · AI경제저널</title>
+<meta name="description" content="부영 위치 맞교환 제안, 인천시 10월 반려">
+<link rel="canonical" href="https://news.weminai.com/media/sdyw05.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[송도유원지⑤] 대관람차 빠진 부영 테마파크, 식물원 변경안">
+<meta property="og:description" content="부영 위치 맞교환 제안, 인천시 10월 반려">
+<meta property="og:url" content="https://news.weminai.com/media/sdyw05.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/sdyw05_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">인천경제</div>
+ <h1>[송도유원지⑤] 대관람차 빠진 부영 테마파크, 식물원 변경안</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.22</span><span class="dt">업데이트 2026.12.22 10:35</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+  <div class="subs"><p>부영 위치 맞교환 제안, 인천시 10월 반려</p><p>2016년 계획서 대관람차, 2017년 150m 타워</p><p>2022년 부영 상무, 놀이시설 일부 공원시설로</p></div>
+ <div class="body">
+<figure><img src="img/sdyw05_01.jpg" alt="인천 연수구 옥련동 옛 송도유원지 터 중고차 수출단지를 2020년 11월 28일 내려다본 모습. 자료사진(사진 김갑봉)" loading="lazy"><figcaption>인천 연수구 옥련동 옛 송도유원지 터 중고차 수출단지를 2020년 11월 28일 내려다본 모습. 자료사진(사진 김갑봉)</figcaption></figure>
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 부영주택은 2026년 8월 3일 송도테마파크 용지와 아파트 용지 위치를 맞바꾸는 제안서를 인천시에 냈다. 두 용지는 부영이 2015년 10월 옛 송도유원지 일대에서 함께 사들인 땅이다. 인천시는 10월 이 제안을 반려했다.</p>
+<p>제안서는 테마파크 용지를 주택단지로 쓰고 도시개발사업 용지에는 민간임대주택을 더하는 내용이었다. 부영이 두 용지 위치를 바꾸자고 인천시에 건의한 것은 이번이 처음이 아니다.</p>
+<p>인천시는 앞서 부영에 도시개발사업과 테마파크사업을 떼어 추진하고 공공기여로 용지를 시에 내놓는 방안을 제안했다. 부영은 공공기여 요구가 과도하다며 받아들이지 않았다. 인천시는 2025년 10월 2일 협상 종료를 통보했다.</p>
+<p>인천시는 같은 달 30일 부영 소유 두 블록을 기존 인가 계획대로 진행한다고 밝혔다. 부영은 11년이 지나도록 테마파크를 착공하지 않았다. 연수구가 내린 4차 오염토양 정화명령 기한은 2027년 3월 11일이다.</p>
+<p>부영이 2016년 인천시에 낸 계획서에는 대관람차가 있었다. 이듬해 계획에서는 대관람차가 빠지고 높이 150m 이상 슈퍼자이로타워가 들어갔다. 2022년 12월 부영 상무는 시의회에서 놀이시설 일부를 공원시설로 바꾸고 실내 식물원을 짓는 변경안을 냈다고 밝혔다.</p>
+<h2>2016년 계획서의 대관람차</h2>
+<p>부영그룹은 2016년 6월 부영송도테마파크 사업계획서를 인천시에 냈다. 연수구 동춘동 옛 송도유원지 49만9575㎡에 사업비 7200억원을 들이는 계획이었다. 계획서에는 대관람차 같은 놀이시설이 들어 있었다.</p>
+<p>인천시는 이웃 도시개발사업 인가에 테마파크 조건을 붙였다. 도시개발사업 실시계획 인가는 사업 시행을 허가하는 행정처분이다. 인가에는 테마파크 완공 3개월 전까지 도시개발 용지 아파트 착공과 분양을 금지하는 조건이 붙었다.</p>
+<p>옛 송도유원지 놀이동산에도 대관람차가 있었다. 인천시 시정 소식지 굿모닝인천 2004년 6월호가 이 놀이동산을 소개했다. 소식지는 “지상 60m 높이의 풍차(대관람차)”에 오르면 송도신도시 앞바다와 영종도 공항까지 보인다고 적었다. 송도유원지는 2011년 9월 문을 닫았다.</p>
+<figure><img src="img/sdyw05_02.jpg" alt="인천시가 2024년 12월 19일 발표한 송도유원지 르네상스 마스터플랜 브리핑자료 표지 다음 1쪽. 2010년대 송도유원지 사진에 대관람차가 보인다(인천시 제공)" loading="lazy"><figcaption>인천시가 2024년 12월 19일 발표한 송도유원지 르네상스 마스터플랜 브리핑자료 표지 다음 1쪽. 2010년대 송도유원지 사진에 대관람차가 보인다(인천시 제공)</figcaption></figure>
+<h2>대관람차 빠진 2017년 계획과 150m 타워</h2>
+<p>부영그룹은 2017년 4월 19일 테마파크 기본계획을 공개했다. 2020년 개장이 목표였다. 계획에는 높이 150m 이상 슈퍼자이로타워(Super Gyro Tower, 회전하며 오르내리는 전망 놀이기구)가 들어갔다. 이 계획 시설 목록에 대관람차는 없었다.</p>
+<p>부영은 2018년 4월 말 실시계획 인가 기한까지 사업계획을 내지 않았다. 인천시는 테마파크 실시계획 인가가 효력을 잃었다고 봤다. 부영은 소송을 냈고, 법원은 1심과 2심에서 부영 손을 들어 줬다.</p>
+<h2>놀이시설 일부를 공원으로, 실내 식물원</h2>
+<p>부영은 2020년 12월 테마파크 실시계획 변경인가 신청서를 인천시에 다시 냈다. 놀이시설 계획은 이 신청서에 없었다. 인천시의회 도시계획및도시개발사업관련행정사무조사특별위원회는 2022년 12월 23일 송도유원지 문제를 조사했다.</p>
+<p>김중섭 ㈜부영 상무가 참고인으로 나왔다. 김 상무는 “기존에 있었던 놀이시설 일부를 지금 공원 시설로 변경을 하고 그다음에 실내에 식물원을 신설하는 것으로 해서” 사업계획을 냈다고 설명했다.</p>
+<p>이명규 위원은 “테마파크라는 게 놀이시설이 주가 되는 것 같은데 공원을 하고 식물원을 한다고 하면 이게 뭐라고 할까 테마파크로서의 100%로 제 역할을 할 수가 있습니까?”라고 물었다. 김 상무는 “놀이시설이 전부 없어지는 게 아니”라고 답했다.</p>
+<p>김 상무는 주변 아파트에 3000가구 이상 입주해 소음과 환경 문제가 생길 수 있어 인천시와 협의해 변경안을 냈다고 설명했다. 부영이 그달 초 인천시에 테마파크와 도시개발사업 두 용지 위치 교체 건의서를 냈다고도 밝혔다.</p>
+<h2>관광지점 평균 입장객과 대관람차 사업</h2>
+<p>인천시는 2024년 12월 19일 송도유원지 르네상스 마스터플랜을 발표하며 부영 테마파크를 이렇게 적었다. “사업성 확보가 어려운 민간 사업으로 당초 계획과 달리 유원지 기능 축소 변경 등으로 사업이 사실상 무기한 지연되고 있다.”</p>
+<p>한국문화관광연구원은 2026년 9월 11일 「2025년 주요관광지점 입장객통계 주요 결과」를 냈다. 국내 주요관광지점 2295곳 평균 내국인 입장객은 14만2411명이다. 연구원은 이 통계가 개별 관광지 입장객 집계라 지역 관광객 총량이나 순위로 쓸 수 없다고 밝혔다.</p>
+<p>인천 53곳(유료 33곳, 무료 20곳) 평균은 9만5464명이다. 국내 평균 대비 67%다(AI경제저널 계산). 서울을 빼면 대전·부산·제주 평균이 30만명을 넘었다. 인천에서 입장객이 가장 많은 지점은 강화군 화개정원으로 44만5879명이었다.</p>
+<figure><img src="img/sdyw05_03.png" alt="2025년 시·도별 주요관광지점 평균 내국인 입장객(가나다순, 서울 186만3517명은 그림에서 뺌, 국내 평균은 서울 포함). 자료 한국문화관광연구원, AI경제저널 작성" loading="lazy"><figcaption>2025년 시·도별 주요관광지점 평균 내국인 입장객(가나다순, 서울 186만3517명은 그림에서 뺌, 국내 평균은 서울 포함). 자료 한국문화관광연구원, AI경제저널 작성</figcaption></figure>
+<p>테마엔터테인먼트협회(TEA, Themed Entertainment Association)는 10월 27일 연례 보고서를 냈다. 에버랜드 입장객은 2025년 472만7000명으로 전년보다 15.6% 줄었다. 협회는 여름철 극한 날씨를 한국 주요 테마파크 부진 요인으로 꼽았다.</p>
+<p>서울시는 마포구 상암동 평화의공원에 대관람차와 공연장·전시장을 묶은 민간투자사업을 추진하고 있다. 서울시는 2025년 2월 대관람차만 지을 때 4000억원으로 예상한 총사업비가 복합문화시설을 더해 1조800억원으로 늘었다고 밝혔다.</p>
+<p>서울시는 같은 해 8월 한국개발연구원 공공투자관리센터가 적격성조사(민자사업으로 할 만한지 따지는 조사)를 하고 있다고 밝혔다. 제물포구 월미테마파크에는 대관람차가 있다. 한국관광공사는 2021년 국내 대관람차 명소 여덟 곳에 월미테마파크 대관람차 ‘문 아이(Moon eye)’를 넣었다.</p>
+<figure><img src="img/sdyw05_04.jpg" alt="인천 제물포구 월미도 월미테마파크(월미짱랜드) 대관람차. 2026년 12월 9일(사진 김갑봉)" loading="lazy"><figcaption>인천 제물포구 월미도 월미테마파크(월미짱랜드) 대관람차. 2026년 12월 9일(사진 김갑봉)</figcaption></figure>
+<h2>4차 정화 기한까지 79일</h2>
+<p>연수구는 2025년 3월 12일 부영주택에 4차 오염토양 정화 조치명령을 내렸다. 정화 기간은 2년이고 기한은 2027년 3월 11일이다. 구는 2024년 12월 12일 개정된 토양환경보전법 시행규칙 불소 정화 기준을 적용했다.</p>
+<p>구는 이 개정으로 부영이 정화할 오염토양 양이 상당 부분 줄었다고 밝혔다. 부영은 2022년 12월 시의회 조사에서 정화에 앞서 환경영향평가를 마쳐야 한다고 설명했다. 평가를 마치기 전 정화는 사전공사 금지 대상이라고 했다. 김 상무는 사업 용지 맹꽁이 이주가 끝나지 않았다는 사정도 들었다.</p>
+<figure><img src="img/sdyw05_05.jpg" alt="부영주택이 2017년 11월 29일 인천 연수구 동춘1동 주민센터에서 연 송도유원지 테마파크 조성사업 환경영향평가서 초안 주민설명회 발표석. 자료사진(사진 김갑봉)" loading="lazy"><figcaption>부영주택이 2017년 11월 29일 인천 연수구 동춘1동 주민센터에서 연 송도유원지 테마파크 조성사업 환경영향평가서 초안 주민설명회 발표석. 자료사진(사진 김갑봉)</figcaption></figure>
+<p>이재호 연수구청장은 2026년 11월 26일 기자회견을 열었다. 이 구청장은 부영이 2018년 12월 1차 명령부터 4차 명령까지 정화계획서를 내지 않았다고 밝혔다. 부영이 4차 명령 취소소송을 냈다고도 밝혔다. 4차 명령 정화 기한까지 79일 남았다(AI경제저널 계산).</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>인천광역시의회, 「제9대 제283회 정례회(폐회중) 도시계획및도시개발사업관련행정사무조사특별위원회 회의록 제5-1호(피조사기관 송도유원지 관련)」, 2022년 12월 23일, <a href="https://record.icouncil.go.kr/assem/viewer.do?cdCode=T129H02832H30005-1" target="_blank" rel="noopener">https://record.icouncil.go.kr/assem/viewer.do?cdCode=T129H02832H30005-1</a></li><li>한국문화관광연구원, 「2025년 주요관광지점 입장객통계 주요 결과」(연구책임 권태일), 2026년 9월 11일, <a href="https://know.tour.go.kr/ptourknow/tourgoInfoView19Re.do?seq=103405" target="_blank" rel="noopener">https://know.tour.go.kr/ptourknow/tourgoInfoView19Re.do?seq=103405</a></li><li>Themed Entertainment Association, "The Annual TEA Global Experience Index™ Tracks a Changing Global Attractions Landscape, With Water Parks and Museums Outpacing Theme Parks in 2025"(「2025 TEA Global Experience Index」 발표 보도자료), 2026년 10월 27일, <a href="https://www.teaconnect.org/news/annual-tea-global-experience-indextm-tracks-changing-global-attractions-landscape-water-parks" target="_blank" rel="noopener">https://www.teaconnect.org/news/annual-tea-global-experience-indextm-tracks-changing-global-attractions-landscape-water-parks</a></li><li>인천광역시 도시계획과, "인천시, 송도유원지 르네상스 마스터플랜 발표 …인천의 새로운 도시공간 혁신 시작", 2024년 12월 19일, <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000011441053" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000011441053</a></li><li>인천광역시 도시계획과, "인천시, 송도유원지 르네상스 사업 본격 추진으로 미래형 도시공간 재도약", 2025년 10월 30일, <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000013417166" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000013417166</a></li><li>인천광역시, "풍차, 동물원, 풀장…즐거움은 영원하다", 『굿모닝인천』 2004년 6월호, <a href="https://www.incheon.go.kr/goodmorning/GOOD010301/view?nttNo=1849424" target="_blank" rel="noopener">https://www.incheon.go.kr/goodmorning/GOOD010301/view?nttNo=1849424</a></li><li>인천시립박물관 유물관리부, "인천 송도유원지 사진엽서, 이야기를 담다.", 2022년 7월 29일, <a href="https://www.incheon.go.kr/museum/MU010308/2093527" target="_blank" rel="noopener">https://www.incheon.go.kr/museum/MU010308/2093527</a></li><li>서울특별시, "상암 평화의공원에 세계 최초 '트윈휠' 대관람차 생긴다", 내 손안에 서울, 2023년 12월 4일, <a href="https://mediahub.seoul.go.kr/archives/2009696" target="_blank" rel="noopener">https://mediahub.seoul.go.kr/archives/2009696</a></li><li>서울특별시 언론담당관, "[해명자료] 「오세훈 서울시장은 서울시민의 삶은 보이지 않고 대통령의 꿈만 보입니까?」 관련", 2025년 2월 10일, <a href="https://mediahub.seoul.go.kr/archives/2013372" target="_blank" rel="noopener">https://mediahub.seoul.go.kr/archives/2013372</a></li><li>서울특별시 언론담당관, "[해명자료] 「오세훈 야심작 ‘서울링’ 민자사업 좌초 위기」 보도 관련", 2025년 8월 29일, <a href="https://mediahub.seoul.go.kr/archives/2015473" target="_blank" rel="noopener">https://mediahub.seoul.go.kr/archives/2015473</a></li><li>한국관광공사, "하늘 위 풍경 맛집 전국 대관람차 명소 8", 대한민국 구석구석, 2021년 10월, <a href="https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=2da58d97-5192-4a11-a5da-fb5878b0d7c5" target="_blank" rel="noopener">https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=2da58d97-5192-4a11-a5da-fb5878b0d7c5</a></li><li>인천 연수구, "연수구, 2차 오염토양 정화명령’ 불이행 ㈜부영주택 고발"(송도테마파크 부지 2020년 이어 두 번째…2021년 연수구 최종 승소), 2023년 1월 5일, <a href="https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=24512" target="_blank" rel="noopener">https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=24512</a></li><li>인천 연수구, "연수구, 오염 토양정화 미이행 ‘부영주택’ 경찰에 고발"(토양환경보전법 위반 혐의로 오는 10일까지 고발조치키로), 2025년 1월 7일, <a href="https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=27229" target="_blank" rel="noopener">https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=27229</a></li><li>인천 연수구, "연수구, ㈜부영주택에 오염토양 정화 조치 4차 명령"(관련 법 시행규칙 개정 기준 적용…사회적 책임 강조), 2025년 3월 14일, <a href="https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=27433" target="_blank" rel="noopener">https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=27433</a></li><li>인천 연수구, "7년째 묵묵부답 부영…연수구, 고강도 대응책 모색", 2026년 3월 5일, <a href="https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=28750" target="_blank" rel="noopener">https://www.yeonsu.go.kr/main/community/notify/report.asp?page=v&amp;seq=28750</a></li></ul><h4>사진 출처</h4><ul><li>[사진1] 김갑봉 촬영(2020년 11월 28일)</li><li>[사진2] 인천광역시 「송도유원지 르네상스 마스터플랜」 브리핑자료 표지 다음 1쪽(2024년 12월 19일 보도자료 붙임)</li><li>[사진3] 김갑봉 촬영(2026년 12월 9일)</li><li>[사진4] 김갑봉 촬영(2017년 11월 29일)</li><li>[도표1] AI경제저널 작성(자료 한국문화관광연구원)</li></ul></div>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="sdyw04.html">[송도유원지④] 1937년 문 연 유원지, 74년 가운데 영업 56년</a></li><li><a href="sdyw03.html">[송도유원지③] 르네상스 80만평 올해 하반기 구역지정 계획, 새 지정 0곳</a></li><li><a href="sdyw02.html">[송도유원지②] 부영 오염토 정화명령 네 번, 벌금 확정은 한 번</a></li><li><a href="sdyw01.html">[송도유원지①] 유원지 터 중고차 업체 1600여곳, 남항 오토밸리 무산</a></li><li><a href="sdeia01.html">송도테마파크 용지 환경평가 18년, '기준 만족'에서 '정화 뒤 사업'까지</a></li><li><a href="sdtp01.html">부영 새 제안 거절한 인천시, 종전 인가대로 추진</a></li><li><a href="ucexp01.html">중고차 수출, 1~10월 중량 26.7%·금액 31% 감소</a></li><li><a href="ucar01.html">국산 중고차 원산지증명 차대번호로 간소화, 내년 4월 UAE행부터</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#옛송도유원지</span><span>#송도테마파크</span><span>#부영</span><span>#대관람차</span><span>#슈퍼자이로타워</span><span>#실내식물원</span><span>#주요관광지점입장객통계</span><span>#송도유원지르네상스</span><span>#토양정화</span><span>#연수구</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p>
+</div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
+
