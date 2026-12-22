@@ -1,0 +1,98 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[성장과 불평등④] 국민소득 가계 몫 21.6%포인트 하락 · AI경제저널</title>
+<meta name="description" content="기업 몫 8.5%에서 24.1%로 커져 / 올해 1~3분기 가계 몫 48.1%">
+<link rel="canonical" href="https://news.weminai.com/media/ineq04.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[성장과 불평등④] 국민소득 가계 몫 21.6%포인트 하락">
+<meta property="og:description" content="기업 몫 8.5%에서 24.1%로 커져 / 올해 1~3분기 가계 몫 48.1%">
+<meta property="og:url" content="https://news.weminai.com/media/ineq04.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/ineq04_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">경제</div>
+ <h1>[성장과 불평등④] 국민소득 가계 몫 21.6%포인트 하락</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.22</span><span class="dt">업데이트 2026.12.22 17:50</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+    <div class="subs"><p>기업 몫 8.5%에서 24.1%로 커져</p><p>올해 1~3분기 가계 몫 48.1%</p></div>
+ <div class="body"><p><span class="dl">AI경제저널=김갑봉 기자 |</span> 한국은행이 2026년 12월 9일 3분기 국민소득(잠정)을 발표했다. 올해 1~3분기 나라 전체가 쓸 수 있는 소득은 2496조3000억원이다. 이 가운데 가계 몫은 1200조원, 48.1%다(계절조정, 명목, AI경제저널 계산).</p>
+<p>3분기 실질 국민총소득은 1년 전보다 18.7% 늘었고, 실질 가계총처분가능소득은 1.9% 늘었다. 1975년 가계 몫은 77.3%였고 2025년(잠정)에는 55.7%다. ‘성장과 불평등’ 넷째 편은 나라 소득이 가계와 기업, 정부에 어떻게 나뉘어 왔는지 사실로 짚는다.</p>
+<figure><img src="img/ineq04_01.jpg" alt="2026년 12월 21일 인천스타트업파크에서 열린 청년디자인리빙랩 해커톤에서 남동국가산업단지 청년 노동자와 서비스디자인 전문가 등 참가자들이 기념촬영을 하고 있다(인천시 제공)" loading="lazy"><figcaption>2026년 12월 21일 인천스타트업파크에서 열린 청년디자인리빙랩 해커톤에서 남동국가산업단지 청년 노동자와 서비스디자인 전문가 등 참가자들이 기념촬영을 하고 있다(인천시 제공)</figcaption></figure>
+<h2>1975년 이후 가계·기업·정부 몫</h2>
+<p>나라 전체가 소비나 저축으로 쓸 수 있는 소득을 국민총처분가능소득이라 한다. 국민총소득(GNI)에 나라 밖에서 받은 경상이전에서 보낸 경상이전을 뺀 값을 더한 소득이다. 경상이전은 해외 송금이나 무상원조처럼 대가 없이 오가는 돈이다. 한국은행은 이 소득을 가계, 기업, 정부 몫으로 나눠 발표한다.</p>
+<p>가계 몫은 가계와 가계에 봉사하는 비영리단체가 쓸 수 있는 가계총처분가능소득이다. 기업 몫은 비금융법인과 금융법인 처분가능소득이고, 정부 몫은 일반정부 처분가능소득이다.</p>
+<p>한국은행 경제통계시스템을 보면 가계 몫은 1975년 77.3%에서 1995년 65.9%, 2000년 61.3%로 줄었다. 2010년 55.6%로 내려간 뒤에는 54~58% 사이를 오갔다. 가장 낮은 해는 2017년 54.1%다.</p>
+<p>기업 몫은 1975년 8.5%에서 2010년 23.7%로 커졌고 2025년 24.1%다. 정부 몫은 14.2%에서 20.2%로 늘었다. 2025년(잠정) 국민총처분가능소득 2705조7000억원 가운데 가계 몫은 1508조원, 기업 몫은 650조9000억원이다.</p>
+<figure><img src="img/ineq04_c1.png" alt="국민총처분가능소득 가운데 가계·기업·정부 몫, 1975~2025년(자료 한국은행)" loading="lazy"><figcaption>[도표 1] 국민총처분가능소득 가운데 가계·기업·정부 몫, 1975~2025년(자료 한국은행)</figcaption></figure>
+<h2>30년 새 기업 소득 9.2배, 가계 5.1배</h2>
+<p>1995년부터 2025년까지 기업 처분가능소득은 70조7000억원에서 650조9000억원으로 9.2배가 됐다. 가계 처분가능소득은 296조9000억원에서 1508조원으로 5.1배가 됐다. 나라 전체는 6.0배다(AI경제저널 계산).</p>
+<p>연평균 증가율은 기업 7.7%, 가계 5.6%, 나라 전체 6.2%다(명목, AI경제저널 계산). 2024년 기업 소득은 17.2%, 가계 소득은 5.4% 늘었다. 2025년(잠정)에는 6.1%와 4.0% 늘었다.</p>
+<p>기업 소득이 해마다 늘지는 않았다. 2016년 이후 기업 소득은 2018년, 2019년, 2022년에 줄었다. 2023년에는 가계 소득이 5.6% 늘어 기업 소득 0.9%보다 빨리 늘었다(AI경제저널 계산).</p>
+<p>기업 몫에는 공장과 설비가 닳아 줄어든 값인 고정자본소모가 들어 있다. 이를 뺀 순처분가능소득으로 보면 기업 몫은 1975년 4.8%, 2010년 13.8%, 2025년 10.3%다. 가계 몫은 81.1%, 63.9%, 67.7%다(AI경제저널 계산).</p>
+<p>국민계정에서 기업은 최종소비를 하지 않아 기업 몫은 거의 그대로 기업 저축이 된다. 2025년 기업 총저축률은 23.8%, 가계 총저축률은 8.4%다. 둘 다 국민총처분가능소득에 견준 값이다.</p>
+<figure><img src="img/ineq04_c2.png" alt="가계·기업 처분가능소득 증가율, 2016~2025년(자료 한국은행)" loading="lazy"><figcaption>[도표 2] 가계·기업 처분가능소득 증가율, 2016~2025년(자료 한국은행)</figcaption></figure>
+<h2>1~3분기 2496조원 가운데 가계 1200조원</h2>
+<p>한국은행 3분기 국민소득(잠정) 1~3분기 계절조정 값을 더하면 가계 몫은 48.1%다. 지난해 같은 기간 55.9%보다 7.8%포인트 낮다(AI경제저널 계산).</p>
+<p>계절조정 값은 명절이나 날씨처럼 철마다 되풀이되는 영향을 걸러 낸 값이다. 이 합계에는 4분기가 빠져 있다. 1~3분기 가계 몫은 1975년 이후 가장 낮은 연간 값인 2017년 54.1%보다 6.0%포인트 낮다.</p>
+<p>한국은행은 3분기 실질 국민총소득이 2분기보다 3.8% 늘어난 까닭을 교역조건 개선에서 찾았다. 교역조건은 수출품 한 단위로 들여올 수 있는 수입품 양이다. 교역조건 변화에 따른 실질무역손익은 2분기 58조5000억원 이익에서 3분기 75조1000억원 이익으로 늘었다.</p>
+<h2>두 연구가 본 가계·기업 소득</h2>
+<p>강두용 당시 산업연구원 선임연구위원은 2010년 글에서 가계와 기업 소득 증가율을 견줬다. 1975년부터 외환위기 전까지 평균 명목 증가율은 가계 18.4%, 기업 18.5%였다. 외환위기 뒤 1997~2009년 실질 순처분가능소득 연평균 증가율은 기업 13.3%, 가계 1.9%였다.</p>
+<p>그는 투자와 고용·임금이 부진해 기업 소득이 가계로 원활히 옮겨 가지 못했다고 분석했다. 2009년 기업 소득이 늘어난 데는 원자재값과 임금 하락에 따른 원가 절감, 환율 효과, 조세부담 감소가 작용했다고 추정했다.</p>
+<p>오지윤 한국개발연구원 연구위원은 2013년 보고서에서 국민총소득에 견준 가계소득 비중이 2000년 69%에서 2012년 62%로 내렸다고 분석했다. 기업소득 비중은 17%에서 23%로 올랐다. 이 값은 당시 통계여서 국민총처분가능소득 기준 값(2000년 61.3%)과 다르다.</p>
+<p>그는 경제협력개발기구(OECD) 24개국 가운데 18개국에서 가계소득 비중이 내렸고, 한국은 헝가리와 폴란드에 이어 셋째로 빠르게 내렸다고 밝혔다. 그가 한국 시계열을 분석한 결과 가계소득이 1% 늘면 민간소비는 0.8~0.9%, 기업소득이 1% 늘면 0.1~0.2% 늘었다.</p>
+<p>그는 가계소득 비중이 내린 근본 원인을 취업자 상대소득 하락에서 찾았다. 생산가능인구(15~64세) 1인당 국민총소득에 견준 취업자 1인당 소득은 2000년 102%에서 2012년 92%로 내렸다.</p>
+<h2>시도 계정으로 본 인천 가계·기업 몫</h2>
+<p>한국은행 시도별 제도부문별 소득계정(2020년 기준)에서 인천 가계 처분가능소득은 2015년 51조8000억원, 2024년 81조9000억원이다. 9년 새 58.2% 늘었다. 인천 기업 처분가능소득은 14조1000억원에서 28조4000억원으로 100.9% 늘었다.</p>
+<figure><img src="img/ineq04_02.jpg" alt="인천시가 2026년 인천에서 가장 아름다운 공장으로 뽑은 송도 지식정보산업단지 애니모션텍 현판식에서 직원과 관계자들이 기념촬영을 하고 있다(인천시 제공)" loading="lazy"><figcaption>인천시가 2026년 인천에서 가장 아름다운 공장으로 뽑은 송도 지식정보산업단지 애니모션텍 현판식에서 직원과 관계자들이 기념촬영을 하고 있다(인천시 제공)</figcaption></figure>
+<p>인천 가계 몫은 2015년 63.2%에서 2024년 60.0%로 줄었고, 기업 몫은 17.2%에서 20.8%로 커졌다. 2024년 가계 몫은 시·도 합계 55.5%, 서울 58.2%, 경기 57.8%다(AI경제저널 계산).</p>
+<p>정부는 2026년 하반기 경제성장전략에서 국민소득 5만달러를 3·4·5 비전 가운데 하나로 내걸었다. 2025년(잠정) 1인당 국민총소득은 3만6963달러, 1인당 가계총처분가능소득은 2만515달러다. 정부는 양극화 완화 국민 정책제안을 12월 31일까지 받는다.</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>한국은행, &quot;2026년 3/4분기 국민소득(잠정)&quot; 보도자료(공보 2026-12-08호), 2026.12.9., https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11067596&amp;menuNo=201264</li><li>한국은행 경제통계시스템, &quot;2.1.1.1. 주요지표(연간지표)&quot;(200Y101), 2026.12.22. 조회, https://ecos.bok.or.kr/</li><li>한국은행 경제통계시스템, &quot;2.1.4.2. 제도부문별 소득계정(명목, 연간)&quot;(200Y121), 2026.12.22. 조회, https://ecos.bok.or.kr/</li><li>한국은행 경제통계시스템, &quot;2.7.4. 시도별 제도부문별 소득계정(2020년 기준)&quot;(901Y138), 2026.12.22. 조회, https://ecos.bok.or.kr/</li><li>강두용, 「다시 확대되는 가계·기업간 소득 양극화」, 『보건복지포럼』 2010년 8월호, 한국보건사회연구원, 2010.8., 106~117쪽, https://repository.kihasa.re.kr/bitstream/201002/4296/1/5203.pdf</li><li>오지윤, 「민간소비 수준에 대한 평가: 소득과의 관계를 중심으로」, KDI 현안분석, 한국개발연구원, 2013.11.7., https://www.kdi.re.kr/share/pressView?bd_no=3088</li><li>재정경제부, &quot;2026년 하반기 경제성장전략&quot; 한눈에 보는 정책, https://mofe.go.kr/2026/policyB.do</li><li>재정경제부, &quot;이형일 부총리, 비상경제장관회의 주재하여 ‘27년 경제정책방향, 양극화 완화 핵심과제 논의&quot; 보도자료, 2026.12.18., https://eiec.kdi.re.kr/policy/materialView.do?num=291641</li></ul><h4>[사진 출처]</h4><ul><li>[사진1] 인천광역시 산업입지과, &quot;청년의 아이디어로 바꾸는 남동산단, 청년디자인리빙랩 해커톤 개최&quot; 보도자료 붙임 사진, 2026.12.21., 공공누리 제1유형, https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016253899</li><li>[사진2] 인천광역시 산업입지과, &quot;인천시, ‘2026년 가장 아름다운 공장’ 애니모션텍㈜ 선정&quot; 보도자료 붙임 사진, 2026.10.27., 공공누리 제1유형, https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015829774</li><li>[도표1·2] AI경제저널 작성(자료 한국은행 경제통계시스템)</li></ul></div>
+</div>
+<div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="ineq03.html">[성장과 불평등③] 노동소득분배율 11.7%포인트 하락</a></li><li><a href="ineq02.html">[성장과 불평등②] 반도체 생산성 연 11.3%, 실질임금 하락 산업 노동자 53.2%</a></li><li><a href="ineq01.html">[성장과 불평등①] 1~3분기 성장 3.6%, 가구 실질 노동소득 1.1% 감소</a></li><li><a href="ebap03.html">[경제밥상] 늘어난 나라 소득 198조원, 가계 밥상엔 22조원</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#성장과불평등</span><span>#가계소득</span><span>#기업소득</span><span>#국민총처분가능소득</span><span>#가계총처분가능소득</span><span>#한국은행</span><span>#국민계정</span><span>#인천</span><span>#한국개발연구원</span><span>#산업연구원</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p>
+</div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
+
