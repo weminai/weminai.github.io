@@ -104,6 +104,12 @@
   "yth01": "labor",
   "avb05": "trans",
   "fuelr02": "econ",
-  "dosimr01": "urban"
+  "dosimr01": "urban",
+  "rep04": "urban",
+  "rep05": "labor",
+  "rep06": "climate",
+  "rep07": "urban",
+  "rep08": "urban",
+  "rep09": "trans"
  }
 }
