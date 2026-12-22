@@ -101,6 +101,9 @@
   "wkb01": "econ",
   "wkb02": "econ",
   "wsl01": "trans",
-  "yth01": "labor"
+  "yth01": "labor",
+  "avb05": "trans",
+  "fuel02": "econ",
+  "dosim01": "urban"
  }
 }
