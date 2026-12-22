@@ -1,0 +1,99 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>경쟁 택한 유럽, 통합 택한 한국, 함께 내린 열차 요금 · AI경제저널</title>
+<meta name="description" content="서울~부산 5만4400원, 100일 혜택 851억원">
+<link rel="canonical" href="https://news.weminai.com/media/rsta06.html">
+<meta property="og:type" content="article"><meta property="og:title" content="경쟁 택한 유럽, 통합 택한 한국, 함께 내린 열차 요금">
+<meta property="og:description" content="서울~부산 5만4400원, 100일 혜택 851억원">
+<meta property="og:url" content="https://news.weminai.com/media/rsta06.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/rsta06_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">철도</div>
+ <h1>경쟁 택한 유럽, 통합 택한 한국, 함께 내린 열차 요금</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.22</span><span class="dt">업데이트 2026.12.22 22:08</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>서울~부산 5만4400원, 100일 혜택 851억원</p><p>스페인은 열차 지연, 프랑스는 적자 노선 우려</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 고속철도 통합 뒤 100일 동안 이용객이 운임할인과 마일리지 등으로 851억원의 혜택을 받았다고 국토교통부와 한국철도공사(코레일)가 지난 15일 밝혔다. 서울~부산 KTX 운임은 5만9800원에서 5만4400원으로 내렸다.</p>
+<p>코레일은 수서역에서 떠나는 고속열차 SRT를 운영하던 에스알(SR)을 9월 1일 통합했다. 통합 전 KTX 운임은 SRT보다 10%가량 비쌌다. 코레일은 KTX 운임을 SRT 수준에 맞춰 평균 10% 내렸다.</p>
+<p>통합 뒤 좌석은 하루 평균 1만6470석 늘었다. 이용객은 하루 평균 32만3000명으로 1년 전보다 11.2% 늘었다. 정기권으로 출퇴근하거나 통학하는 이용객은 하루 2만8587명으로 30.3% 늘었다.</p>
+<p>스페인과 프랑스, 스웨덴은 한 회사가 독점하던 선로를 다른 회사에 열었다. 한국은 두 공기업을 합치면서 운임을 내렸다. 사업계획에 따라 내린 운임을 3년 동안 유지하고, 그 뒤 국토부가 적정한 요금을 다시 검토할 예정이다.</p>
+<p>유럽을 다룬 국제 학술지 논문 셋에서 요금은 모두 내렸다. 스페인 논문은 함께 늘어난 열차 지연을, 프랑스 논문과 국내 논문은 적자 노선을 문제로 짚었다. 나라마다 기간과 기준이 달라 하락 폭을 그대로 견줄 수는 없다.</p>
+<figure><img src="img/rsta06_01.jpg" alt="통합 전 수서발 고속열차 SRT(왼쪽)와 KTX-산천이 앞머리를 맞대고 서 있다." loading="lazy"><figcaption>통합 전 수서발 고속열차 SRT(왼쪽)와 KTX-산천이 앞머리를 맞대고 서 있다.</figcaption></figure>
+<h2>스페인 요금 30% 하락, 열차 지연은 증가</h2>
+<p>레리다나바로(C. Lérida-Navarro) 마드리드자치대 연구자는 올해 국제 학술지 『교통경제연구』에 스페인 고속철도 개방의 결과를 실었다. 경쟁이 붙은 노선과 경쟁이 늦거나 약한 노선을 2018~2024년 자료로 견줬다.</p>
+<p>경쟁 노선의 평균 요금은 42.3유로에서 29.6유로로 내렸다. 연구자가 추정한 하락률은 약 30%다. 승객은 약 73% 늘어난 것으로 추정했다. 하루 열차는 노선당 평균 12편가량 늘었다.</p>
+<figure><img src="img/rsta06_c1.png" alt="[도표 1] 경쟁 연 유럽, 통합한 한국의 열차 요금 변화. 스페인은 경쟁 노선 평균(2018~2024년 추정), 프랑스는 파리~리옹 평균(2019년 10월~2022년 10월, 경쟁사 진입 전인 2021년 10월에 이미 32% 하락), 스웨덴은 스톡홀름~예테보리 기존 회사 요금(2015년 3월~2016년 6월), 한국은 KTX 운임(2026년 9월). 자료 레리다나바로(2026)·라로슈(2024)·비그렌(2017)·한국철도공사, AI경제저널 재구성." loading="lazy"><figcaption>[도표 1] 경쟁 연 유럽, 통합한 한국의 열차 요금 변화. 스페인은 경쟁 노선 평균(2018~2024년 추정), 프랑스는 파리~리옹 평균(2019년 10월~2022년 10월, 경쟁사 진입 전인 2021년 10월에 이미 32% 하락), 스웨덴은 스톡홀름~예테보리 기존 회사 요금(2015년 3월~2016년 6월), 한국은 KTX 운임(2026년 9월). 자료 레리다나바로(2026)·라로슈(2024)·비그렌(2017)·한국철도공사, AI경제저널 재구성.</figcaption></figure>
+<p>지연도 늘었다. 예정보다 5분 안에 도착한 열차의 비율인 정시율은 91.2%에서 87.8%로 떨어졌고, 평균 지연은 3.8분에서 5.2분으로 길어졌다. 연구자는 선로 이용이 늘고 시간표가 복잡해진 영향일 수 있다고 봤다.</p>
+<p>연구자는 매출이 늘었지만 운행 비용이 더 불어 철도회사들의 이익이 준 것으로 추정했다. 그래도 이용자 이익과 비행기·자동차 이용이 줄어 생긴 편익을 더하면 회사 손실과 지연 비용보다 큰 것으로 봤다.</p>
+<p>다만 그는 분석 결과를 확정된 인과 추정이 아니라 경쟁 도입과 연관된 변화로 제시했다. 이익과 손실을 견준 값도 스페인 전체 노선으로 넓혀 여러 가정을 둔 추정이다.</p>
+<h2>코로나 때 먼저 내린 파리~리옹, 스웨덴은 12.6% 하락</h2>
+<p>라로슈(F. Laroche) 리옹대 연구자는 2024년 『교통정책』에 파리~리옹 고속철도 연구를 실었다. 이탈리아 철도회사 트레니탈리아가 2021년 12월 이 노선에 들어왔다.</p>
+<p>2019년 10월 67.4유로이던 평균 요금은 경쟁사가 들어오기 전인 2021년 10월 46.2유로까지 떨어졌다. 코로나19 때다. 2022년 10월에는 52유로로 2019년보다 23% 낮았다. 같은 기간 경쟁이 없는 파리~보르도 요금은 4% 올랐다.</p>
+<p>라로슈는 두 노선의 차이를 경쟁사 진입의 효과로 볼 수 있다고 했다. 출장 감소 같은 이용 행태의 변화도 원인일 수 있다고 적었다.</p>
+<p>그는 파리~리옹에서 번 돈이 적자 고속철도 노선을 떠받쳐 왔다고 설명했다. 요금 전쟁이 이 균형을 깨면 다른 노선 이용자에게 해가 될 수 있다고 경고했다.</p>
+<p>비그렌(A. Vigren) 스웨덴 국립도로교통연구소 연구자는 2017년 『교통경제학』에 스톡홀름~예테보리 노선 연구를 실었다. 2015년 3월 홍콩계 MTR이 들어온 뒤 기존 회사 SJ의 요금은 이듬해 6월까지 평균 12.6% 내렸다.</p>
+<h2>흑자 노선으로 떠받친 적자 노선, 국내 논문의 지적</h2>
+<p>당시 코레일 직원이던 김철우와 나준희 한국교통대 교수는 2020년 『상품학연구』에 철도산업 경쟁 연구를 실었다. 논문은 코레일 입장에서 분석했다고 밝혔다.</p>
+<p>두 사람은 코레일이 고속철도 흑자로 적자 노선을 떠받치는데 SRT는 흑자 노선만 맡았다고 지적했다. 다만 이 연구만으로 두 회사의 통합이 필요하다고 예단하는 것은 매우 부적절하다고 적었다.</p>
+<p>국토부는 8월 브리핑에서 운임을 내리면 코레일 재무에 일부 영향이 있을 수 있지만 부채비율은 법정 한도 안에서 관리할 수 있다고 설명했다. 2028년까지 새 열차 31편성을 들여와 좌석을 늘리면 매출을 키울 수 있다고 봤다.</p>
+<h2>정비 인력 충원 요구, 국토부 장관의 증원 약속</h2>
+<p>전국철도노동조합 차량지부는 11월 11일 성명에서 수서역을 오가는 열차 운행이 30% 늘고 두 열차를 잇는 중련 운행이 많아져 정비량이 급증했다고 밝혔다. 정비 인력 충원과 정비고 확충을 요구했다.</p>
+<p>철도노조와 코레일은 지난 9일 임금·단체협약에 잠정 합의했다. 노조는 인력 충원 규모를 합의안에 명시했다고 밝혔다. 조합원 인준투표는 21일 시작해 23일 오후 1시에 끝난다.</p>
+<p>강철 철도노조 위원장은 지난 16일 조합원에게 쓴 글에서 정부가 정원과 총인건비를 통제하는 한 근본적인 해결은 불가능하다고 했다.</p>
+<p>홍지선 국토부 장관은 지난 15일 열차 지연 같은 부족한 부분을 개선하도록 정비 인력과 예비 열차를 늘리겠다고 밝혔다. 이날 보도자료에 정시율 수치와 증원 규모는 없다.</p>
+<p>코레일은 22일 정시율 개선 방안을 마련했으며 분야별 실행 과제를 종합대책에 담아 발표하겠다고 했다. 60분 이상 늦으면 일괄 50%이던 지연 배상은 8월부터 90분 이상 75%, 120분 이상 전액으로 올렸다.</p>
+<h2>2027년 완료로 잡힌 인천발 KTX, 부산까지 2시간40분</h2>
+<p>인천 송도역에서 떠나는 인천발 KTX는 아직 공사 중이다. 인천시는 4월 21일 공정률이 약 71%이고 올해 12월 개통이 목표라고 밝혔다.</p>
+<p>국가철도공단이 밝힌 9월 공정률은 86.0%다. 공단은 사업계획에 완료 시점을 2027년으로 적었다. 개통하는 달은 밝히지 않았다. 공단은 인천에서 부산까지 2시간40분이 걸린다고 안내했다.</p>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="hsr06.html">고속철도 통합 60일, 늘어난 승객 절반 넘게 수서축</a></li><li><a href="rsta03.html">독일 9유로 티켓, 열차 통행 34%·지연 열차 30% 증가</a></li><li><a href="avw02.html">[항공] 스페인 고속철도 경쟁 뒤 항공 좌석 10~16% 감소, 운항 횟수 유지</a></li><li><a href="hsr05.html">[철도] 고속철도 승객, 운행보다 요금에 더 움직인다…승용차는 잘 안 옮겨</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#고속철도통합</span><span>#KTX</span><span>#SRT</span><span>#고속철도요금</span><span>#철도경쟁</span><span>#스페인고속철도</span><span>#인천발KTX</span><span>#코레일</span><span>#정비인력</span><span>#국제논문해설</span></div>
+<div class="refs"><h3>참고문헌</h3><ul><li>Lérida-Navarro, C., 「Ex post economic evaluation of open-access competition in high-speed rail: Welfare gains, financial sustainability and policy implications from Spain」, 『Research in Transportation Economics』 117, Elsevier, 2026년, 101789, <a href="https://doi.org/10.1016/j.retrec.2026.101789" target="_blank" rel="noopener">https://doi.org/10.1016/j.retrec.2026.101789</a></li><li>Laroche, F., 「Goodbye monopoly: The effect of open access passenger rail competition on price and frequency in France on the high-speed Paris-Lyon line」, 『Transport Policy』 147, Elsevier, 2024년, 12-21, <a href="https://doi.org/10.1016/j.tranpol.2023.09.019" target="_blank" rel="noopener">https://doi.org/10.1016/j.tranpol.2023.09.019</a></li><li>Vigren, A., 「Competition in Swedish passenger railway: Entry in an open access market and its effect on prices」, 『Economics of Transportation』 11-12, Elsevier, 2017년, 49-59, <a href="https://doi.org/10.1016/j.ecotra.2017.10.005" target="_blank" rel="noopener">https://doi.org/10.1016/j.ecotra.2017.10.005</a></li><li>김철우·나준희, 「철도산업 경쟁에 관한 연구」, 『상품학연구』 38(5), 한국상품학회, 2020년 10월, 131-138, <a href="https://doi.org/10.36345/kacst.2020.38.5.015" target="_blank" rel="noopener">https://doi.org/10.36345/kacst.2020.38.5.015</a></li><li>&quot;고속철도 통합 100일, 좌석은 더 넉넉하게 예매는 더 간편하게, 혜택은 더 크게&quot;, 국토교통부, 2026년 12월 15일, <a href="https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&amp;id=95092740" target="_blank" rel="noopener">https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&amp;id=95092740</a></li><li>&quot;‘2026년 임·단협 잠정합의서’ 전국 지부장들과 공유, 확대쟁의대책위원회 개최&quot;, 전국철도노동조합, 2026년 12월 11일, <a href="https://www.krwu.or.kr/bbs/board.php?bo_table=s2_1&amp;wr_id=157879" target="_blank" rel="noopener">https://www.krwu.or.kr/bbs/board.php?bo_table=s2_1&amp;wr_id=157879</a></li><li>&quot;2026년 임단협 잠정합의 인준과 산별전환 찬성을 호소합니다&quot;, 전국철도노동조합, 2026년 12월 16일, <a href="https://www.krwu.or.kr/bbs/board.php?bo_table=s2_1&amp;wr_id=157880" target="_blank" rel="noopener">https://www.krwu.or.kr/bbs/board.php?bo_table=s2_1&amp;wr_id=157880</a></li><li>&quot;코레일 노사, 임금·단체협약 잠정 합의…10일 열차 정상 운행&quot;, 한국철도공사, 2026년 12월 10일, <a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27675" target="_blank" rel="noopener">https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27675</a></li><li>&quot;코레일, 2027년을 ‘철도 대전환 원년’ 으로&quot;, 한국철도공사, 2026년 12월 22일, <a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27750" target="_blank" rel="noopener">https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27750</a></li><li>&quot;코레일, 9월부터 고속철도 통합 운영&quot;, 한국철도공사, 2026년 8월 5일, <a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27135" target="_blank" rel="noopener">https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27135</a></li><li>&quot;인천발 KTX 직결사업 순항…송도역사 현장 점검 실시&quot;, 인천광역시, 2026년 4월 21일, <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014584051&amp;curPage=1" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014584051&amp;curPage=1</a></li><li>&quot;고속철도 사업계획&quot;, 국가철도공단, 2026년 12월 22일 확인, <a href="https://www.kr.or.kr/sub/info.do?m=05010201" target="_blank" rel="noopener">https://www.kr.or.kr/sub/info.do?m=05010201</a></li><li>&quot;고속철도 주요사업현황&quot;(인천발 KTX), 국가철도공단, 2026년 9월 기준, <a href="https://www.kr.or.kr/sub/info.do?m=05010202" target="_blank" rel="noopener">https://www.kr.or.kr/sub/info.do?m=05010202</a></li><li>&quot;고속철도 통합 성과란 이름 뒤 가혹한 정비 증가, 철도노동자의 안전을 위한 정비인력 즉각 충원하라!&quot;(성명), 전국철도노동조합 차량지부, 2026년 11월 11일, <a href="https://www.krwu.or.kr/bbs/board.php?bo_table=s4_6&amp;wr_id=143126" target="_blank" rel="noopener">https://www.krwu.or.kr/bbs/board.php?bo_table=s4_6&amp;wr_id=143126</a></li><li>&quot;코레일 -SR 기업결합 승인(공정위 · 국토부 합동보도자료)&quot;, 공정거래위원회·국토교통부, 2026년 8월 2일, <a href="https://www.korea.kr/briefing/policyBriefingView.do?newsId=156773049" target="_blank" rel="noopener">https://www.korea.kr/briefing/policyBriefingView.do?newsId=156773049</a></li></ul><h4>[사진 출처]</h4><ul><li>[사진 1] 한국철도공사 보도자료 “코레일, 9월부터 고속철도 통합 운영”(2026년 8월 5일) 붙임 사진, <a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27135" target="_blank" rel="noopener">https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27135</a></li></ul></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
+
