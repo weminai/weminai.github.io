@@ -1,0 +1,86 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>경인선 포함 종합계획 23일 고시, 국비 보조 조항 없는 특별법 · AI경제저널</title>
+<meta name="description" content="선도사업 전제로 짠 인천시 2037년 공사 완료 구상">
+<link rel="canonical" href="https://news.weminai.com/media/rgil02.html">
+<meta property="og:type" content="article"><meta property="og:title" content="경인선 포함 종합계획 23일 고시, 국비 보조 조항 없는 특별법">
+<meta property="og:description" content="선도사업 전제로 짠 인천시 2037년 공사 완료 구상">
+<meta property="og:url" content="https://news.weminai.com/media/rgil02.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/rgil02_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "경인선 포함 종합계획 23일 고시, 국비 보조 조항 없는 특별법", "datePublished": "2026-12-22T15:52:00+09:00", "dateModified": "2026-12-22T15:52:00+09:00", "author": {"@type": "Person", "name": "김갑봉", "url": "https://news.weminai.com/"}, "publisher": {"@type": "Organization", "name": "AI경제저널", "url": "https://news.weminai.com/"}, "mainEntityOfPage": "https://news.weminai.com/media/rgil02.html", "image": ["https://news.weminai.com/media/img/rgil02_01.jpg"], "description": "선도사업 전제로 짠 인천시 2037년 공사 완료 구상"}</script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">인천경제</div>
+ <h1>경인선 포함 종합계획 23일 고시, 국비 보조 조항 없는 특별법</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.22</span><span class="dt">업데이트 2026.12.22 15:52</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>선도사업 전제로 짠 인천시 2037년 공사 완료 구상</p><p>1년 늦은 종합계획, 2030년 기본계획 수립 목표</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 국토교통부가 23일 제1차 철도지하화통합개발 종합계획을 고시한다고 22일 밝혔다. 대상 사업은 경인선 온수역~인천역을 포함한 전국 12곳이고, 총사업비는 53조6000억원 규모다. 경인선을 포함한 신규 사업 9곳은 계획 보완과 사전타당성조사를 거쳐 기본계획을 세울 예정이다.</p>
+<p>오수영 국토부 철도건설과장은 21일 국회 정책토론회에서 경인선 공공기관 예비타당성조사와 기본계획 수립을 2030년에 마치는 잠정 일정을 밝혔다. 지하화 준공은 이르면 2040년, 상부 개발 완료는 2045년 예정이다.</p>
+<figure><img src="img/rgil02_01.jpg" alt="2026년 12월 21일 국회 의원회관 제10간담회실에서 열린 ‘경인선 지하화, 인천 원도심 대전환의 기회로’ 정책토론회에서 참석자들이 토론 자료를 보고 있다(사진 더불어민주당 인천시당 제공)" loading="lazy"><figcaption>2026년 12월 21일 국회 의원회관 제10간담회실에서 열린 ‘경인선 지하화, 인천 원도심 대전환의 기회로’ 정책토론회에서 참석자들이 토론 자료를 보고 있다(사진 더불어민주당 인천시당 제공)</figcaption></figure>
+<h2>선도사업 제외, 2037년 구상에서 2040년으로</h2>
+<p>인천시는 2024년 10월 23일 경인전철 지하화 선도사업 제안서를 25일 국토부에 낸다고 밝혔다. 선도사업에 뽑히면 2025년 1월 기본계획 수립에 들어가 2028~2037년 지하화 공사, 2030~2042년 상부 부지 개발을 한다는 구상이었다.</p>
+<p>정부는 2025년 2월 19일 부산·대전·안산을 철도 지하화 선도사업으로 먼저 골랐다. 경인선은 수도권 경부선·경원선 등과 함께 지자체 협의를 거쳐 추진 방안을 내기로 했다. 국토부는 22일 선도사업 3곳이 2027년 공공기관 예비타당성조사에 착수할 계획이라고 밝혔다.</p>
+<figure><img src="img/rgil02_03.jpg" alt="경인선 철도지하화 사업대상구간(지방정부 제안 기준). 인천역~온수역 22.77㎞ 역 17개, 인천시 구간 13.94㎞ 역 11개(자료 2026년 12월 21일 국토교통부 발제자료)" loading="lazy"><figcaption>경인선 철도지하화 사업대상구간(지방정부 제안 기준). 인천역~온수역 22.77㎞ 역 17개, 인천시 구간 13.94㎞ 역 11개(자료 2026년 12월 21일 국토교통부 발제자료)</figcaption></figure>
+<h2>1년 늦은 종합계획과 개발이익 원칙</h2>
+<p>국토부는 2024년 1월 25일 교통 분야 민생토론회 자료에 대상 노선 선정을 2025년 12월로 적었다. 선도사업이 아닌 사업도 종합계획을 세운 뒤 2026년부터 단계적으로 기본계획 수립에 착수한다고 했다.</p>
+<p>윤석열 전 대통령도 2024년 3월 7일 인천 민생토론회에서 경인선 지하화를 두고 “2025년까지 전국 철도 지하화 종합계획을 마무리하고, 26년에는 지하화 계획을 수립”하겠다고 말했다. 종합계획 고시는 그보다 1년 늦은 2026년 12월 23일이다.</p>
+<p>국토부는 2024년 1월 자료에 지상 철도를 지하에 새로 짓고 철도 부지와 인접 지역 등 상부 공간을 개발해 건설비용을 충당한다는 기본 방향을 적었다. 특별법도 지하화 비용을 철도부지 개발 수익으로 충당하는 것을 원칙으로 한다(제13조제2항).</p>
+<p>사업시행자에게 비용 일부를 보조·융자할 수 있는 주체는 지방자치단체뿐이다(제13조제4항). 국가는 철도부지를 출자할 수 있고(제14조제1항), 국가나 지방자치단체는 과밀부담금·개발부담금을 감면할 수 있다(제16조).</p>
+<p>박찬대 인천시장은 11월 19일 경인선 지하화 사업비가 인천 구간에만 6조5000억원 이상 들 것으로 예상했다. 이동일 인천시 철도과장은 21일 토론회에서 “철도 부지 개발이익만으로 막대한 지하화 비용을 충당하기에는 현실적인 한계가 있다”고 말했다.</p>
+<figure><img src="img/rgil02_02.jpg" alt="2026년 12월 21일 국회 의원회관 제10간담회실에서 열린 경인선 지하화 정책토론회 참석자들이 기념사진을 찍고 있다(사진 더불어민주당 인천시당 제공)" loading="lazy"><figcaption>2026년 12월 21일 국회 의원회관 제10간담회실에서 열린 경인선 지하화 정책토론회 참석자들이 기념사진을 찍고 있다(사진 더불어민주당 인천시당 제공)</figcaption></figure>
+<h2>고밀 개발 우려와 국비 보조 개정안</h2>
+<p>토론회를 공동 주최한 허종식 더불어민주당 인천시당위원장은 “반드시 국비 지원이 필요하다”고 말했다. 이어 “과도한 개발은 시민들의 동의를 얻기 어렵다”고 했다. 안상훈 동명기술공단 부사장도 인천 구간 상부 14㎞를 녹지축으로 잇는 구상을 내면서 과도한 고층·고밀 개발을 우려했다.</p>
+<p>이건태 의원(더불어민주당, 경기 부천병) 등 10명이 12월 7일 낸 개정안은 개발 수익만으로 비용을 대기 어려운 경우 등 대통령령으로 정한 때 국가가 비용 일부를 보조·융자할 수 있게 하는 내용이다. 12월 8일 국토교통위원회에 회부됐다.</p>
+<p>국토부는 부지개발 기본계획 수립과 개발사업 주체가 지방정부라며, 전담 지원센터 지정·운영과 기본계획 수립지침 마련 등으로 지원할 계획이라고 밝혔다. 2027년 3월 23일부터는 지방정부가 철도지하화특별회계를 둘 수 있다(제13조의2).</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>국토교통부 철도건설과, &quot;철도 지하화로 도시를 다시 잇는다&quot; 보도자료(2026.12.23. 조간), 2026.12.22., <a href="https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&amp;id=95092777" target="_blank" rel="noopener">https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&amp;id=95092777</a></li><li>국토교통부 철도건설과, &quot;경인선 철도지하화통합개발사업 개요&quot;, 정책토론회 ‘경인선 지하화, 인천 원도심 대전환의 기회로’ 발제자료 1, 2026.12.21.(허종식 국회의원실 2026.12.17. 전자우편 배포)</li><li>더불어민주당 인천광역시당, &quot;더불어민주당 인천시당, 경인선 지하화 후속 해법 모색... ‘국비 지원 명문화·상부공간 공공성 확보해야’&quot; 보도자료, 2026.12.21.(전자우편 배포)</li><li>인천광역시 철도과, &quot;인천시, 경인전철 지하화 선도사업 제안서 국토부 제출&quot; 보도자료, 2024.10.23., <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000010967352" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000010967352</a></li><li>기획재정부·국토교통부, &quot;최상목 대통령 권한대행 부총리, 민생경제점검회의를 개최하여 지역 건설경기 보완 추진&quot; 보도자료, 2025.2.19., <a href="https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&amp;id=95090691" target="_blank" rel="noopener">https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&amp;id=95090691</a></li><li>국토교통부, &quot;공간 혁신 : 철도·도로 지하화로 도시 공간 재구조화&quot;, 민생토론회(교통) 자료, 2024.1.25., <a href="https://www.molit.go.kr/2024plan_traffic/total/total_03.jsp" target="_blank" rel="noopener">https://www.molit.go.kr/2024plan_traffic/total/total_03.jsp</a> (토론회 일자: 정책브리핑 <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148925218)" target="_blank" rel="noopener">https://www.korea.kr/news/policyNewsView.do?newsId=148925218)</a></li><li>대통령 연설, &quot;국민과 함께하는 민생토론회 - 열여덟 번째, 대한민국 관문도시, 세계로 뻗어나가는 인천 - 모두 발언&quot;, 정책브리핑, 2024.3.7., <a href="https://www.korea.kr/briefing/speechView.do?newsId=132036274" target="_blank" rel="noopener">https://www.korea.kr/briefing/speechView.do?newsId=132036274</a></li><li>인천광역시장실, &quot;[26.11.19] 경인선 지하화(철도 지하화) 종합계획 반영 관련 기자회견&quot;, 2026.11.19., <a href="https://www.incheon.go.kr/mayor_9/MA01010000/3095502" target="_blank" rel="noopener">https://www.incheon.go.kr/mayor_9/MA01010000/3095502</a></li><li>&quot;철도지하화 및 철도부지 통합개발에 관한 특별법 일부개정법률안(이건태의원 등 10인)&quot;(의안번호 2223609), 국회입법예고, 2026.12.7. 제안, 2026.12.8. 국토교통위원회 회부, <a href="https://pal.assembly.go.kr/napal/lgsltpa/lgsltpaOngoing/view.do?lgsltPaId=PRC_0A4793128B6146D2973C99D10A4D66" target="_blank" rel="noopener">https://pal.assembly.go.kr/napal/lgsltpa/lgsltpaOngoing/view.do?lgsltPaId=PRC_0A4793128B6146D2973C99D10A4D66</a></li><li>철도지하화 및 철도부지 통합개발에 관한 특별법 제13조·제14조·제16조(현행 법률 제20177호, 2025.1.31. 시행), 제13조의2(법률 제21968호, 2026.9.22. 개정, 2027.3.23. 시행), 국가법령정보센터, <a href="https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289901&amp;ancYd=20260922&amp;ancNo=21968&amp;efYd=20270323" target="_blank" rel="noopener">https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289901&amp;ancYd=20260922&amp;ancNo=21968&amp;efYd=20270323</a></li></ul><h4>[사진 출처]</h4><ul><li>사진1: 더불어민주당 인천광역시당 보도자료 첨부 사진 &quot;경인선 지하화 국회 토론회 1&quot;, 2026.12.21.</li><li>사진2: 국토교통부 철도건설과 발제자료 &quot;경인선 철도지하화통합개발사업 개요&quot; 참고 사업 구간 지도, 2026.12.21.</li><li>사진3: 더불어민주당 인천광역시당 보도자료 첨부 사진 &quot;경인선 지하화 국회 토론회 2&quot;, 2026.12.21.</li></ul></div>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="rgil01.html">경인선 지하화 6조5000억원, 나라 전체 사업비는 개발이익보다 11조원 많아</a></li><li><a href="gil03.html">[경세제민의 길] 묻지마 경인선 지하화, 누굴 위한 부동산 개발</a></li><li><a href="hw3ic01.html">고속도로 신규 35건 약 69조원, 인천 노선 0건</a></li><li><a href="rnet04.html">[5차철도망①] 인천KTX 제2공항철도 반영... 인천신항선은 또 추가검토</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#경인선</span><span>#철도지하화</span><span>#철도지하화통합개발종합계획</span><span>#선도사업</span><span>#기본계획</span><span>#사전타당성조사</span><span>#국비보조</span><span>#철도지하화특별법</span><span>#국토교통부</span><span>#인천시</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p>
+</div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 임시00155(인천광역시) · 등록일 2026년 11월 10일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
