@@ -1,0 +1,67 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 ‹div class="tags"› 에 ‹span›#…‹/span› 로
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ {{ }} 칸을 채운다
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>인천공항발전협의회, 제7차 공항개발계획 ‘수요 과소추정’ 규탄 · AI경제저널</title>
+<meta name="description" content="중립 시나리오 연평균 2.2%, 제6차 계획의 절반 아래 중추공항 위상 복원·5단계 예타 착수 요구">
+<link rel="canonical" href="https://news.weminai.com/media/icair01.html">
+<meta property="og:type" content="article"><meta property="og:title" content="인천공항발전협의회, 제7차 공항개발계획 ‘수요 과소추정’ 규탄">
+<meta property="og:description" content="중립 시나리오 연평균 2.2%, 제6차 계획의 절반 아래 중추공항 위상 복원·5단계 예타 착수 요구">
+<meta property="og:url" content="https://news.weminai.com/media/icair01.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/icair01_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">발행 경세제민 AI·경제연구소(주)<br>창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">항공</div>
+ <h1>인천공항발전협의회, 제7차 공항개발계획 ‘수요 과소추정’ 규탄</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.23</span><span class="dt">업데이트 2026.12.23 21:10</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>중립 시나리오 연평균 2.2%, 제6차 계획의 절반 아래</p><p>중추공항 위상 복원·5단계 예타 착수 요구</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 인천국제공항발전협의회가 23일 공동성명을 내고 국토교통부가 세우고 있는 제7차(2026~2030) 공항개발 종합계획(안)을 전면 재검토하라고 요구했다. 협의회는 계획안이 보수적·비관적 수요예측과 중추공항 위상 약화로 인천국제공항의 성장 가능성을 짓누르고 동북아 허브 경쟁력을 스스로 깎아내린다고 주장했다.</p>
+<p>협의회에는 인천국제공항공사노동조합, 인천경제정의실천시민연합, 인천평화복지연대, 영종국제도시총연합회, 인천공항한마음노동조합이 함께한다. 협의회는 12월2일에도 공동성명을 내고 5단계 사업 반영을 요구했다. 국토교통부는 11월30일 보도자료에서 계획을 연내 확정 고시하겠다고 밝혔다.</p>
+<figure><img src="img/icair01_01.jpg" alt="인천국제공항 여객터미널 앞 계류장을 대한항공 여객기가 이동하고, 뒤로 탑승교에 붙은 여객기들이 보인다" loading="lazy"><figcaption>[사진1] 인천국제공항 계류장을 이동하는 대한항공 여객기. 2026년 1~11월 인천공항 여객은 7214만명으로 1년 전보다 6.9% 늘었다.</figcaption></figure>
+<h2>중립 성장률 2.2%, 2033년 수요 1015만명 줄여</h2>
+<p>성명은 인천공항 여객이 2026년 7856만명(6.8% 증가), 2027년 8300만명(5.6% 증가)으로 늘 것으로 예상된다고 밝혔다. 그런데 계획안의 중립 시나리오는 2027~2030년 연평균 성장률을 2.2%로 잡았다는 것이다. 성명은 이 값이 제6차 계획의 4.5%와 공사 자체 전망 5.2%의 절반에 못 미친다며 2033년 수요가 기존 계획보다 1015만명 줄었다고 지적했다.</p>
+<p>성명은 계획안의 위축 시나리오가 2030년 인천공항 국제선 수요를 6768만명으로 봤다며 이를 12년 전인 2018년 수준으로 되돌아간 비현실적 시나리오라고 했다. 전국 총량을 먼저 정해 공항별로 나누는 하향식 방식으로 수요를 인위적으로 줄였다는 주장이다.</p>
+<figure><img src="img/icair01_02.jpg" alt="인천공항 여객 연평균 성장률 비교 가로 막대그림. 인천국제공항공사 자체 전망 5.2%, 제6차 계획 4.5%, 제7차 계획안 중립 시나리오 2.2%" loading="lazy"><figcaption>[그림1] 공동성명이 제시한 인천공항 여객 연평균 성장률 비교.</figcaption></figure>
+<p>인천국제공항공사 항공통계를 보면 2026년 1~11월 인천공항 여객은 7214만명으로 1년 전보다 6.9% 늘었다. 공사가 밝힌 시설용량은 연 1억600만명이다.</p>
+<h2>‘중추공항’에서 ‘국제공항’으로</h2>
+<p>성명은 제6차 계획에서 유일한 중추공항이던 인천공항이 이번 계획안에서 국제공항·국내공항이라는 기능 분류로 격하됐다고 지적했다. 12월7일 공청회에서 공개된 계획안을 보면 5년 투자 소요는 16조4000억원이고 이 가운데 12조8000억원(78%)이 신공항 몫이다. 성명은 지방공항 활성화와 인천공항 경쟁력 강화가 양자택일의 문제가 아니라고 했다.</p>
+<p>협의회는 2001년 문을 연 제1여객터미널과 탑승동, 제2여객터미널을 차례로 고치는 동안 혼잡과 용량 감소를 막을 대체시설이 필요하다고 밝혔다. 정부가 공역·관제 검토를 이유로 제5활주로와 제3여객터미널 등 5단계 확장사업을 미루고 있다고도 했다. 공항 인프라는 통상 8~10년이 걸리는 만큼 예비타당성조사와 기본계획 변경에 지금 착수해야 한다는 요구다.</p>
+<h2>이용료 현실화·공항복합도시 지원 촉구</h2>
+<p>협의회는 국토교통부에 수요 과소추정과 위축 시나리오를 철회하고 다시 검증하라고 요구했다. 인천공항 위상을 국가 중추공항·글로벌 허브공항으로 복원하고, 20년 이상 동결된 공항 이용료를 조정하며, 공항복합도시와 AI·미래 모빌리티 생태계 구축을 지원하라고 촉구했다.</p>
+<p>인천시에는 현장의 요구를 담아 정부에 강력히 요구하라고 했다. 협의회는 “졸속 계획이 강행되어 향후 대한민국 관문 공항의 여객 혼잡과 여객의 안전 위협이 현실화한다면, 그 책임에서 정부는 결코 자유로울 수 없을 것”이라고 밝혔다.</p>
+
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="avb04.html">[항공 브리핑] 제7차 공항개발 종합계획(안) 2040년 국제선 전망, 제6차 대비 1,036만명 하향</a></li><li><a href="oka05.html">[이재명 정부직할시 인천⑤] 공항 통합 재검토와 인천공항 5단계</a></li><li><a href="avb05.html">[항공 브리핑] 인천공항 환승객 804만 명, 증가분 36%</a></li><li><a href="icng18.html">[글로벌 인천공항⑱] 정일영 의원, 인천공항 5단계 제7차 계획 반영 요구</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#제7차공항개발종합계획</span><span>#인천국제공항</span><span>#인천국제공항발전협의회</span><span>#수요예측</span><span>#중추공항</span><span>#인천공항5단계</span><span>#제5활주로</span><span>#제3여객터미널</span><span>#공항이용료</span><span>#국토교통부</span></div>
+<div class="refs"><h3>참고문헌</h3><ul><li>“대한민국 항공산업의 미래를 저해하는 졸속 ‘제7차 공항개발 종합계획(안)’을 규탄한다!”, 인천국제공항발전협의회(인천국제공항공사노동조합·인천경제정의실천시민연합·인천평화복지연대·영종국제도시총연합회·인천공항한마음노동조합) 공동성명, 2026년 12월23일</li><li>“‘제7차 공항개발 종합계획’에 인천공항의 미래를 담아라!”, 인천국제공항발전협의회 공동성명, 2026년 12월2일, https://ccej.or.kr/posts/92t7oxl</li><li>“더 안전하고 편리한 공항, 국민의 의견을 듣는다”, 국토교통부 보도자료, 2026년 11월30일, https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&amp;id=95092656</li><li>한국교통연구원, 제7차 공항개발 종합계획(안) 공청회 발표(국토교통부 주최), 2026년 12월7일, 한국교통연구원 유튜브 생중계, https://www.youtube.com/watch?v=4LiernvM2Og</li><li>인천국제공항공사, 항공통계 시계열(2026년 1~11월), https://www.airport.kr/fsmFsn/co_ko/statisticCategoryOfTimeSeries.do</li><li>“개항 25주년 맞은 인천공항, 초심으로 돌아가 ‘연간 1억명 시대’를 향해 국민과 함께 더 높은 도약 준비”, 인천국제공항공사 보도자료, 2026년 3월27일, https://www.airport.kr/bbs/co_ko/84/139304/artclView.do</li><li>“[항공 브리핑] 제7차 공항개발 종합계획(안) 2040년 국제선 전망, 제6차 대비 1,036만명 하향”, 경세제민 AI·경제 연구소, AI경제저널, 2026년 12월13일, https://aiecon.co.kr/media/avb04.html</li></ul><h4>[사진 출처]</h4><ul><li>[사진1] 경세제민 AI·경제 연구소 김갑봉 촬영, 2025년 6월30일 인천국제공항</li><li>[그림1] 경세제민 AI·경제 연구소 도표(참고문헌의 1차 자료 수치로 작성)</li></ul></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">발행 경세제민 AI·경제연구소(주) (Gyeongsejemin AI &amp; Economic Research Institute Co., Ltd.) · 발행인 김효진 · 편집인 김효진<br>(22180) 인천광역시 미추홀구 수봉남로24번길 74 · 사업자등록번호 170-86-04032 · 032-777-0421 · weminaimax@weminai.com<br>청소년보호책임자 김갑봉 · 032-777-0421 · weminaimax@weminai.com</div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">자료의 글과 그림은 연구소의 지적재산입니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
