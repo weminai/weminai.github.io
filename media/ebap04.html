@@ -1,0 +1,107 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 끝 .af 의 tags 칸에 span 하나씩 # 붙여 넣는다. ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다(2026-11-05)
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ {{ }} 칸을 채운다
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[경제밥상] 트럼프 청구서, 이재명 대통령이 지킨 중견국 · AI경제저널</title>
+<meta name="description" content="반도체 흑자에 한미정상회담 테이블엔 무역적자·주둔비용 청구서 3년 기술집약 부사관, 청년의 시간에 값을 매기는 첫걸음">
+<link rel="canonical" href="https://news.weminai.com/media/ebap04.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[경제밥상] 트럼프 청구서, 이재명 대통령이 지킨 중견국">
+<meta property="og:description" content="반도체 흑자에 한미정상회담 테이블엔 무역적자·주둔비용 청구서 3년 기술집약 부사관, 청년의 시간에 값을 매기는 첫걸음">
+<meta property="og:url" content="https://news.weminai.com/media/ebap04.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/ebap04_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "[경제밥상] 트럼프 청구서, 이재명 대통령이 지킨 중견국", "datePublished": "2026-12-23T12:47:00+09:00", "dateModified": "2026-12-23T12:47:00+09:00", "author": {"@type": "Person", "name": "김갑봉", "url": "https://news.weminai.com/"}, "publisher": {"@type": "Organization", "name": "AI경제저널", "url": "https://news.weminai.com/"}, "mainEntityOfPage": "https://news.weminai.com/media/ebap04.html", "image": ["https://news.weminai.com/media/img/ebap04_01.jpg"], "description": "당규 징계를 '숙청'이라 부른 12월 1일 가구 실질소득 2.1% 감소, 인천 순자산 시·도 최저"}</script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">오피니언</div>
+ <h1>[경제밥상] 트럼프 청구서, 이재명 대통령이 지킨 중견국</h1>
+ <div class="byl"><span class="nm">김갑봉 편집국장</span><span class="dt">입력 2026.12.23</span><span class="dt">업데이트 2026.12.23 12:47</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+  <div class="subs"><p>반도체 흑자에 한미정상회담 테이블엔 무역적자·주둔비용 청구서</p><p>3년 기술집약 부사관, 청년의 시간에 값을 매기는 첫걸음</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 편집국장 |</span> 지난 18일(현지시간) 미국 플로리다주 마러라고에서 이재명 대통령과 도널드 트럼프 미국 대통령이 마주 앉았다. 트럼프 대통령은 회담에 앞선 공개 질의응답에서 대한국 무역적자와 주한미군 주둔비용을 한꺼번에 꺼냈다.</p>
+<p>사흘 뒤인 21일 국회에서는 국방부와 더불어민주당이 선택적 모병제 추진 방안을 내놓았다. 무역과 안보, 병역이 한 주에 한 상에 올랐다.</p>
+<p>이번 경제밥상은 군사밥상을 함께 차린다. 청구서는 누가 받고, 값은 누가 치르나.</p>
+<figure><img src="img/ebap04_01.jpg" alt="카투사 장병 두 명이 캠프 험프리스 미 육군 구급차 앞에 서 있는 모습" loading="lazy"><figcaption>주한미군에 배속돼 의무복무하는 카투사 장병 두 명이 2026년 2월 경기 평택 캠프 험프리스 미 육군 병원 구급차 앞에 서 있다. 두 사람은 의무복무를 마친 뒤 의료 분야로 진로를 이을 계획이다.</figcaption></figure>
+<h2>마러라고 2시간, 무역적자와 주둔비용 청구서</h2>
+<p>회담은 18일 오후 4시 8분께부터 2시간 가까이 이어졌다. 위성락 국가안보실장 브리핑을 보면 이 대통령은 지난해 10월 경주 회담에서 합의한 핵추진잠수함·원자력 협의를 서둘러 달라고 했다.</p>
+<p>트럼프 대통령은 동맹이 군사적으로, 경제적으로 더 호혜적인 방향으로 가야 한다며 무역적자와 주한미군 주둔비용 문제를 짚었다. 위 실장은 미국 측이 “점증하는 무역적자”에 방점을 뒀다고 전했다.</p>
+<p>공동성명은 없었다. 한쪽은 안보 의제를, 다른 쪽은 돈 문제를 들고 온 회담이었다.</p>
+<p>트럼프 대통령은 공개 질의응답에서 무역적자를 바로잡지 못하면 주한미군이 떠날 수 있다는 말까지 했다. 청와대 고위 관계자는 철수 언급이 무역적자를 문제 삼는 과정에서 나왔다며 과도한 해석은 삼가야 한다고 선을 그었다.</p>
+<h2>반도체 흑자 열매는 누구 밥상에</h2>
+<p>미국이 청구서를 내민 까닭은 숫자에 있다. 산업통상부 11월 수출입동향(잠정)을 보면 11월 수출은 1216억4000만달러로 1년 전보다 100.2% 늘었다.</p>
+<p>대미 수출은 262억2000만달러로 153.3% 늘었다. 관세청 확정치로 11월 한 달 대미 무역흑자만 177억4000만달러다.</p>
+<p>흑자를 끌어올린 주역은 반도체다. 11월 반도체 수출은 629억8000만달러로 전체 수출 절반을 넘었다. 같은 달 자동차 수출은 오히려 줄었다.</p>
+<p>문제는 청구서가 오는 길이다. 흑자를 끌어올린 힘은 반도체에 쏠렸지만 관세와 무역보복은 업종을 가리지 않는다.</p>
+<p>미국에 자동차 부품과 철강, 기계를 파는 협력업체는 반도체 호황 열매를 덜 받고도 보복 청구서는 똑같이 받는다. 열매는 좁게 모이고 비용은 넓게 퍼진다.</p>
+<h2>주한미군 철수 위협과 미국 셈법</h2>
+<p>트럼프 대통령은 주한미군이 4만5000명이라고 했다. 실제 규모는 2만8500명 수준이다. 한국이 내는 방위비분담금은 올해 1조5192억원이다. 2024년 10월 타결한 제12차 특별협정에 따른 금액이다.</p>
+<figure><img src="img/ebap04_02.jpg" alt="캠프 험프리스에서 한미 장병들이 달리고 그 위로 헬기가 나는 모습" loading="lazy"><figcaption>주한미군과 카투사 장병들이 2026년 6월 8일 캠프 험프리스에서 카투사 친선주간 단체 달리기를 하는 동안 미 육군 헬기가 위를 날고 있다.</figcaption></figure>
+<p>협정은 2030년까지 유효하고, 2027년부터는 전전년도 소비자물가지수 증가율을 반영하되 한 해 5%를 넘지 못하게 묶었다.</p>
+<p>철수 카드를 묶어 둘 미 의회 장치는 흔들리고 있다. 주한미군 감축을 제한하는 조항을 담은 2027회계연도 국방수권법안은 지난 16일(현지시간) 미 하원에서 찬성 205표, 반대 216표로 부결됐다.</p>
+<p>20일에는 상원 토론종결 표결도 56대42로 문턱을 넘지 못했다. 새 견제 장치가 해를 넘길 가능성이 커진 것은 우리에게도 부담이다.</p>
+<p>그래도 주한미군은 한반도만 지키는 군대가 아니다. 지난해 11월 한미 공동 설명자료에는 “북한을 포함하여, 동맹에 대한 모든 역내의 위협에 대한 미국의 재래식 억제 태세를 강화”한다는 문구가 들어갔다.</p>
+<p>철수 위협은 협상 지렛대다. 셈을 끝까지 하면 미국이 잃을 것도 적지 않다.</p>
+<h2>기술집약 부사관, 값싼 징병에서 제값 모병으로</h2>
+<p>21일 당정협의에서 국방부는 선택적 모병제를 내년부터 시행한다고 밝혔다. 징병제 틀은 그대로 두고, 입영 대상자가 18~21개월 현역병과 3년 복무 기술집약 부사관 가운데 고르게 한다.</p>
+<p>기술집약 부사관은 드론과 사이버, 위성 같은 첨단 장비를 운용하고 정비한다. 내년 하반기 3000명을 시작으로 2030년까지 5만명 안팎으로 늘린다는 목표다. 3년 복무는 군인사법을 고쳐야 가능하다.</p>
+<p>국방부는 단기복무 장려금을 1000만원에서 1200만원으로 올리고, 1500만원 규모 전역지원금 신설을 검토한다. 장기간부 도약적금 가입 대상에도 넣어, 본인이 매달 최대 30만원을 넣으면 정부가 같은 금액을 보탠다.</p>
+<p>국방부는 3년 동안 최대 1억원을 모을 수 있다고 설명했다. 매달 170만원가량을 저축하고 아직 정해지지 않은 전역지원금까지 받는다는 전제다.</p>
+<p>뜻은 작지 않다. 징병은 오랫동안 청년 시간을 시장값보다 훨씬 싸게 썼다. 선택적 모병제는 그 시간에 제값을 매기는 첫걸음이다. 군에서 익힌 기술이 전역 뒤 일자리로 이어지면 병역은 경력이 된다.</p>
+<p>한계도 뚜렷하다. SBS 보도는 3000명이 한 해 현역병 입대자 2%에도 못 미쳐 모병제라 부르기에는 무리라는 비판을 전했다. 전역 뒤 일자리로 잇는 설계와 예산이 뒤따르지 않으면 이름만 남는다.</p>
+<h2>중견 강국이 지킨 몫, 일하는 사람 밥상으로</h2>
+<p>한국은 올해 1~11월 수출 1조518억달러로 연간 수출 1조달러를 넘긴 세계 네 번째 나라가 됐다. 이 대통령은 회담장에서도 장기적으로 국방비를 국내총생산 대비 3.5%까지 늘리는 목표로 증액해 가고 있다고 말했다.</p>
+<p>무역적자 청구서를 받고도 핵잠·원자력 같은 안보 의제를 회담 테이블에 올렸다. 청구서 앞에서 버틸 힘을 갖춘 중견 강국이다.</p>
+<p>경제밥상은 그다음을 묻는다. 버텨서 지킨 몫은 누구 밥상에 오르나.</p>
+<p>반도체 흑자가 관세 청구서를 막는 데만 쓰이고 협력업체 노동자 임금과 납품 단가로 내려가지 않으면, 강국 힘은 밥상에 닿지 않는다.</p>
+<p>국방비 3.5% 목표도 마찬가지다. 늘어난 국방비는 일하는 사람들이 낸 세금이다. 그 돈이 무기 구매에만 쏠려서는 안 된다. 청년 부사관 처우와 전역 뒤 일자리로 흘러야 한다. 그래야 중견 강국 힘이 일하는 사람 몫이 된다.</p>
+<div class="refs" style="overflow-wrap:anywhere"><h3>참고문헌</h3><ul>
+<li>청와대 국가안보실, 위성락 국가안보실장 한미 정상회담 결과 브리핑, 2026.12.18(현지시간). 대한민국 정책브리핑 <a href="https://www.korea.kr/" target="_blank" rel="noopener">https://www.korea.kr/</a></li>
+<li>The White House, ‘President Trump Greets the President of the Republic of Korea’, 2026.12.18. <a href="https://www.whitehouse.gov/videos/president-trump-greets-the-president-of-the-republic-of-korea-2/" target="_blank" rel="noopener">https://www.whitehouse.gov/videos/president-trump-greets-the-president-of-the-republic-of-korea-2/</a></li>
+<li>산업통상부, ‘2026년 11월 수출입 동향’ 보도자료, 2026.12.1. <a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view" target="_blank" rel="noopener">https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view</a></li>
+<li>관세청, ‘2026년 11월 월간 수출입 현황(확정치)’, 2026.12.15. 관세청 수출입무역통계 <a href="https://tradedata.go.kr/" target="_blank" rel="noopener">https://tradedata.go.kr/</a></li>
+<li>외교부, ‘제12차 한미 방위비분담특별협정 협상 타결’ 대변인 브리핑, 2024.10.4. <a href="https://www.mofa.go.kr/www/brd/m_4078/view.do?seq=368685" target="_blank" rel="noopener">https://www.mofa.go.kr/www/brd/m_4078/view.do?seq=368685</a></li>
+<li>U.S. House of Representatives, Office of the Clerk, Roll Call 366, H.R. 11244 Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, 2026.12.16. <a href="https://clerk.house.gov/Votes/2026366" target="_blank" rel="noopener">https://clerk.house.gov/Votes/2026366</a></li>
+<li>대한민국 정책브리핑, ‘이재명 대통령과 도널드 트럼프 대통령 간 회담 공동 설명자료 전문’, 2025.11.14. <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148954739" target="_blank" rel="noopener">https://www.korea.kr/news/policyNewsView.do?newsId=148954739</a></li>
+<li>국방부 인력정책과, ‘국방부, 내년 선택적 모병제 추진…기술집약 부사관 신설’, 대한민국 정책브리핑, 2026.12.21. <a href="https://www.korea.kr/news/policyNewsList.do" target="_blank" rel="noopener">https://www.korea.kr/news/policyNewsList.do</a></li>
+</ul><h3>[사진 출처]</h3><ul>
+<li>[사진1] U.S. Army photo by Spc. Jack Ziercher, ‘Reclassing Medical’, DVIDS Photo ID 9539344, 2026.2, 퍼블릭 도메인. <a href="https://www.dvidshub.net/image/9539344/reclassing-medical" target="_blank" rel="noopener">https://www.dvidshub.net/image/9539344/reclassing-medical</a></li>
+<li>[사진2] U.S. Army photo by Sgt. Alexcia Rupert, ‘KATUSA Friendship Week 2026: Run’, DVIDS Photo ID 9738692, 2026.6.8, 퍼블릭 도메인. <a href="https://www.dvidshub.net/image/9738692/katusa-friendship-week-2026-run" target="_blank" rel="noopener">https://www.dvidshub.net/image/9738692/katusa-friendship-week-2026-run</a></li>
+</ul></div>
+</div>
+<div class="af">
+<h3>관련기사</h3><ul class="rel"><li><a href="ebap03.html">[경제밥상] 늘어난 나라 소득 198조원, 가계 밥상엔 22조원</a></li><li><a href="ebap02.html">[경제밥상] 수출 1조달러의 열매, 일하는 사람 밥상엔 얼마나</a></li><li><a href="ebap01.html">[경제밥상] 배당 48조원 시대의 밥상, 상위 1%에 몰린 숟가락</a></li><li><a href="pbap04.html">[정치밥상] 2004년 노무현 탄핵반대와 2026년 조희대 탄핵반대</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 편집국장</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#경제밥상</span><span>#한미정상회담</span><span>#무역적자</span><span>#주한미군</span><span>#방위비분담금</span><span>#국방수권법</span><span>#선택적모병제</span><span>#기술집약부사관</span><span>#중견강국</span><span>#AI경제저널</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+
+
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
