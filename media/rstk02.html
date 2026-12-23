@@ -1,0 +1,93 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>다섯 해 이어진 철도파업 고비, 교섭장 밖에 있던 결정권 · AI경제저널</title>
+<meta name="description" content="작년 파업 멈춘 정부 수정안, 올해 인력은 이행과제">
+<link rel="canonical" href="https://news.weminai.com/media/rstk02.html">
+<meta property="og:type" content="article"><meta property="og:title" content="다섯 해 이어진 철도파업 고비, 교섭장 밖에 있던 결정권">
+<meta property="og:description" content="작년 파업 멈춘 정부 수정안, 올해 인력은 이행과제">
+<meta property="og:url" content="https://news.weminai.com/media/rstk02.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/rstk02_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">철도</div>
+ <h1>다섯 해 이어진 철도파업 고비, 교섭장 밖에 있던 결정권</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.24</span><span class="dt">업데이트 2026.12.24 04:32</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>작년 파업 멈춘 정부 수정안, 올해 인력은 이행과제</p><p>ILO는 정기 협의 권고, 정부는 ‘구속력 없는 지침’</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 철도노조는 2022년부터 올해까지 해마다 파업을 하거나 예고했다. 지난해까지 네 해 모두 고비를 넘기는 과정에 정부나 국회가 나섰다. 총인건비와 성과급, 고속열차 운행처럼 정부가 정하는 일이 쟁점이었다.</p>
+<p>올해 한국철도공사(코레일) 노사의 합의안은 23일 조합원 찬성 78.42%로 가결됐다고 노조가 밝혔다. 파업은 피했지만 인력은 이행과제로 남았다. 코레일이 정원을 늘리려면 정부 심사를 거친다.</p>
+<figure><img src="img/rstk02_01.jpg" alt="코레일 경영진 50여명이 22일 대전 본사에서 열린 ‘2027 철도 대전환을 위한 경영진 워크숍’에서 내년 사업 추진 방안을 논의하고 있다." loading="lazy"><figcaption>코레일 경영진 50여명이 22일 대전 본사에서 열린 ‘2027 철도 대전환을 위한 경영진 워크숍’에서 내년 사업 추진 방안을 논의하고 있다.</figcaption></figure>
+<h2>네 해의 고비, 정부와 국회의 개입</h2>
+<p>2022년에는 통상임금 문제로 늘어난 수당이 주요 쟁점이었다. 노사는 파업을 예고한 12월 2일 새벽 합의했다. 기획재정부가 인건비 한도인 총인건비와 별도로 이 수당을 승인하기로 했다고 노조는 설명했다.</p>
+<p>2023년에는 노조가 수서행 KTX 운행을 요구하며 9월에 경고파업을 했다. 코레일은 그달 19일 노사정이 만나 고속철도 운영을 논의하기로 했다고 밝혔다. 노조는 다음 파업 일정을 중단했다.</p>
+<p>2024년 12월 5일 파업이 시작되자 코레일은 성과급은 정부와 협의할 문제라고 밝혔다. 노사는 11일 합의했다. 노조는 국회 국토교통위원장의 중재로 정부가 참여하는 연구용역을 하기로 했다고 밝혔다.</p>
+<figure><img src="img/rstk02_c1.png" alt="[도표 1] 철도노조 파업·파업 예고의 쟁점과 넘긴 과정, 2022~2026년. 자료 철도노조·기획재정부·한국철도공사, AI경제저널 정리." loading="lazy"><figcaption>[도표 1] 철도노조 파업·파업 예고의 쟁점과 넘긴 과정, 2022~2026년. 자료 철도노조·기획재정부·한국철도공사, AI경제저널 정리.</figcaption></figure>
+<h2>정부가 두 번 바꾼 성과급 기준</h2>
+<p>감사원은 코레일의 2019~2021년 성과급 기준이 정부 지침보다 높게 잡혔다고 지적했다. 정부는 2022년 12월 이 기준을 기본급의 80%까지 낮추는 계획을 세웠다. 노조는 100%를 요구하며 지난해 12월 파업을 예고했다.</p>
+<p>노조에 따르면 노사는 11일 정부의 해결 약속을 전제로 합의했다. 노조는 정부안이 90%라고 파악하고 23일 파업을 다시 예고했다. 정부가 22일 저녁 수정안을 내자 노사는 이튿날 새벽 또 합의했다.</p>
+<p>그날 오후 공공기관운영위원회는 성과급 기준을 2025~2026년 90%, 2027년부터 100%로 고쳤다. 직무급 도입이 전제였다. 기획재정부는 앞선 노사 합의가 이행되지 않아 성과급 체불 문제가 생겼다고 밝혔다.</p>
+<h2>올해 남은 인력, 증원 신청에 붙은 ‘2% 감축’</h2>
+<p>노사는 즉각적인 정원 반영과 중장기 충원을 공동목표 이행과제로 명문화했다고 노조는 밝혔다. 가결을 알린 글에 충원 인원수는 없다. 코레일이 10일 낸 잠정 합의 자료에도 인력 내용은 없다.</p>
+<p>노조에 따르면 재정경제부의 내년 정기증원 신청 양식은 정원의 2% 이상을 기준으로 감축할 인력을 찾도록 했다. 노조 자료를 보면 코레일은 이 기준을 빼도록 정부와 협의하겠다고 했다.</p>
+<p>이미 정해진 정원도 다 차지 않았다. 국토부 철도산업정보센터를 보면 올해 코레일 현원은 3만3265명으로 정원 3만3682명보다 417명 적다. 2024년에는 1562명 적었다(AI경제저널 계산).</p>
+<p>노조는 많게는 10명이 한방에서 자는 처소가 있다고 했다. 노조는 국가철도공단에도 교섭을 요구했다. 공단이 교섭 책임을 놓고 행정소송을 냈지만 이번 교섭에서 개선 약속을 받았다고 노조는 밝혔다.</p>
+<p>노조는 인력과 인건비를 쥔 정부가 교섭에 나오지 않는다고 했다. 정의경 국토부 제2차관은 11월 19일 비상수송대책 점검회의에서 신속한 노사 합의를 당부했다. 코레일 노사는 28차례 교섭한 끝에 합의했다.</p>
+<h2>정부 지침의 힘, 국제노동기구와 정부의 다른 판단</h2>
+<p>공공운수노조와 민주노총 등은 2022년 6월 국제노동기구(ILO)에 정부 지침이 단체교섭을 막는다고 진정했다. ILO 결사의자유위원회는 이듬해 6월 노조가 참여하는 정기 협의체계를 세우라고 권고했다.</p>
+<p>위원회는 지침이 법으로 강제되지는 않지만 단체교섭에서 실제로 효력을 내는 틀이라고 봤다. 최근 나온 지침이 겹쳐 단체교섭의 여지를 좁힌다고 우려했다.</p>
+<p>정부는 이 사건 답변에서 예산운용지침에 법적 구속력이 없다고 했다. 총인건비는 공공부문의 지나친 팽창과 방만한 경영을 막는 장치라고 했다. 지침을 따르지 않으면 경영평가에서 미흡 평가를 받을 뿐이라고 했다.</p>
+<h2>내년 총인건비 3.9%, 다시 정부가 정한 교섭 범위</h2>
+<p>공공기관운영법은 공기업의 정원과 예산에 관한 지침을 공공기관운영위원회가 정하도록 했다. 위원회는 지난 22일 내년 총인건비 인상률을 3.9%로 정했다.</p>
+<p>강철 철도노조 위원장은 “해마다 같은 문제를 요구하고, 같은 벽에 부딪히는 악순환”을 끊자며 산별노조 전환을 호소했다. 정부와 직접 교섭할 힘을 만들자는 제안은 찬성 43.82%로 부결됐다.</p>
+<p>지난해 공공기관운영위원회가 정한 성과급 기준 100%는 내년부터 적용된다. 올해 이행과제로 남은 인력 충원은 정부의 증원 심사를 앞두고 있다.</p>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="rstk01.html">철도파업, 싸움은 노사한테 맡기고 국토부는 뭐하나</a></li><li><a href="rsta06.html">경쟁 택한 유럽, 통합 택한 한국, 함께 내린 열차 요금</a></li><li><a href="hsr06.html">고속철도 통합 60일, 늘어난 승객 절반 넘게 수서축</a></li><li><a href="rst01.html">경인·수인선 인천 역 21곳 하루 평균 15만명 승차, 철도 노사 잠정합의로 10일 정상 운행</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#철도노조</span><span>#코레일</span><span>#철도파업</span><span>#총인건비</span><span>#공공기관운영위원회</span><span>#재정경제부</span><span>#성과급</span><span>#공공기관정원</span><span>#국제노동기구</span><span>#단체교섭</span></div>
+<div class="refs"><h3>참고문헌</h3><ul><li>&quot;상장공기업 별도 평가체계 도입, 공공기관 해외지사 일원화(K-마루) 추진, 철도공사 성과급 산정기준 조정&quot;, 기획재정부, 2025년 12월 23일, <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156736557" target="_blank" rel="noopener">https://www.korea.kr/briefing/pressReleaseView.do?newsId=156736557</a></li><li>&quot;공공기관운영위원회, 민간위원장 주재 첫 회의 개최&quot;, 재정경제부, 2026년 12월 23일, <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795119" target="_blank" rel="noopener">https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795119</a></li><li>국가법령정보센터, &quot;공공기관의 운영에 관한 법률&quot; 제50조(경영지침), 2026년 10월 2일 시행, <a href="https://www.law.go.kr/법령/공공기관의운영에관한법률" target="_blank" rel="noopener">https://www.law.go.kr/법령/공공기관의운영에관한법률</a></li><li>&quot;기관별 인원현황&quot;(2026년), 국토교통부 철도산업정보센터, 2026년 12월 24일 확인, <a href="https://www.kric.go.kr/jsp/industry/rss/operatingReportList.jsp?q_fdate=2026" target="_blank" rel="noopener">https://www.kric.go.kr/jsp/industry/rss/operatingReportList.jsp?q_fdate=2026</a></li><li>&quot;제403차 결사의자유위원회 보고서&quot;(403rd Report of the Committee on Freedom of Association) 제3430호 사건(대한민국), 국제노동기구, 2023년 6월, <a href="https://www.ilo.org/resource/es/gb/gb348/403rd-report-committee-freedom-association" target="_blank" rel="noopener">https://www.ilo.org/resource/es/gb/gb348/403rd-report-committee-freedom-association</a></li><li>&quot;[참고] 철도노조 파업(12.2) 대비 비상수송대책 시행&quot;, 국토교통부, 2022년 12월 1일, <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156540103" target="_blank" rel="noopener">https://www.korea.kr/briefing/pressReleaseView.do?newsId=156540103</a></li><li>&quot;[차관동정] 정의경 제2차관, ‘국민 불편이 없도록 신속한 노사합의와 철저한 대비 필요’&quot;, 국토교통부, 2026년 11월 19일, <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789971" target="_blank" rel="noopener">https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789971</a></li><li>&quot;한국철도공사, 노사정이 만나 대화하기로 협의&quot;, 한국철도공사, 2023년 9월 19일, <a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=19780" target="_blank" rel="noopener">https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=19780</a></li><li>&quot;[보도참고자료] (12.5 전국철도노동조합 파업 관련) 코레일은 철도 안전을 최우선으로 지키겠습니다&quot;, 한국철도공사, 2024년 12월 5일, <a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=23835" target="_blank" rel="noopener">https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=23835</a></li><li>&quot;[보도참고자료] 코레일 노사, 임금교섭 타결…안전 최우선으로 열차 운행 단계적 정상화&quot;, 한국철도공사, 2024년 12월 11일, <a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=23849" target="_blank" rel="noopener">https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=23849</a></li><li>&quot;[보도참고] 철도노조 파업 유보 … 코레일, 오늘(12.23) 모든 열차 정상 운행&quot;, 한국철도공사, 2025년 12월 23일, <a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=25948" target="_blank" rel="noopener">https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=25948</a></li><li>&quot;코레일, 철도노조 파업 대비 비상수송체계 돌입&quot;, 한국철도공사, 2026년 12월 9일, <a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27672" target="_blank" rel="noopener">https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27672</a></li><li>&quot;코레일 노사, 임금·단체협약 잠정 합의…10일 열차 정상 운행&quot;, 한국철도공사, 2026년 12월 10일, <a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27675" target="_blank" rel="noopener">https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27675</a></li></ul><h4>[사진 출처]</h4><ul><li>[사진 1] 한국철도공사 보도자료 “코레일, 2027년을 ‘철도 대전환 원년’ 으로”(2026년 12월 22일) 붙임 사진, <a href="https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27750" target="_blank" rel="noopener">https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&amp;key=911&amp;nttNo=27750</a></li></ul></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
+
