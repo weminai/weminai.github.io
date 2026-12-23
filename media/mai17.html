@@ -1,0 +1,100 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[해양 AI 융복합⑰] 북극 얼음 AI 예측, 두께는 현장 실측 · AI경제저널</title>
+<meta name="description" content="유빙에 5시간 멈춘 배, 최대 30일 앞 얼음 예측">
+<link rel="canonical" href="https://news.weminai.com/media/mai17.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[해양 AI 융복합⑰] 북극 얼음 AI 예측, 두께는 현장 실측">
+<meta property="og:description" content="유빙에 5시간 멈춘 배, 최대 30일 앞 얼음 예측">
+<meta property="og:url" content="https://news.weminai.com/media/mai17.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/mai17_03.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">해양</div>
+ <h1>[해양 AI 융복합⑰] 북극 얼음 AI 예측, 두께는 현장 실측</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.23</span><span class="dt">업데이트 2026.12.23 20:46</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+  <div class="subs"><p>유빙에 5시간 멈춘 배, 최대 30일 앞 얼음 예측</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 2026년 8월 31일 밤 10시24분(선내 시각)이었다. 컨테이너선 팬스타 아크로호가 북극 축치해에서 주기관(배를 움직이는 엔진)을 멈췄다. 배 앞쪽에 유빙(떠다니는 얼음)이 깔렸다. 밤이라 앞도 잘 보이지 않았다. 배는 5시간을 기다린 뒤 다시 움직였다.</p>
+<p>해양수산부(해수부)가 낸 운항 분석 자료에 적힌 기록이다. 해수부는 북극항로가 수에즈 운하를 지날 때보다 약 10일 덜 걸린다고 밝혔다.</p>
+<p>국내 연구진은 북극 얼음 분포를 최대 30일 앞서 예측하는 인공지능(AI)을 개발했다. 두께는 예측 값에 들어 있지 않다. 극지연구소가 북극에 가서 쟀다.</p>
+<h2>레이더로 가르기 어려운 얼음 두께</h2>
+<p>팬스타 아크로호는 우리 선사 컨테이너선으로는 처음 북극항로를 거쳐 유럽을 왕복했다. 8월 22일 부산항을 떠나 10월 11일 돌아왔다. 북극해를 지나는 데 갈 때 6일 10시간, 올 때 5일 20시간이 걸렸다.</p>
+<p>해수부는 유빙으로 항해에 지장을 받은 것은 축치해 한 번이라고 밝혔다. 쇄빙선(얼음을 깨는 배) 없이 안전하게 지날 가능성도 검증했다고 했다.</p>
+<figure><img src="img/mai17_01.jpg" alt="2026년 9월 1일 유빙 사이를 지나는 팬스타 아크로호. 5시간 대기 뒤 항해를 재개한 모습이다(해양수산부)" loading="lazy"><figcaption>2026년 9월 1일 유빙 사이를 지나는 팬스타 아크로호. 5시간 대기 뒤 항해를 재개한 모습이다(해양수산부)</figcaption></figure>
+<p>해수부가 12월 10일 낸 분석 자료에는 레이더 한계가 적혀 있다. 레이더는 얼음 분포를 보여 주지만 크기와 두께는 구분하기 어렵다. 그래서 눈으로 함께 살폈다. 8월 31일 밤에는 시야가 나빠 멈춰 기다렸다.</p>
+<p>북위 70도 위에서는 기존 해상 위성통신이 불안정해 저궤도 위성통신망으로 연락을 이어 갔다. 선원들은 극지 전문 교육을 받았고 북극해에서는 선교(배를 모는 곳) 당직을 강화했다.</p>
+<figure><img src="img/mai17_02.jpg" alt="2026년 8월 31일 밤 10시24분 팬스타 아크로호 레이더 화면. 주기관을 멈춘 시점으로 전방에 유빙대가 잡혔다(해양수산부)" loading="lazy"><figcaption>2026년 8월 31일 밤 10시24분 팬스타 아크로호 레이더 화면. 주기관을 멈춘 시점으로 전방에 유빙대가 잡혔다(해양수산부)</figcaption></figure>
+<h2>뱃길 열리는 날, AI 예측 오차 4.5일</h2>
+<p>울산과학기술원(UNIST) 임정호 교수팀이 개발한 AI 모델 이름은 아이스네스트다. 한국수자원공사, 캐나다 매니토바대와 함께 만들었다. 위성 자료와 기온, 해수면 온도, 바람을 학습했다. 가로·세로 6.25㎞ 구역마다 얼음 분포를 하루 단위로 내놓는다.</p>
+<p>쇄빙선이 아닌 일반 선박은 얼음 변화를 미리 알아야 출항 시기와 경로를 정할 수 있다. 연구팀은 학습에 쓰지 않은 2020~2023년 자료로 모델을 검증했다. 얼음 유무와 경계 위치를 기존 계절 예측 모델보다 정확하게 예측했다고 밝혔다.</p>
+<p>연구팀은 북동항로(러시아 북쪽 뱃길)를 모의 항해했다. 배가 지날 수 있는 첫날을 예측한 값은 평균 4.5일 어긋났다. 비교한 영국 기상청 모델은 10.75일 어긋났다. 논문은 9월 국제학술지에 실렸다.</p>
+<p>아이스네스트가 예측하는 값은 얼음이 바다를 덮은 비율이다. 연구팀은 실제 운항에 쓰려면 얼음 두께와 이동 방향·속도, 파도도 함께 고려해야 한다고 밝혔다.</p>
+<h2>인천 극지연구소가 북극에서 잰 두께</h2>
+<p>인천 송도 극지연구소의 쇄빙연구선 아라온호는 83일 북극 탐사를 마치고 10월 1일 광양항에 돌아왔다. 진경 박사 연구팀은 이번 탐사에서 해빙(바다얼음) 두께와 물리적 특성을 직접 관측했다.</p>
+<figure><img src="img/mai17_03.jpg" alt="2026년 8월 1일 북극 해빙 위에서 작업하는 탐사대원들과 쇄빙연구선 아라온호(극지연구소)" loading="lazy"><figcaption>2026년 8월 1일 북극 해빙 위에서 작업하는 탐사대원들과 쇄빙연구선 아라온호(극지연구소)</figcaption></figure>
+<p>이번 관측은 해수부와 극지연구소가 추진하는 북극항로 예측기술 개발 사업의 첫 현장 조사다. 배에서 잰 자료를 위성 자료, 예측 모델과 묶어 항로 위험을 예측하는 사업이다. 극지연구소는 이번 자료를 해빙과 항로 위험을 예측하는 AI 개발에 쓸 계획이다.</p>
+<p>극지연구소는 아이스네스트가 나오기 전인 지난해 12월 기획연구 보고서에서 얼음을 정밀하게 예측할 국내 기술 기반이 매우 취약하다고 진단했다. 독자 해빙 모델을 체계적으로 개발한 사례가 없다고 적었다.</p>
+<p>신형철 극지연구소장은 10월 “안전한 북극항로 운영에 필요한 자료를 한 국가나 기관이 단독으로 확보하는 것은 불가능하다”고 말했다.</p>
+<h2>정부안 시범운항 125억원, 데이터 23억원</h2>
+<p>해수부는 내년 예산 정부안에 북극항로 장기 개척 대비 사업비 169억원을 새로 넣었다. 이 가운데 시범운항 지원 등이 125억원, 북극 관련 데이터 축적 등이 23억원이다. 해수부는 12월 10일 시범운항 추진 등에 쓸 169억원을 확보했다고 밝혔다.</p>
+<p>정부안에서 극지연구소 예측기술 개발비는 올해 29억원에서 31억원으로 늘었다. 북극해 해빙·해양·해저 환경변화 연구에는 115억원이 새로 들어갔다.</p>
+<figure><img src="img/mai17_c1.png" alt="2027년 해양수산부 정부 예산안의 북극항로 운항·데이터·협력과 얼음 연구 주요 사업(해양수산부 자료, 경세제민 AI·경제 연구소 작성)" loading="lazy"><figcaption>2027년 해양수산부 정부 예산안의 북극항로 운항·데이터·협력과 얼음 연구 주요 사업(해양수산부 자료, 경세제민 AI·경제 연구소 작성)</figcaption></figure>
+<h2>내년 시범운항 2~3회, 2월 선사 공모</h2>
+<p>올해 항해에서 화물 적재율은 화물이 든 컨테이너 기준으로 16%였다. 해수부는 영업 기간 부족 등을 까닭으로 들었다.</p>
+<p>수에즈 운하를 지나거나 희망봉을 도는 남방항로 적재율은 통상 약 61.4%다. 해수부는 같은 크기 배로도 짐을 그만큼 싣고 유가가 평시로 돌아오면 비용을 메울 매출을 올릴 수 있다고 분석했다.</p>
+<p>해수부는 지난해 12월 러시아 제재를 북극항로 변수로 들었다. 제재가 풀리면 북동항로 수송을 늘리겠다고 했다. 제재가 이어지면 북서항로(캐나다 북쪽 뱃길) 시범운항 같은 대안을 검토하겠다고 했다.</p>
+<p>북극항로법은 12월 17일 시행됐다. 내년부터 운영할 북극항로종합지원센터는 운항·물류 데이터를 모으고 최적항로를 알리는 일을 맡는다.</p>
+<p>12월 17일 한성숙 국무총리는 부산에서 첫 북극항로위원회를 열었다. 한 총리는 “수출입 화물의 99.7%를 바다로 실어 나르는 우리나라에게 있어 안정적인 해상공급망 확보는 무엇보다 중요하다”고 강조했다.</p>
+<p>정부는 12월 22일 올해 한 번이던 시범운항을 내년 2~3회로 늘린다고 발표했다. 화물 수요와 선박 확보, 국제관계에 따라 조정한다. 해수부는 2월에 선사를 공모해 3월에 뽑고 8~10월에 배를 띄울 계획이다.</p>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="mai16.html">[해양 AI 융복합⑯] 주기관 제어시스템 사이버 공격 가정한 민·관·군 훈련과 선박 사이버안전 법제화 계획</a></li><li><a href="sea03.html">북극항로 개방, 국내외 논문 넷이 잰 정기선 이윤·배출·항만 효율</a></li><li><a href="mai15.html">[해양 AI 융복합⑮] 원격운항자 국가자격 신설 과제와 줄어드는 한국인 선원</a></li><li><a href="mai13.html">[해양 AI 융복합⑬] 2032년 1단계 9선석 진해신항, 2조원 장비와 단일 운영사로 짜는 피지컬 AI 항만</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#북극항로</span><span>#북극항로법</span><span>#해빙예측</span><span>#아이스네스트</span><span>#극지연구소</span><span>#아라온호</span><span>#팬스타아크로호</span><span>#시범운항</span><span>#북극항로위원회</span><span>#해양AI융복합</span></div>
+<div class="refs"><h3>참고문헌</h3><ul><li>해양수산부, &quot;북극항로 시대 열 범정부 컨트롤타워 첫 가동&quot;(붙임 안건1·안건2 주요 내용), 2026년 12월 17일. <a href="https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69941&amp;menuSeq=971&amp;bbsSeq=10" target="_blank" rel="noopener">https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69941&amp;menuSeq=971&amp;bbsSeq=10</a></li><li>해양수산부, &quot;북극항로 시범운항으로 북극해 운항의 핵심 데이터 축적&quot;(참고2 축치해 유빙 현황), 2026년 12월 10일. <a href="https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69816&amp;menuSeq=971&amp;bbsSeq=10" target="_blank" rel="noopener">https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69816&amp;menuSeq=971&amp;bbsSeq=10</a></li><li>해양수산부, &quot;&#x27;바다에서 여는 대한민국의 새로운 성장&#x27; 2027년 해수부 정부 예산안 8.3조 원 편성&quot;(참고 주요 사업 반영 현황), 2026년 9월 2일 조간. <a href="https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=68462&amp;menuSeq=971&amp;bbsSeq=10" target="_blank" rel="noopener">https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=68462&amp;menuSeq=971&amp;bbsSeq=10</a></li><li>해양수산부, &quot;북극항로 시대로의 대도약, 민생경제 활력, 대한민국 균형성장 실현&quot;(2026년도 업무계획), 2025년 12월 23일. <a href="https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=64262&amp;menuSeq=971&amp;bbsSeq=10" target="_blank" rel="noopener">https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=64262&amp;menuSeq=971&amp;bbsSeq=10</a></li><li>북극항로 활용 촉진 및 연관산업 육성에 관한 특별법(법률 제21823호, 2026년 12월 17일 시행) 제2조·제14조, 국가법령정보센터. <a href="https://www.law.go.kr/법령/북극항로활용촉진및연관산업육성에관한특별법" target="_blank" rel="noopener">https://www.law.go.kr/법령/북극항로활용촉진및연관산업육성에관한특별법</a></li><li>극지연구소, &quot;아라온호 17번째 북극 탐사 완료, 북극 변화 관측과 항로 실측 성과&quot;, 2026년 10월 1일. <a href="https://www.kopri.re.kr/kopri/html/comm/0402.html?mode=V&amp;no=d70409081e4e1417b0d2ba3bdfc9cf2d" target="_blank" rel="noopener">https://www.kopri.re.kr/kopri/html/comm/0402.html?mode=V&amp;no=d70409081e4e1417b0d2ba3bdfc9cf2d</a></li><li>극지연구소, &quot;극지연, 북극써클총회서 북극항로 국제협력 본격화&quot;, 2026년 10월 13일. <a href="https://www.kopri.re.kr/kopri/html/comm/0402.html?mode=V&amp;no=3c99bc8e608e66384f0c8dedf8647a61" target="_blank" rel="noopener">https://www.kopri.re.kr/kopri/html/comm/0402.html?mode=V&amp;no=3c99bc8e608e66384f0c8dedf8647a61</a></li><li>울산과학기술원(UNIST), &quot;“해빙 분포 30일 앞서 예측” ... 북극항로 운항 돕는 AI 개발&quot;, 2026년 12월 8일 게시, UNIST 뉴스센터. <a href="https://www.unist.ac.kr/unist/center/resualt.do?mode=view&amp;articleNo=312299" target="_blank" rel="noopener">https://www.unist.ac.kr/unist/center/resualt.do?mode=view&amp;articleNo=312299</a></li><li>관계부처 합동, &quot;2027년 경제정책방향&quot;(북극항로 시범운항 다변화 및 확대), 재정경제부, 2026년 12월 22일. <a href="https://www.mofe.go.kr/com/cmm/fms/FileDown.do?atchFileId=ATCH_000000000033447&amp;fileSn=3" target="_blank" rel="noopener">https://www.mofe.go.kr/com/cmm/fms/FileDown.do?atchFileId=ATCH_000000000033447&amp;fileSn=3</a></li><li>해양수산부, &quot;대한민국, 북극항로 시대를 열다! 첫 컨테이너선 시범운항을 마치고 부산으로&quot;, 2026년 10월 13일. <a href="https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=68989&amp;menuSeq=971&amp;bbsSeq=10" target="_blank" rel="noopener">https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=68989&amp;menuSeq=971&amp;bbsSeq=10</a></li><li>진경, 「북극항로 운영 위한 실측 기반 통합 예측기술 개발 위한 기획연구」, 극지연구소, 2025년 12월 31일. <a href="https://repository.kopri.re.kr/handle/201206/16895" target="_blank" rel="noopener">https://repository.kopri.re.kr/handle/201206/16895</a></li><li>Choo, M., Kim, Y. J., Lee, G., Chung, I., Stroeve, J., Im, J., &quot;Nested generative downscaling of passive microwave satellite data for navigation-scale Arctic sea ice forecasting&quot;, 『ISPRS Journal of Photogrammetry and Remote Sensing』 242권, 2026년, 680~697쪽. <a href="https://doi.org/10.1016/j.isprsjprs.2026.09.021" target="_blank" rel="noopener">https://doi.org/10.1016/j.isprsjprs.2026.09.021</a></li></ul><h4>사진 출처</h4><ul><li>[사진1] 해양수산부, &quot;축치해 유빙 구역: 레이더 화면과 육안 관측(8/31~9/1)&quot; ③, 2026년 12월 10일 보도자료 참고2, 공공기관 보도자료 사진(출처 표시)</li><li>[사진2] 같은 자료 ①, 공공기관 보도자료 사진(출처 표시)</li><li>[사진3] 극지연구소, 2026년 10월 1일 보도자료 붙임1 &quot;아라온호 북극항해 현장활동 모습&quot;, 촬영 2026년 8월 1일(사진 파일 정보), 공공기관 보도자료 사진(출처 표시)</li><li>[도표1] 경세제민 AI·경제 연구소 작성. 자료 해양수산부 2027년 정부 예산안(2026년 9월 2일 조간) 첨부 표</li></ul></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p>
+</div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
+
