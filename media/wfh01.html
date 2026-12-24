@@ -1,0 +1,95 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>재택근무 논문 네 편, 중국 콜센터 성과 13% 증가·미국 4% 감소 · AI경제저널</title>
+<meta name="description" content="국내 한 기업 단순 업무 직원 실적 약 20% 증가">
+<link rel="canonical" href="https://news.weminai.com/media/wfh01.html">
+<meta property="og:type" content="article"><meta property="og:title" content="재택근무 논문 네 편, 중국 콜센터 성과 13% 증가·미국 4% 감소">
+<meta property="og:description" content="국내 한 기업 단순 업무 직원 실적 약 20% 증가">
+<meta property="og:url" content="https://news.weminai.com/media/wfh01.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/wfh01_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">경제</div>
+ <h1>재택근무 논문 네 편, 중국 콜센터 성과 13% 증가·미국 4% 감소</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.24</span><span class="dt">업데이트 2026.12.24 11:47</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>국내 한 기업 단순 업무 직원 실적 약 20% 증가</p><p>중국·미국 재택 직원 승진 불리</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 고용노동부는 지난 3일 서울에서 연 실노동시간 단축 로드맵 성과공유회에서 워라밸+4.5 프로젝트 참여기업이 347곳으로 목표 220곳의 157.7%라고 밝혔다. 참여 사업장의 70.3%는 50인 이하이고, 인천 사업장은 15곳이다.</p>
+<p>김영훈 장관은 인사말씀에서 내년 지원 목표를 220곳에서 310곳으로 늘린다고 밝혔다. 야간 노동시간 단축 지원도 새로 만들겠다고 했다. 내년 목표는 올해 참여 실적 347곳보다 적다.</p>
+<p>김종진 일하는시민연구소 소장(이행점검단 부단장)은 이 자리에서 효과성 분석 연구 결과를 내놨다. 정부 지원으로 중소 제조업체도 노동시간을 줄였고 노동자 건강과 경영 성과도 좋아졌다는 내용이다.</p>
+<figure><img src="img/wfh01_01.jpg" alt="지난 3일 서울 HJ 비즈니스센터 광화문점에서 열린 고용노동부의 실노동시간 단축 로드맵 성과공유회에서 참석자들이 기념사진을 찍고 있다." loading="lazy"><figcaption>지난 3일 서울 HJ 비즈니스센터 광화문점에서 열린 고용노동부의 실노동시간 단축 로드맵 성과공유회에서 참석자들이 기념사진을 찍고 있다.</figcaption></figure>
+<p>국가데이터처의 2026년 8월 근로형태별 부가조사를 보면 유연근무제 활용률은 임금노동자의 16.9%로 1년 전보다 0.6%포인트 높다. 그러나 활용자 가운데 재택·원격근무제를 쓴다는 응답은 13.6%(중복응답)로 0.6%포인트 낮다. 임금노동자 2252만6000명에 두 비율을 곱해 어림하면 약 52만명이다(AI경제저널 계산).</p>
+<p>일하는 장소가 성과를 바꾸는지는 국내외 실증논문 네 편이 다룬다. 자료는 중국과 미국의 콜센터, 미국 특허상표청, 국내 신용·기술평가 기업에서 나온다.</p>
+<h2>중국 콜센터 실험, 성과 13%·이직률 절반</h2>
+<p>미국 스탠퍼드대 니컬러스 블룸(Nicholas Bloom) 등 4명의 논문이다. 2015년 2월 『The Quarterly Journal of Economics』에 실렸다. 공동저자 제임스 량(James Liang)은 씨트립(Ctrip) 공동창업자로, 실험 당시 비상임 회장이었다.</p>
+<p>중국 여행사 씨트립의 상하이 콜센터 항공권·호텔 예약 부서 직원 994명 가운데 503명이 주 4일 재택을 원했다. 이 가운데 입사 6개월 이상에 집에 초고속 인터넷과 따로 일할 공간이 있는 사람은 249명이다.</p>
+<p>249명은 추첨으로 나뉘었다. 짝수 날짜에 태어난 사람은 주 4일 재택, 홀수는 사무실이다. 2010년 12월부터 9개월 동안 재택 집단의 성과는 13% 늘었다.</p>
+<p>9%포인트는 휴식·휴가·병가가 줄어 근무 중 통화 대기 시간이 늘어난 몫이다. 나머지 4%포인트는 분당 통화가 늘어난 몫이다.</p>
+<p>9개월 동안 회사를 떠난 비율은 재택 17%, 사무실 35%다. 성과를 통제하면 재택 직원의 승진율은 약 50% 낮다. 연구진은 이 효과가 통계적으로 약하게 유의하다고 적었다.</p>
+<p>실험 뒤 회사는 재택을 모든 직원에게 열고, 실험 참가자에게는 다시 고르게 했다. 참가자의 절반 넘게 선택을 바꿨고, 재택 이득은 22%로 커졌다.</p>
+<h2>미국 콜센터, 원격 직원 통화 12% 격차</h2>
+<p>나탈리아 이매뉴얼(Natalia Emanuel)과 에마 해링턴(Emma Harrington)의 논문이다. 2024년 10월 『American Economic Journal: Applied Economics』에 실렸다. 게재본에 적힌 소속은 각각 뉴욕연방준비은행과 미국 버지니아대다.</p>
+<p>연구진은 미국 포천 500대 기업 콜센터 자료를 썼다. 코로나19로 사무실이 닫힐 때 원격 직원 344명과 사무실 직원 1592명이 같은 대기열의 전화를 받았다. 코로나19 전 원격 직원의 시간당 통화 처리는 사무실 직원보다 12% 적었다.</p>
+<p>2020년 사무실이 문을 닫은 뒤 원래 사무실 직원의 시간당 통화는 이미 원격이던 직원에 견줘 4% 줄었다. 모두 집에서 일한 뒤에도 8% 격차가 남았다. 이중차분 추정에서 원격근무는 월 승진율을 4.1%포인트(67.5%) 낮춘다.</p>
+<p>연구진은 격차의 3분의 1이 원격근무 자체에서 나온다고 분석했다. 나머지 3분의 2는 덜 생산적인 직원이 원격 일자리를 고른 결과로 봤다.</p>
+<h2>미국 특허심사관, 처리 건수 4.4% 증가</h2>
+<p>미국 하버드경영대학원 프리트위라지 초두리(Prithwiraj Choudhury) 등 3명의 논문이다. 2021년 4월 『Strategic Management Journal』에 실렸다.</p>
+<p>미국 특허상표청은 2012년 1월 사는 곳까지 고를 수 있는 어디서나 근무(work-from-anywhere) 제도를 도입했다. 재택근무에서 이 제도로 옮기는 시기는 노사 협상으로 정한 월별 정원에 따라 달랐다.</p>
+<p>옮긴 심사관의 월 처리 건수는 0.574건(4.4%) 늘었고, 재작업은 늘지 않았다. 표본의 월평균 처리 건수는 12.97건이다. 연구진은 이 효과가 어디서나 근무를 스스로 고른 심사관의 결과라고 밝혔다.</p>
+<p>연구진의 단순 가정에 따른 추산으로는 4.4% 증가를 특허상표청의 연간 수수료 30억달러에 적용하면 비용 증가 없이 약 1억3200만달러가 늘어난다.</p>
+<h2>국내 한 기업, 단순 업무 직원 실적 20%</h2>
+<p>김재영(한성대 대학원 경영학과)·이동주(한성대 사회과학부 교수)가 2024년 3월 『아태비즈니스연구』에 실은 논문이다.</p>
+<p>연구 대상은 2020년 재택근무를 도입한 국내 신용·기술평가 기업 직원 81명이다. 기간은 2021년 3월부터 63주다. 근무 방식은 보안프로그램 접속 기록에서 뽑았다.</p>
+<p>전화 상담과 자료 입력을 맡은 지원 부문은 49명이다. 이들은 주 5일 모두 재택하면 5일 모두 사무실에서 일할 때보다 실적이 약 20% 많다. 이 차이는 통계적으로 유의하다. 신용·기술평가 보고서를 쓰는 평가 부문 32명은 통계적으로 의미 있는 차이가 없다.</p>
+<p>연구진은 고정효과모형으로는 시간에 따라 바뀌는 요인을 통제할 수 없다고 한계를 적었다. 보고서 건수로는 품질을 충분히 반영하기 어렵다고도 밝혔다.</p>
+<p>네 연구의 표본은 콜센터 상담원과 특허심사관, 국내 한 기업 직원 81명이다. 이매뉴얼·해링턴은 모든 기업이 원격 일자리를 내면 기업 모두가 나아질 수 있다고 분석했다. 다만 개별 기업은 덜 생산적인 노동자가 몰릴 것을 꺼려 원격 일자리를 내지 않을 수 있다고 봤다.</p>
+</div>
+ <div class="af">
+<h3>관련기사</h3><ul class="rel"><li><a href="lab05.html">노동 몫 줄어든 원천, 기계값·이윤 폭·집값 셋으로 갈린다</a></li><li><a href="lab04.html">[경제] 최저임금 16.4% 오른 해, 고령 노동자 인지점수 떨어졌다</a></li><li><a href="rest01.html">4시간 근무일 휴게 없이 퇴근 10일 시행, 노동자가 요청할 때만</a></li><li><a href="lhw01.html">장시간 노동 우려 사업장 100곳 감독해 50곳 적발, 연장근로 한도 위반 42곳</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#재택근무</span><span>#원격근무</span><span>#유연근무제</span><span>#생산성</span><span>#현장실험</span><span>#승진</span><span>#콜센터</span><span>#특허심사</span><span>#근로형태별부가조사</span><span>#실증논문</span></div>
+<div class="refs"><h3>참고문헌</h3><ul><li>Bloom, N., Liang, J., Roberts, J., &amp; Ying, Z. J., 「Does Working from Home Work? Evidence from a Chinese Experiment」, 『The Quarterly Journal of Economics』 130(1), Oxford University Press, 2015.2, 165~218쪽. <a href="https://doi.org/10.1093/qje/qju032" target="_blank" rel="noopener">https://doi.org/10.1093/qje/qju032</a></li><li>Emanuel, N., &amp; Harrington, E., 「Working Remotely? Selection, Treatment, and the Market for Remote Work」, 『American Economic Journal: Applied Economics』 16(4), American Economic Association, 2024.10, 528~559쪽. <a href="https://doi.org/10.1257/app.20230376" target="_blank" rel="noopener">https://doi.org/10.1257/app.20230376</a></li><li>Choudhury, P., Foroughi, C., &amp; Larson, B., 「Work-from-anywhere: The productivity effects of geographic flexibility」, 『Strategic Management Journal』 42(4), Wiley, 2021.4, 655~683쪽. <a href="https://doi.org/10.1002/smj.3251" target="_blank" rel="noopener">https://doi.org/10.1002/smj.3251</a></li><li>김재영·이동주, 「재택근무가 업무 생산성에 미치는 영향과 업무 특성의 조절 효과: 대규모 현장 데이터를 활용한 실증 분석」, 『아태비즈니스연구』 15(1), 강원대학교 경영경제연구소, 2024.3, 113~129쪽. <a href="https://doi.org/10.32599/apjb.15.1.202403.113" target="_blank" rel="noopener">https://doi.org/10.32599/apjb.15.1.202403.113</a></li><li>"“노동시간은 줄고, 성과는 커졌다” 노사정, 실노동시간 단축 로드맵 착실히 이행", 고용노동부, 2026.12.3, <a href="https://eiec.kdi.re.kr/policy/materialView.do?num=290707" target="_blank" rel="noopener">https://eiec.kdi.re.kr/policy/materialView.do?num=290707</a></li><li>"2026년 8월 경제활동인구조사 근로형태별 부가조사 결과", 국가데이터처, 2026.10.21, <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785968" target="_blank" rel="noopener">https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785968</a></li></ul><h4>[사진 출처]</h4><ul><li>[사진1] 고용노동부 포토 "노동시간은 줄고, 성과는 커졌다"(2026.12.14 게시, 2026.12.3 행사), <a href="https://www.moel.go.kr/cyber/data/photo/multiPhotoView.do?bbs_seq=20261200586" target="_blank" rel="noopener">https://www.moel.go.kr/cyber/data/photo/multiPhotoView.do?bbs_seq=20261200586</a></li></ul></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
+
