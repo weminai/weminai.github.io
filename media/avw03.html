@@ -1,0 +1,99 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>새해 지속가능항공유 1%, 항공료는 0.2~0.6% 상승 계산 · AI경제저널</title>
+<meta name="description" content="의무 담은 두 법안은 국회에, 시행일 내년 12월">
+<link rel="canonical" href="https://news.weminai.com/media/avw03.html">
+<meta property="og:type" content="article"><meta property="og:title" content="새해 지속가능항공유 1%, 항공료는 0.2~0.6% 상승 계산">
+<meta property="og:description" content="의무 담은 두 법안은 국회에, 시행일 내년 12월">
+<meta property="og:url" content="https://news.weminai.com/media/avw03.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/avw03_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">항공</div>
+ <h1>새해 지속가능항공유 1%, 항공료는 0.2~0.6% 상승 계산</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.24</span><span class="dt">업데이트 2026.12.24 11:33</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>의무 담은 두 법안은 국회에, 시행일 내년 12월</p><p>승객이 더 낼 뜻은 평균 1만58원 추정</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 정부는 국내 공항에서 국제선에 넣는 항공유에 지속가능항공유(SAF)를 1% 섞는 의무를 2027년 시작하겠다고 지난해 9월 밝혔다. 새해가 여드레 남은 24일, 의무의 근거를 담아 지난달 나온 두 법안은 국회 상임위원회에 머물러 있다.</p>
+<p>지속가능항공유는 폐식용유나 생활폐기물 같은 원료로 만든 연료다. 비행기를 고치지 않고 쓸 수 있다. 값은 논문에 따라 일반 항공유의 2배에서 5배까지다.</p>
+<p>인천국제공항공사는 지난 21일 내년 인천공항 국제선 여객을 올해보다 5.6% 많은 약 8299만명으로 전망했다. 비싼 연료 값을 항공사와 승객이 어떻게 나눠 내는지 국내외 논문 다섯 편을 맞대어 봤다.</p>
+<figure><img src="img/avw03_01.jpg" alt="국산 지속가능항공유를 넣은 첫 상용운항 기념식이 2024년 8월 30일 인천공항에서 열렸다. 대한항공 인천~하네다 노선에 1%를 섞은 연료를 썼다." loading="lazy"><figcaption>국산 지속가능항공유를 넣은 첫 상용운항 기념식이 2024년 8월 30일 인천공항에서 열렸다. 대한항공 인천~하네다 노선에 1%를 섞은 연료를 썼다.</figcaption></figure>
+<h2>연료 값 1% 오르면 한국 항공료 0.2~0.3% 상승</h2>
+<p>김형건 강원대 교수는 지난해 『한국항공경영학회지』에 항공유 가격이 국제 항공료에 반영되는 정도를 분석해 실었다. 2003년 1월부터 2025년 7월까지 달마다 나온 자료를 썼다.</p>
+<p>항공유 값이 1% 오르면 항공료는 장기적으로 0.295% 올랐다. 단기 영향은 미미했다. 관계가 가장 안정된 2010~2019년에는 0.2% 안팎이었다. 코로나19 때는 이 관계가 한때 무너졌다.</p>
+<p>지속가능항공유 값을 일반 항공유의 2~3배로 보고 1%를 섞으면 연료 값은 1~2% 오른다. 여기에 0.2와 0.295를 곱하면 항공료는 0.2~0.6% 오른다.</p>
+<p>30만원 항공권이면 600~1770원이다(AI경제저널 계산). 가격을 5배로 잡으면 상승 폭은 0.8~1.2%로 커진다.</p>
+<p>정부는 혼합 비율을 2030년 3~5%, 2035년 7~10%로 높일 계획이다. 가격 차이와 항공료에 반영되는 정도가 그대로면 30만원 항공권에서 2030년 1800~8850원, 2035년 4200~1만7700원이 된다(AI경제저널 계산).</p>
+<p>이 계산은 왕복 연료 전체에 의무가 걸린다고 본 어림값이다. 한국의 의무는 국내에서 떠나는 편에만 걸려 실제는 더 작을 수 있다. 반영 정도가 2022년처럼 0.6까지 뛰고 가격이 3배면 3600원으로 커진다(AI경제저널 계산).</p>
+<p>김 교수는 항공료로 물가지수를 썼고 환율과 경쟁의 영향은 따로 떼어 내지 않았다고 밝혔다.</p>
+<figure><img src="img/avw03_c1.png" alt="[도표 1] 30만원 항공권에 얹힐 지속가능항공유 비용과 승객이 더 낼 뜻의 평균 추정치. 가격은 일반 항공유의 2~3배, 연료 값이 1% 오를 때 항공료는 0.2~0.295% 오르고 왕복 연료 전체에 의무가 걸린다고 가정. 자료 김형건(2025)·정연주·윤지환(2026)·산업통상부·국토교통부 로드맵(2025), AI경제저널 계산." loading="lazy"><figcaption>[도표 1] 30만원 항공권에 얹힐 지속가능항공유 비용과 승객이 더 낼 뜻의 평균 추정치. 가격은 일반 항공유의 2~3배, 연료 값이 1% 오를 때 항공료는 0.2~0.295% 오르고 왕복 연료 전체에 의무가 걸린다고 가정. 자료 김형건(2025)·정연주·윤지환(2026)·산업통상부·국토교통부 로드맵(2025), AI경제저널 계산.</figcaption></figure>
+<h2>승객이 더 낼 뜻, 결제 이메일 묻자 1만58원</h2>
+<p>경희대 정연주 연구자와 윤지환 교수는 올해 4월 『관광진흥연구』에 승객 416명의 설문을 분석해 실었다. 조사는 지난해 5~6월에 했다. 인천에서 떠나는 30만원 안팎의 단거리 왕복 항공권에 할증료가 붙으면 낼 뜻이 있는지 물었다.</p>
+<p>답을 토대로 추정한 금액은 평균 1만5861원이었다. 결제 안내를 받을 이메일을 달라고 하자 1만58원으로 줄었다. 1만원을 제시받은 42명 가운데 내겠다는 응답은 61.9%에서 47.6%로 떨어졌다.</p>
+<p>소득이 높을수록 더 낼 뜻이 컸다. 두 사람은 저소득층의 항공 이용이 막히지 않게 보완책이 필요하다고 했다.</p>
+<p>이 설문은 온라인 편의표본이고 응답자의 절반이 30대다. 연료를 몇 % 섞는지는 숫자로 알려 주지 않았고, 이메일 질문도 실제 구매 때의 부담을 다 담지 못한다.</p>
+<p>리(D. C. Li) 등 세 연구자는 올해 『교통연구 A』에 호주와 뉴질랜드 승객 1001명을 조사한 결과를 실었다. 승객이 원할 때 내는 탄소상쇄 상품에 지속가능항공유 지원을 넣어도 더 낼 뜻은 통계로 확인되지 않았다.</p>
+<p>세 사람은 정부 지원 없이 의무만 매기면 항공료가 오르거나 운항이 줄어 사람들의 이동 격차가 커질 수 있다고 경고했다. 응답자 다수가 이 연료를 잘 몰랐을 수 있다고도 밝혔다.</p>
+<h2>미국 모의실험, 저비용항공사 승객이 더 큰 폭 감소</h2>
+<p>둥(C. Dong) 등 세 연구자는 지난해 『항공운송경영저널』에 2000~2019년 미국 국내선 운임을 분석해 실었다. 연료 값이 10% 오르면 대형항공사는 한 해 동안 왕복 운임을 0.56%, 저비용항공사는 1.28% 올린 것으로 추정됐다.</p>
+<p>이들은 이윤이 얇은 저비용항공사가 비용을 떠안기 어렵다고 설명했다. 다만 수하물 요금 등으로 돈을 버는 초저비용항공사 네 곳만 따로 보면 운임에 반영하는 정도가 가장 작았다.</p>
+<p>카란키(F. Karanki)와 유(C. Yu)는 올해 5월 『교통정책』에 미국 항공사 자료로 모의실험한 결과를 실었다. 2.5배 비싼 지속가능항공유를 20% 섞고 늘어난 비용을 운임에 모두 반영한다고 가정했다.</p>
+<p>운임은 대형과 저비용항공사 모두 19~20% 올랐다. 승객은 대형항공사에서 12.9%, 저비용항공사에서 17.9% 줄었다. 두 사람은 저비용항공사 승객이 운임에 더 민감하다고 미리 가정했다.</p>
+<p>이 결과는 한국의 1%보다 훨씬 많은 20%를 섞는다고 가정해 얻었다. 두 사람도 정밀한 예측이 아닌 방향과 비교로 읽어 달라고 했다. 모든 항공사에 똑같은 의무를 매기면 싼 항공권을 구하기 어려워질 수 있다고 봤다.</p>
+<h2>정부 계획은 2027년, 두 법안의 시행일은 12월 1일</h2>
+<p>정부 로드맵에서 1% 의무는 정유사와 석유 수출입업자가 진다. 이를 어겼을 때 매기는 과징금은 일정 기간 미룰 계획이다. 항공사에는 2028년부터 한 해 급유량의 90% 이상을 출발 공항에서 넣게 할 계획이다.</p>
+<p>공급 의무를 새로 넣는 석유 및 석유대체연료 사업법 개정안은 김원이 의원 등 16명이 11월 5일, 송재봉 의원 등 15명이 11월 30일 냈다. 24일 현재 국회 의안정보시스템에는 둘 다 소관 상임위 접수 단계로 올라 있다.</p>
+<p>두 법안은 시행일을 2027년 12월 1일로 적었다. 혼합 비율은 숫자로 적지 않고 대통령령에 맡겼다. 송재봉 의원 안은 비율을 정할 때 가격과 항공운송산업에 미치는 영향을 고려하게 했다.</p>
+<p>인천국제공항공사는 지난해부터 올해까지 모두 5억원 규모로 지속가능항공유를 넣은 국제선의 공항 사용료를 깎아 준다. 정부는 2027년부터 이 감면을 항공사 직접 보조금으로 바꾸는 방안을 검토한다고 했다.</p>
+<p>로드맵 보도자료에 저비용항공사를 따로 정한 지원은 없다. 새로 생긴 항공사에만 급유 의무를 3년 미뤄 준다.</p>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="saf01.html">SAF 의무화 두 달 앞, 공항 급유시설 책임은 빈칸</a></li><li><a href="icng16.html">[글로벌 인천공항⑯] SAF 감면 200편 1740만원, 구매비 지원은 예산안 밖</a></li><li><a href="avw02.html">[항공] 스페인 고속철도 경쟁 뒤 항공 좌석 10~16% 감소, 운항 횟수 유지</a></li><li><a href="avw01.html">[항공] 같은 강풍에 김포 9분·제주 4분…공항 장비가 지연 갈랐다</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#지속가능항공유</span><span>#SAF</span><span>#항공료</span><span>#항공유</span><span>#저비용항공사</span><span>#지불의사금액</span><span>#석유사업법</span><span>#인천공항</span><span>#항공경제학</span><span>#국제논문</span></div>
+<div class="refs"><h3>참고문헌</h3><ul><li>Karanki, F., &amp; Yu, C., “The asymmetric impact of sustainable aviation fuel adoption on airline industry”, 『Transport Policy』 180, Elsevier, 2026년 5월, 104059, <a href="https://doi.org/10.1016/j.tranpol.2026.104059" target="_blank" rel="noopener">https://doi.org/10.1016/j.tranpol.2026.104059</a></li><li>Li, D. C., Beck, M. J., &amp; Merkert, R., “Willingness to pay for voluntary airline carbon offsets and sustainable aviation fuel”, 『Transportation Research Part A: Policy and Practice』 204, Elsevier, 2026년 2월, 104824, <a href="https://doi.org/10.1016/j.tra.2025.104824" target="_blank" rel="noopener">https://doi.org/10.1016/j.tra.2025.104824</a></li><li>Dong, C., Atallah, G., &amp; Galdo, J., “Cost pass-through in the U.S. aviation industry”, 『Journal of Air Transport Management』 127, Elsevier, 2025년 8월, 102823, <a href="https://doi.org/10.1016/j.jairtraman.2025.102823" target="_blank" rel="noopener">https://doi.org/10.1016/j.jairtraman.2025.102823</a></li><li>김형건, “국제 항공료에 대한 항공유 가격의 전가 효과 - 시변 계수 모형을 이용한 접근”, 『한국항공경영학회지』 23(5), 한국항공경영학회, 2025년, 69-81, <a href="https://doi.org/10.30529/amsok.2025.23.5.004" target="_blank" rel="noopener">https://doi.org/10.30529/amsok.2025.23.5.004</a></li><li>정연주·윤지환, “가상가치평가법을 이용한 지속가능항공유의 경제적 가치 평가: 항공 소비자의 지불의사금액 분석”, 『관광진흥연구』 14(특별호 4), 한국관광진흥학회, 2026년 4월, 1-21, <a href="https://doi.org/10.35498/kotes.2026.se4.1" target="_blank" rel="noopener">https://doi.org/10.35498/kotes.2026.se4.1</a></li><li>“국내 출발 항공편, 2027년부터 지속가능항공유(SAF)로 날아오른다”, 산업통상자원부·국토교통부, 2025년 9월 19일, <a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/170934/view" target="_blank" rel="noopener">https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/170934/view</a></li><li>“석유 및 석유대체연료 사업법 일부개정법률안(김원이의원 등 16인)”, 의안번호 2222513, 국회 의안정보시스템, 2026년 11월 5일, <a href="https://likms.assembly.go.kr/bill" target="_blank" rel="noopener">https://likms.assembly.go.kr/bill</a></li><li>“석유 및 석유대체연료 사업법 일부개정법률안(송재봉의원 등 15인)”, 의안번호 2223384, 국회 의안정보시스템, 2026년 11월 30일, <a href="https://likms.assembly.go.kr/bill" target="_blank" rel="noopener">https://likms.assembly.go.kr/bill</a></li><li>“인천공항공사, 올해 역대 최다여객 바탕 국가관문 역할 확대”, 인천국제공항공사, 2026년 12월 21일, <a href="https://www.airport.kr/bbs/co_ko/84/139757/artclView.do" target="_blank" rel="noopener">https://www.airport.kr/bbs/co_ko/84/139757/artclView.do</a></li></ul><h4>[사진 출처]</h4><ul><li>[사진1] 인천국제공항공사 제공, “인천공항공사, 지속가능항공유(SAF) 사용 확대를 위한 기념행사 개최” 붙임, 2024년 8월 30일, <a href="https://www.airport.kr/bbs/co_ko/84/132083/artclView.do" target="_blank" rel="noopener">https://www.airport.kr/bbs/co_ko/84/132083/artclView.do</a></li></ul></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
+
