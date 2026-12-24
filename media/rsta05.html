@@ -1,0 +1,91 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>인천항 배·철도 운송 2년 새 3배, 계약 해지 재판 중인 중고차 거점 · AI경제저널</title>
+<meta name="description" content="4370억원 오토밸리 멈춘 뒤 인천시 수출단지 이전 조례">
+<link rel="canonical" href="https://news.weminai.com/media/rsta05.html">
+<meta property="og:type" content="article"><meta property="og:title" content="인천항 배·철도 운송 2년 새 3배, 계약 해지 재판 중인 중고차 거점">
+<meta property="og:description" content="4370억원 오토밸리 멈춘 뒤 인천시 수출단지 이전 조례">
+<meta property="og:url" content="https://news.weminai.com/media/rsta05.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/rsta05_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">철도</div>
+ <h1>인천항 배·철도 운송 2년 새 3배, 계약 해지 재판 중인 중고차 거점</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.24</span><span class="dt">업데이트 2026.12.24 11:42</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>4370억원 오토밸리 멈춘 뒤 인천시 수출단지 이전 조례</p><p>중국 281개 도시 수출 구조 지수, 거점 상승과 주변 하락</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 인천항만공사는 배와 철도를 이어 유라시아 내륙까지 간 인천항 화물이 올해 10월까지 3만5846TEU라고 밝혔다. 1년 전 같은 기간보다 41.6% 많다. 1TEU는 20피트 컨테이너 한 개다.</p>
+<p>공사는 이 길을 중동 뱃길이 흔들린 중고차 업계의 대체 경로로 꼽는다. 그 업체들이 옮겨 갈 단지는 사업 계약 해지를 둘러싼 소송에 걸려 있다. 공사 업무보고에는 변론기일이 지난 22일로 적혀 있다.</p>
+<figure><img src="img/rsta05_01.jpg" alt="인천항만공사가 지난 5월 14일 연 중고자동차 수출 대체시장 발굴 세미나에서 참석자들이 발표를 듣고 있다. 사진 인천항만공사." loading="lazy"><figcaption>인천항만공사가 지난 5월 14일 연 중고자동차 수출 대체시장 발굴 세미나에서 참석자들이 발표를 듣고 있다. 사진 인천항만공사.</figcaption></figure>
+<h2>흔들린 중동 뱃길, 안내받은 중앙아시아 철길</h2>
+<p>인천항 중고차 수출은 중동이 주력 시장이었다. 호르무즈 해협의 위험으로 뱃삯이 급등한 올해 1분기 물동량은 31% 줄었다. 11월분을 추정해 더한 1~11월 치는 46만8723대로 1년 전보다 19.5% 적다.</p>
+<p>공사는 지난달 27일 수출업체 약 40곳에 철길을 안내했다. 화물은 사람과 짐을 함께 싣는 카페리로 중국 항만에 닿은 뒤 중국횡단철도나 몽골횡단철도로 갈아탄다.</p>
+<figure><img src="img/rsta05_02.jpg" alt="인천항에서 배로 친황다오(지도 표기 진황도)에 간 뒤 중국횡단철도와 몽골횡단철도로 잇는 길. 그림 인천항만공사." loading="lazy"><figcaption>인천항에서 배로 친황다오(지도 표기 진황도)에 간 뒤 중국횡단철도와 몽골횡단철도로 잇는 길. 그림 인천항만공사.</figcaption></figure>
+<p>배와 철도를 이은 화물은 2023년 9683TEU에서 2025년 3만286TEU로 3배가 됐다. 지난해 인천항 컨테이너 344만TEU의 0.9%다(AI경제저널 계산). 중고차만 따로 센 값은 아니다.</p>
+<figure><img src="img/rsta05_c1.png" alt="[도표 1] 인천항 배·철도 복합운송 물동량(TEU). 2026년은 10월까지 누계. 자료 인천항만공사." loading="lazy"><figcaption>[도표 1] 인천항 배·철도 복합운송 물동량(TEU). 2026년은 10월까지 누계. 자료 인천항만공사.</figcaption></figure>
+<h2>4370억원 오토밸리, 착공 목표에서 재판으로</h2>
+<p>공사는 2023년 5월 민간 사업자 카마존과 스마트 오토밸리 사업추진계약을 맺었다. 인천남항 배후부지에 두 단계로 4370억원을 투입해 중고차 2만대 이상이 들어갈 단지를 짓는 계획이었다.</p>
+<p>공사는 그해 12월 영세한 수출업체들이 안정되게 영업할 발판이 될 것이라고 했다. 1단계 착공 목표는 2024년 하반기였다. 인천시는 지난해 12월 “수출 단지 조성 사업 무산”을 들며 추진단을 꾸렸다.</p>
+<p>이인교 의원은 지난해 9월 인천시의회에서 카마존이 “자기자본금 496억원을 기한 내에 확보하지 못했으며 29억에 달하는 임대료를 미납”했다고 말했다. 이 의원이 든 총사업비는 2480억원으로 공사가 밝힌 두 단계 합계와 다르다.</p>
+<p>계약 해지가 무효인지는 소송에서 다투고 있다. 공사 업무보고에 변론기일이 10월과 12월로 올라 있다. 박인서 공사 사장은 11월 취임하며 오래 답보한 AI 오토밸리 사업을 활성화하겠다고 했다.</p>
+<h2>업체 1600여곳의 하치장, 조례에 오른 이전</h2>
+<p>업체 1600여곳은 옛 송도유원지 일대에 모여 있다. 김천곤 산업연구원 선임연구위원은 2024년 보고서에서 인천 수출업자들이 열악한 임시 하치장을 쓴다고 했다. 오토밸리는 계속 늦어진다고 적었다.</p>
+<p>박찬대 인천시장은 10월 8일 중고자동차 수출산업 육성·지원 조례를 공포했다. 조례는 단지 이전과 친환경 현대화를 시장의 책무로 정했다. 이전 때 업체의 영업 안정과 주민의 생활환경을 함께 지원할 수 있게 했다.</p>
+<p>조례는 단지 이전을 담은 기본계획을 5년마다 세우도록 했다. 시와 공사, 인천지방해양수산청 추진단의 10차 회의는 공사의 9월과 10월, 12월 업무보고에 그달 계획으로 거듭 올랐다.</p>
+<h2>중국 열차의 효과, 지표 따라 갈린 주변</h2>
+<p>철길이 넓어질 때 누가 이익을 얻는지 잰 연구가 이달 나왔다. 리옌(Li Yan) 등은 『시스템스(Systems)』에서 중국 도시 281곳을 살폈다. 중국~유럽 화물열차가 개통한 도시와 그렇지 않은 도시를 견줬다.</p>
+<p>연구진은 개통한 도시의 수출 구조 지수가 평균의 9.4%만큼 높아졌다고 추정했다. 도시 사이 거리를 넣은 계산에서는 거점의 지수가 735 오르고, 다른 도시들이 받은 영향은 모두 합쳐 -2469로 나왔다.</p>
+<p>둘을 더한 값은 세 가지 계산에서 모두 마이너스였다. 두 계산은 통계로 약하게 뒷받침됐고 하나는 뒷받침되지 않았다. 지수는 성(省)의 수출품 수준에 도시의 2차 산업 대비 3차 산업 비율을 곱한 값이다.</p>
+<p>리하오(Li Hao) 등이 9월 『지속가능성(Sustainability)』에 낸 논문은 다른 지표를 썼다. 탄소를 덜 내고 화물을 나르는 정도는 열차가 다닌 성과 주변 성에서 함께 나아졌다.</p>
+<p>인천대 왕관·안승범은 2021년 『한국항만경제학회지』에서 한국과 중국 전문가 20명에게 인천발 유럽행 길 셋을 물었다. 1위는 다롄과 만저우리를 거치는 길이었다. 전문가들은 시간보다 비용을 무겁게 봤다.</p>
+<p>리옌 등은 계획을 터미널 도시 너머로 넓혀, 주변 기업도 쓸 공동 세관 감독 시설과 화물을 모으는 체계를 갖추라고 제안했다. 인천시 조례는 인천항 중심의 공동 물류체계를 기본계획에 담도록 했다.</p>
+</div>
+ <div class="af">
+<h3>관련기사</h3><ul class="rel"><li><a href="ucexp01.html">중고차 수출, 1~10월 중량 26.7%·금액 31% 감소</a></li><li><a href="sdyw01.html">[송도유원지①] 유원지 터 중고차 업체 1600여곳, 남항 오토밸리 무산</a></li><li><a href="rsta06.html">경쟁 택한 유럽, 통합 택한 한국, 함께 내린 열차 요금</a></li><li><a href="cn_ex03.html">중국~유럽 화물열차 동부 통로, 올해 2000편 돌파…화물량 44.8% 급증</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#인천항</span><span>#복합운송</span><span>#스마트오토밸리</span><span>#중고차수출</span><span>#중앙아시아</span><span>#호르무즈해협</span><span>#카페리</span><span>#중국유럽화물열차</span><span>#인천항만공사</span><span>#국제논문해설</span></div>
+<div class="refs"><h3>참고문헌</h3><ul><li>Li, Y., Wang, C., Yue, J., Huang, Q., 「The China–Europe Railway Express and Urban Export-Structure Upgrading: Local Capabilities and Spatial Spillovers」, 『Systems』 14(12), MDPI, 2026년 12월, 1556, <a href="https://doi.org/10.3390/systems14121556" target="_blank" rel="noopener">https://doi.org/10.3390/systems14121556</a></li><li>Li, H., Xu, M., Zhang, W., Liu, Y., Zhao, H., 「Does the China–Europe Railway Express Promote Carbon Emission Efficiency in the Logistics Industry?」, 『Sustainability』 18(17), MDPI, 2026년 9월, 9113, <a href="https://doi.org/10.3390/su18179113" target="_blank" rel="noopener">https://doi.org/10.3390/su18179113</a></li><li>왕관·안승범, 「한-유럽 복합운송 경로선택에 관한 연구: 중국-유럽 화물열차를 중심으로」, 『한국항만경제학회지』 37(4), 한국항만경제학회, 2021년 12월, 13-31, <a href="https://doi.org/10.38121/kpea.2021.12.37.4.13" target="_blank" rel="noopener">https://doi.org/10.38121/kpea.2021.12.37.4.13</a></li><li>&quot;인천항만공사, 중동 대체시장 겨냥 Sea&amp;Rail 현장 설명회 개최&quot;, 인천항만공사, 2026년 11월 29일, <a href="https://www.icpa.or.kr/article/view.do?boardKey=217&amp;menuKey=3996&amp;articleKey=33338" target="_blank" rel="noopener">https://www.icpa.or.kr/article/view.do?boardKey=217&amp;menuKey=3996&amp;articleKey=33338</a></li><li>&quot;인천항-몽골 간 씨앤레일(Sea&amp;Rail) 확대로 몽골향 수출 컨테이너 운송 시간 크게 단축&quot;, 인천항만공사, 2025년 4월 29일, <a href="https://www.icpa.or.kr/article/view.do?boardKey=217&amp;menuKey=3996&amp;articleKey=29953" target="_blank" rel="noopener">https://www.icpa.or.kr/article/view.do?boardKey=217&amp;menuKey=3996&amp;articleKey=29953</a></li><li>&quot;인천항만공사, 인천항 중고차 수출 중동 대체시장 발굴 세미나 개최&quot;, 인천항만공사, 2026년 5월 14일, <a href="https://www.icpa.or.kr/article/view.do?boardKey=217&amp;menuKey=3996&amp;articleKey=32263" target="_blank" rel="noopener">https://www.icpa.or.kr/article/view.do?boardKey=217&amp;menuKey=3996&amp;articleKey=32263</a></li><li>김천곤, 「중고차 수출 시장 주요 이슈와 정책적 시사점」, ISSUE PAPER 2024-13, 산업연구원, 2024년 7월, <a href="https://www.kiet.re.kr/research/paperView?paper_no=811" target="_blank" rel="noopener">https://www.kiet.re.kr/research/paperView?paper_no=811</a></li><li>&quot;2025년 전국 항만, 물동량 15억 7,101만 톤 처리&quot;, 해양수산부, 2026년 1월 29일, <a href="https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=64735&amp;menuSeq=971&amp;bbsSeq=10" target="_blank" rel="noopener">https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=64735&amp;menuSeq=971&amp;bbsSeq=10</a></li><li>&quot;인천시, 중고차 수출단지 현장점검…수출산업 활성화 방안 모색&quot;, 인천광역시, 2026년 4월 21일, <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014584049" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014584049</a></li><li>&quot;2026년 월간 주요업무 보고 자료&quot;(9월·10월·12월), 인천항만공사, 2026년 12월 4일, <a href="https://www.icpa.or.kr/board/info2/article/view.do?articleKey=33355&amp;boardKey=34&amp;menuKey=223&amp;pkey=25" target="_blank" rel="noopener">https://www.icpa.or.kr/board/info2/article/view.do?articleKey=33355&amp;boardKey=34&amp;menuKey=223&amp;pkey=25</a></li><li>&quot;IPA, 스마트 오토밸리 조성사업 우선협상대상자와 사업추진계약 체결&quot;, 인천항만공사, 2023년 5월 12일, <a href="https://www.icpa.or.kr/article/view.do?boardKey=217&amp;menuKey=3996&amp;articleKey=24508" target="_blank" rel="noopener">https://www.icpa.or.kr/article/view.do?boardKey=217&amp;menuKey=3996&amp;articleKey=24508</a></li><li>&quot;인천항 스마트 오토밸리 조성사업, 내년 본격 추진&quot;, 인천항만공사, 2023년 12월 21일, <a href="https://www.icpa.or.kr/article/view.do?boardKey=217&amp;menuKey=3996&amp;articleKey=26265" target="_blank" rel="noopener">https://www.icpa.or.kr/article/view.do?boardKey=217&amp;menuKey=3996&amp;articleKey=26265</a></li><li>&quot;인천 중고차 수출 활성화, ‘협력 TF’로 새 돌파구 찾는다&quot;, 인천광역시, 2025년 12월 1일, <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000013643838" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000013643838</a></li><li>&quot;박인서 IPA 제8대 사장 취임, 첫날부터 현장경영 본격화&quot;, 인천항만공사, 2026년 11월 2일, <a href="https://www.icpa.or.kr/article/view.do?boardKey=217&amp;menuKey=3996&amp;articleKey=33028" target="_blank" rel="noopener">https://www.icpa.or.kr/article/view.do?boardKey=217&amp;menuKey=3996&amp;articleKey=33028</a></li><li>&quot;인천광역시 중고자동차 수출산업 육성 및 지원에 관한 조례&quot;(제7797호), 인천광역시보 제2483호, 인천광역시, 2026년 10월 8일, <a href="https://www.incheon.go.kr/IC010303/3090391" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010303/3090391</a></li><li>&quot;제303회 인천광역시의회(임시회) 제2차 본회의 회의록&quot;, 인천광역시의회, 2025년 9월 4일, <a href="https://record.icouncil.go.kr/vod/viewer.do?cvUid=3532" target="_blank" rel="noopener">https://record.icouncil.go.kr/vod/viewer.do?cvUid=3532</a></li></ul><h4>[사진 출처]</h4><ul><li>[사진 1] 인천항만공사 보도자료 “인천항만공사, 인천항 중고차 수출 중동 대체시장 발굴 세미나 개최”(2026년 5월 14일) 붙임, <a href="https://www.icpa.or.kr/article/view.do?boardKey=217&amp;menuKey=3996&amp;articleKey=32263" target="_blank" rel="noopener">https://www.icpa.or.kr/article/view.do?boardKey=217&amp;menuKey=3996&amp;articleKey=32263</a></li><li>[그림 1] 인천항만공사 보도자료 “인천항-몽골 간 씨앤레일(Sea&amp;Rail) 확대로 몽골향 수출 컨테이너 운송 시간 크게 단축”(2025년 4월 29일) 붙임, <a href="https://www.icpa.or.kr/article/view.do?boardKey=217&amp;menuKey=3996&amp;articleKey=29953" target="_blank" rel="noopener">https://www.icpa.or.kr/article/view.do?boardKey=217&amp;menuKey=3996&amp;articleKey=29953</a></li></ul></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
+
