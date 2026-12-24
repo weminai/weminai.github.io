@@ -1,0 +1,84 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 “김갑봉 기자”. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. “경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다” 안내 문구, “전체기사 · 첫 화면” 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 ‹div class="tags"› 에 ‹span›#…‹/span› 로
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 “인천해양주권”(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 “가운데 정열하세요” “하단부” “지침입니다”
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ {{ }} 칸을 채운다
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[인천경제&amp;경제사⑭] 인천 민간소비 100원 중 인천산 44원 · AI경제저널</title>
+<meta name="description" content="2020년 다른 시도 48원, 수입 8원">
+<link rel="canonical" href="https://news.weminai.com/media/ieh14.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[인천경제&amp;경제사⑭] 인천 민간소비 100원 중 인천산 44원">
+<meta property="og:description" content="2020년 다른 시도 48원, 수입 8원">
+<meta property="og:url" content="https://news.weminai.com/media/ieh14.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/ieh14_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">발행 경세제민 AI·경제연구소(주)<br>창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">기획연재</div>
+ <h1>[인천경제&amp;경제사⑭] 인천 민간소비 100원 중 인천산 44원</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.24</span><span class="dt">업데이트 2026.12.24</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>2020년 다른 시도 48원, 수입 8원</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 2020년 인천 민간소비 100원 가운데 인천에서 만든 재화와 서비스에 쓴 돈은 44원이었다. 48원은 다른 시도에서 만든 것에, 8원은 수입품에 갔다. 인천 몫 44.0%는 시도 17개 가운데 세종 29.8%, 경북 42.2% 다음으로 낮다(경세제민 AI·경제 연구소 계산).</p>
+<p>다른 시도로 나간 소비는 들어온 소비보다 8조1078억원 많았다. 인천 민간소비의 14.6%다(경세제민 AI·경제 연구소 계산).</p>
+<p>한국은행 2020년 지역산업연관표의 인천 민간소비지출 55조3943억원을 만든 곳별로 나눈 값이다. 통근자도 집이 인천이면 인천 거주자다. 인천에 사는 직장인이 서울에서 사 먹은 점심값도 인천 민간소비에 든다.</p>
+<h2>서울 몫 19.5%, 경기 몫 14.0%</h2>
+<p>인천에서 만든 것에 쓴 돈은 24조3664억원이었다. 서울에서 만든 것이 10조7843억원으로 19.5%, 경기에서 만든 것이 7조7758억원으로 14.0%였다. 나머지 시도 14개가 14.2%, 수입이 8.3%였다(경세제민 AI·경제 연구소 계산).</p>
+<p>시도 전체로는 민간소비의 50.7%가 자기 지역에서 만든 것이었다. 특별시와 광역시 7곳에서는 인천이 가장 낮았다(경세제민 AI·경제 연구소 계산).</p>
+<p>2015년 표에서 인천 몫은 46.2%였다. 5년 뒤 44.0%로 내려갔다. 2020년은 코로나19가 번진 해다. 같은 기간 경기 몫은 11.9%에서 14.0%로, 서울 몫은 19.0%에서 19.5%로 올랐다. 시도 전체의 자기 지역 비중은 2015년 53.0%였다(경세제민 AI·경제 연구소 계산).</p>
+<p>한국은행은 지역 사이 거래를 이출입 표본조사와 신용카드 사용 실적 등으로 추정한 뒤 지역별 수요와 공급을 고려해 확정했다.</p>
+<figure><img src="img/ieh14_01.jpg" alt="2025년 10월 29일 인천시청 애뜰광장에서 열린 농특산물 인천장터(자료사진)" loading="lazy"><figcaption>2025년 10월 29일 인천시청 애뜰광장에서 열린 농특산물 인천장터(자료사진)</figcaption></figure>
+<h2>의료 75.1%, 음식점·숙박 43.0%</h2>
+<p>인천 몫은 품목마다 달랐다. 의료·보건은 75.1%, 주거서비스는 70.0%, 교육서비스는 63.3%였다. 음식점·숙박서비스는 43.0%, 도소매서비스는 37.1%로 절반을 밑돌았다. 식료품은 12.4%, 섬유·의복은 4.5%였다(경세제민 AI·경제 연구소 계산).</p>
+<p>광산품과 공산품에 쓴 돈은 12조7465억원이었다. 이 가운데 인천 몫은 11.0%로 2015년 14.3%보다 낮았다. 전력·가스·수도·건설과 서비스를 묶은 부문도 54.9%로 2015년 56.7%보다 낮았다(경세제민 AI·경제 연구소 계산).</p>
+<p>인천 시민이 음식점과 숙박업소에 쓴 5조8643억원 가운데 24.7%는 경기, 19.1%는 서울 몫이었다. 섬유·의복은 48.8%, 통신서비스는 73.0%가 서울 몫이었다(경세제민 AI·경제 연구소 계산).</p>
+<p>인천 가게에서 샀어도 다른 시도에서 만든 것이면 나간 소비다. 나간 소비는 모두 26조4072억원이었다. 도소매 4조2906억원, 음식점·숙박 3조596억원, 주거서비스 2조1825억원 차례로 많았다. 나간 소비의 70.3%가 서울과 경기로 갔다(경세제민 AI·경제 연구소 계산).</p>
+<h2>들어온 소비 18조2994억원</h2>
+<p>들어온 소비는 다른 시도 주민이 인천에서 만든 것에 쓴 돈이다. 18조2994억원이었다. 경기 주민이 5조1386억원, 서울 주민이 4조400억원을 썼다. 도소매가 3조6200억원으로 가장 많았다(경세제민 AI·경제 연구소 계산).</p>
+<p>나간 소비에서 들어온 소비를 빼면 8조1078억원이다. 금액으로는 경기, 대구, 부산, 경남 다음으로 컸다. 서울은 들어온 소비가 62조4941억원 더 많았다(경세제민 AI·경제 연구소 계산).</p>
+<h2>신용카드로 본 역외소비율 33.3%</h2>
+<p>나간 소비는 만든 곳을, 카드 통계의 역외소비는 가게가 있는 곳을 따진다. 경기에서 만든 두부를 인천 마트에서 사면 카드 통계로는 인천 안 소비다. 산업연관표에서는 두부 공장값이 경기로 간다.</p>
+<p>인천연구원이 신한카드 자료로 낸 2025년 인천 시민의 신용카드 결제액은 28조3220억원이었다. 이 가운데 33.3%인 9조4400억원을 인천 밖에서 썼다. 2024년에는 33.2%였다. 밖에서 쓴 비율은 숙박 67.9%, 가전·가구·의류 54.3%, 식음료점 36.0%였다.</p>
+<p>식음료점에서 밖에 쓴 돈은 2조1510억원으로 가장 많았다. 인천연구원은 인천 안에 매력 있는 소비처가 모자라고 인천 밖에서 일하는 시민이 많은 상황이 반영된 것으로 해석할 수 있다고 했다.</p>
+<p>2025년 인구주택총조사에서 인천의 통근·통학 인구 179만6932명 가운데 41만1760명이 다른 시도로 다녔다.</p>
+<p>데이비드 허프(David Huff)는 1964년 논문에서 소비자가 어느 상업지로 갈지를 확률로 풀었다. 상업지가 클수록 확률이 높고 이동 시간이 길수록 낮다.</p>
+<p>인천연구원 자료에서 인천 음식점은 2024·2025년 폐업이 개업보다 많았다. 2025년 폐업률은 20.1%로 국내 17.8%보다 높았다.</p>
+<p>김하운 (사)함께하는인천사람들 이사장은 2023년 6월 19일 인천투데이 칼럼에서 인천 시민이 카드 소비의 50% 이상을 다른 지역에서 쓴다고 적었다.</p>
+<p>인천연구원 2019년 보고서에서 2018년 역외소비율은 전자상거래를 넣으면 50.9%, 빼면 43.3%였다. 2024년 33.2%는 본사집중업종과 무점포소매업, 결제대행을 빼고 낸 값이다.</p>
+<figure><img src="img/ieh14_02.jpg" alt="2025년 5월 30일 인천터미널역에서 열린 농수특산물 인천 직거래장터(자료사진)" loading="lazy"><figcaption>2025년 5월 30일 인천터미널역에서 열린 농수특산물 인천 직거래장터(자료사진)</figcaption></figure>
+<h2>인천e음 효과 추정 1조1372억원</h2>
+<p>인천연구원은 2022~2024년 인천e음이 20~64세 시민의 인천 안 소비를 1조1372억원 늘렸다고 추정했다. 캐시백 4933억원의 2.31배다. 연구진은 대부분이 인천 밖 소비가 안으로 옮겨 온 결과라고 봤다.</p>
+<p>늘린 금액은 2022년 4895억원에서 2024년 2784억원으로 줄었다. 연구진은 예산과 혜택이 줄어 결제액이 감소한 영향으로 봤다. 캐시백 대비 배수는 2.00배에서 2.74배로 올랐다. 연구진은 소비 습관이 관성으로 남은 영향일 가능성도 적었다.</p>
+<p>2024년 인천 민간소비는 실질 0.4% 늘어 국내 0.9%보다 증가율이 낮았다. 국가데이터처는 오는 29일 2025년 지역소득(잠정)을 공표한다.</p>
+
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="ieh13.html">[인천경제&amp;경제사⑬] 20년째 순이출 적자 처음 넘은 역외소득</a></li><li><a href="ieh12.html">[인천경제&amp;경제사⑫] 인천 밖 수요가 만든 인천 피용자보수 57.9%</a></li><li><a href="ieh08.html">[인천경제&amp;경제사⑧] 인구 몫 5.89%와 생산 몫 4.90%, 1994년 뒤집힌 인천의 두 몫</a></li><li><a href="ieh01.html">[인천경제&amp;경제사①] 인천 1인당 생산 11위·가계소득 7위, 인천 안 소비는 특·광역시 꼴찌</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#인천경제와경제사</span><span>#인천민간소비</span><span>#역외소비</span><span>#지역산업연관표</span><span>#인천e음</span><span>#신용카드</span><span>#통근</span><span>#허프모형</span><span>#소상공인</span><span>#인천경제</span></div>
+<div class="refs"><h3>참고문헌</h3><h4>통계와 공공기관 자료</h4><ul><li>경세제민 AI·경제 연구소 계산 — 인천 민간소비의 공급지 비중 인천산 44.0% = 24조3664억원 ÷ 55조3943억원 × 100, 다른 시도산 47.7% = 26조4072억원 ÷ 55조3943억원 × 100, 수입 8.3% = 4조6207억원 ÷ 55조3943억원 × 100. 서울산 19.5% = 10조7843억원 ÷ 55조3943억원 × 100, 경기산 14.0% = 7조7758억원 ÷ 55조3943억원 × 100. 나머지 시도 14개 14.2% = 7조8470억원 ÷ 55조3943억원 × 100. 시도 17개 비중도 같은 셈법(민간소비지출 열에서 자기 지역 83개 부문 합 ÷ 열 합계). 시도 전체 50.7% = 시도 17개의 자기 지역산 합 499조3464억원 ÷ 민간소비지출 합 984조880억원 × 100. 자료 한국은행, 2020년 지역산업연관표 투입산출표 생산자가격 통합중분류 총거래표(민간소비지출 9111 열), 2025년 7월 2일 발표, https://ecos.bok.or.kr/#/SearchStat</li><li>경세제민 AI·경제 연구소 계산 — 2015년 인천산 비중 46.2% = 21조688억원 ÷ 45조5546억원 × 100, 경기산 11.9% = 5조4234억원 ÷ 45조5546억원 × 100, 서울산 19.0% = 8조6738억원 ÷ 45조5546억원 × 100. 시도 전체 53.0% = 426조3603억원 ÷ 804조8124억원 × 100. 자료 한국은행, 2015년 지역산업연관표 투입산출표 생산자가격 통합소분류 총거래표(민간소비지출 9111 열), 2020년 7월 발표, https://ecos.bok.or.kr/#/SearchStat</li><li>경세제민 AI·경제 연구소 계산 — 품목별 인천산 비중 = 인천 민간소비지출 열의 그 부문 인천산 금액 ÷ 그 부문 공급지 전체(시도 17개와 수입) 합 × 100(보기: 음식점 및 숙박서비스 2조5201억원 ÷ 5조8643억원 × 100 = 43.0%). 광산품과 공산품은 부문 06~44 합으로 2020년 11.0% = 1조4074억원 ÷ 12조7465억원 × 100, 2015년 14.3% = 1조4521억원 ÷ 10조1326억원 × 100. 전력·가스·수도·건설과 서비스는 부문 45~83 합으로 2020년 54.9% = 22조8665억원 ÷ 41조6375억원 × 100, 2015년 56.7% = 19조5249억원 ÷ 34조4326억원 × 100. 서울·경기 몫 70.3% = (10조7843억원 + 7조7758억원) ÷ 26조4072억원 × 100. 자료 한국은행, 2020년 지역산업연관표 같은 표(2025년 7월 2일 발표)와 2015년 지역산업연관표(2020년 7월 발표), https://ecos.bok.or.kr/#/SearchStat</li><li>경세제민 AI·경제 연구소 계산 — 나간 소비와 들어온 소비의 차이 8조1078억원 = 26조4072억원 − 18조2994억원, 민간소비 대비 14.6% = 8조1078억원 ÷ 55조3943억원 × 100. 들어온 소비는 다른 시도 16개 민간소비지출 열의 인천산 합이다. 다른 시도의 차이도 같은 셈법이다(서울 +62조4941억원, 경기 −14조9542억원, 대구 −10조3045억원, 부산 −9조8341억원, 경남 −9조6668억원). 자료 한국은행, 2020년 지역산업연관표 같은 표, 2025년 7월 2일 발표, https://ecos.bok.or.kr/#/SearchStat</li><li>한국은행, 『2020년 지역산업연관표』 해설편(지역내 거주성, 소비, 지역간 이출입 추계방법), 2026년 6월 26일 게시. https://www.bok.or.kr/portal/bbs/P0001588/view.do?nttId=11062193&amp;menuNo=200457</li><li>국가데이터처 경제통계국 소득통계과, 2024년 지역소득(잠정), 2025년 12월 23일 발표(한국개발연구원 경제정보센터 게시). https://eiec.kdi.re.kr/policy/materialView.do?num=275164</li><li>국가데이터처 국가통계포털, 성별/연령별/통근·통학 유형별 인구(12세 이상)-시군구, 2025(DT_1PA2502). https://kosis.kr/statHtml/statHtml.do?orgId=101&amp;tblId=DT_1PA2502</li><li>국가데이터처, 2026년 12월 보도계획(2025년 지역소득(잠정) 12월 29일 공표 예정). https://mods.go.kr/newsPln.es?mid=a10305000000&amp;oa_mm=12</li></ul><h4>논문과 연구보고서, 지난 칼럼</h4><ul><li>인천연구원 인천경제동향분석센터, 「지역 상권 활성화 정책과 인천시 현황 및 시사점」, 『인천 경제산업 Issue &amp; Trend』 제26-09호, 2026년 9월 30일. https://www.ii.re.kr/base/board/read?boardManagementNo=16&amp;boardNo=19260&amp;menuLevel=3&amp;menuNo=86</li><li>최태림 외, 「글로벌 미래도시 인천을 위한 체험경제 구상」(업종별 인천 시민의 역내·외 소비 2024년 기준 표), 인천연구원, 2025년. https://www.ii.re.kr/storage/report/BB0000047178.pdf</li><li>유근식·김진희·좌이슬, 「인천사랑상품권 운영대행사 선정 로드맵 및 정책 효과 분석 연구」, 인천연구원, 2025년. https://www.ii.re.kr/storage/report/BB0000051240.pdf</li><li>조승헌, 「신용카드 중심의 인천 역외소비 실태 분석」, 인천연구원, 2019년. https://www.ii.re.kr/storage/report/BB0000008469.pdf</li><li>David L. Huff, 「Defining and Estimating a Trading Area」, Journal of Marketing 28권 3호, 1964년, 34~38쪽. https://doi.org/10.1177/002224296402800307</li><li>김하운, 「인천 '정부소비' 평균 이하 '경제 국비' 늘려야」, 인천투데이 경세제민 연재, 2023년 6월 19일.</li></ul><h4>[사진 출처]</h4><ul><li>[사진1] 인천광역시 보도자료(식품산업과) ‘2026 농특산물 인천장터’ 개장 이미지파일 “2025년 사진”, 2026년 10월 23일 제공, 2025년 10월 29일 촬영, 공공누리 출처표시. https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015809939</li><li>[사진2] 인천광역시 보도자료(식품산업과) ‘2026년 비상설 직거래장터’ 개최 이미지파일 “2025년 비상설장터 현장”, 2026년 10월 20일 제공, 2025년 5월 30일 촬영, 공공누리 출처표시. https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015787612</li></ul></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">발행 경세제민 AI·경제연구소(주) (Gyeongsejemin AI &amp; Economic Research Institute Co., Ltd.) · 발행인 김효진 · 편집인 김효진<br>(22180) 인천광역시 미추홀구 수봉남로24번길 74 · 사업자등록번호 170-86-04032 · 032-777-0421 · weminaimax@weminai.com<br>청소년보호책임자 김갑봉 · 032-777-0421 · weminaimax@weminai.com</div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">자료의 글과 그림은 연구소의 지적재산입니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
