@@ -1,0 +1,89 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>검단구·서해구 정산금 451억 합의, 현금 211억에 상계 240억 · AI경제저널</title>
+<meta name="description" content="당초 648억에서 197억 줄어, 감액률 30.4%">
+<link rel="canonical" href="https://news.weminai.com/media/gdsh01.html">
+<meta property="og:type" content="article"><meta property="og:title" content="검단구·서해구 정산금 451억 합의, 현금 211억에 상계 240억">
+<meta property="og:description" content="당초 648억에서 197억 줄어, 감액률 30.4%">
+<meta property="og:url" content="https://news.weminai.com/media/gdsh01.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/gdsh01_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">정치행정</div>
+ <h1>검단구·서해구 정산금 451억 합의, 현금 211억에 상계 240억</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.24</span><span class="dt">업데이트 2026.12.24 12:20</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>당초 648억에서 197억 줄어, 감액률 30.4%</p><p>올해 120억 지급, 91억은 구의회 동의 거쳐 2027년 말</p><p>시설관리공단 출자금·장학회 출연금 배분은 추후 협의</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 인천시(시장 박찬대)는 지난 23일 시청 대접견실에서 서해구, 검단구와 두 구의 안정적 정착을 위한 업무협약을 맺었다고 밝혔다. 두 구는 옛 서구가 올해 상반기 집행한 예산의 정산금을 451억원으로 정했다.</p>
+<figure><img src="img/gdsh01_01.jpg" alt="인천시·서해구·검단구 단체장이 업무협약서를 들어 보이고 있다." loading="lazy"><figcaption>인천시·서해구·검단구 단체장이 지난 23일 인천시청 대접견실에서 업무협약서를 들어 보이고 있다.</figcaption></figure>
+<p>검단구가 서해구에 현금으로 주는 돈은 211억원이다. 나머지 240억원은 서해구가 검단구에 넘겨야 할 돈과 상계 처리한다. 두 구는 7월 1일 서구에서 나뉘어 출범한 뒤 정산금을 두고 맞서 왔다.</p>
+<p>협약식에는 김교흥 국회의원(더불어민주당, 인천 서구갑), 모경종 국회의원(더불어민주당, 인천 서구병), 구재용 서해구청장, 김진규 검단구청장이 참석했다. 두 구 지역 시의원도 자리했다.</p>
+<h2>648억에서 451억으로, 197억 줄여 합의</h2>
+<p>두 구의 입장 차이는 정산 기준과 금액, 지급 시기에 걸쳐 있었다. 처음 정산금은 648억원이었다. 최종 합의액 451억원은 처음보다 197억원 적고, 감액률로 계산하면 30.4%다.</p>
+<p>시는 시와 지역 국회의원의 중재, 두 구의 상호 협력으로 합의가 이뤄졌다고 설명했다. 검단구는 인천시의 적극적인 중재와 지속적인 협의로 금액을 정했다고 밝혔다.</p>
+<h2>상계 240억은 기금 164억, 집행잔액 47억, 주차장 29억</h2>
+<p>검단구에 따르면 상계 240억원은 세 갈래다. 서해구가 검단구에 넘겨야 하는 통합재정안정화기금 원금과 이자 164억원이 가장 크다. 이월사업비 등 집행잔액 47억원이 뒤를 잇는다.</p>
+<p>나머지 29억원은 주차장특별회계 구비 승계자금이다. 서해구는 이 240억원을 검단구에 넘기지 않는 대신 그만큼 정산금을 덜 받는다.</p>
+<p>검단구는 현금 211억원 가운데 검단구의회 의결을 마친 120억원을 이달 24일까지 지급한다. 나머지 91억원은 구의회 동의를 받아 2027년 12월 31일까지 지급할 예정이다. 다만 앞으로 시설관리공단 출자금 배분에 따른 금액은 상계 처리할 수 있게 했다.</p>
+<h2>서해구도 주차장 보조금 72억 연내 지급</h2>
+<p>돈은 서해구에서 검단구로도 간다. 검단구에 따르면 서해구는 주차장특별회계의 국비와 시비 보조금 승계자금 72억원을 올해 말까지 검단구에 지급한다. 검단구는 이 돈을 451억원 정산과 상계 항목에 넣지 않고 따로 적었다.</p>
+<p>연내 두 구 사이 현금 이동만 보면 검단구에서 서해구로 120억원, 서해구에서 검단구로 72억원이 간다.</p>
+<h2>지방자치법의 재산 승계와 분쟁조정 절차</h2>
+<p>지방자치법 제8조는 지방자치단체를 나누면 새로 그 지역을 맡은 자치단체가 사무와 재산을 승계한다고 정한다. 지역으로 사무와 재산을 가르기 어려우면 자치구의 경우 광역시장이 사무와 재산의 한계와 승계할 자치단체를 지정한다.</p>
+<p>같은 법 제165조는 자치단체 사이 분쟁을 시·도지사나 행정안전부 장관이 당사자 신청을 받아 조정할 수 있게 했다. 서해구는 10월 27일 분쟁조정을 신청했고, 이번 협약에서 이 신청을 철회하기로 했다.</p>
+<p>지방자치법 제47조는 예산의 심의와 확정, 예산 외의 의무부담을 지방의회 의결 사항으로 둔다. 검단구는 91억원을 구의회 동의를 받아 지급하겠다고 밝혔다.</p>
+<h2>출자금·장학회 출연금 배분 협의, 시 지원 규모 비공개</h2>
+<p>합의에서 빠진 항목도 있다. 두 구는 시설관리공단 출자금과 서동이장학회 출연금의 배분을 계속 협의하기로 했다. 시는 두 구에 적극적인 재정지원을 하기로 했으나, 지원 규모는 밝히지 않았다.</p>
+<p>박찬대 시장은 “행정구역은 나뉘었지만 주민들의 일상은 여전히 이어져 있다”고 말했다. 이어 “두 구의 재정 여건을 세심히 살펴 안정적인 정착을 적극 뒷받침하겠다”고 밝혔다.</p>
+<p>김진규 검단구청장은 “이번 협약은 양 구 간 정산 문제를 해소하고 검단구의 안정적인 정착과 지속적인 발전을 위한 기반을 마련했다는 점에서 의미가 크다”고 말했다.</p>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="sgcf01.html">인천시, 서해구 조정교부금 83억원 11월 조기 교부</a></li><li><a href="ncs01.html">인천 신설 3구 공간전략, 청사 넘어 자족·통합 과제</a></li><li><a href="sdbg01.html">연수구 행정체제개편팀 송도 분구 지원, 송도구 법안 2년 넘게 소위</a></li><li><a href="mcc01.html">서해구, 해사국제상사법원 본청사 유치 요청…2028년 3월 개원까지 16개월</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#검단구</span><span>#서해구</span><span>#재정정산</span><span>#행정체제개편</span><span>#인천시</span><span>#업무협약</span><span>#통합재정안정화기금</span><span>#주차장특별회계</span><span>#분쟁조정</span><span>#지방자치법</span></div>
+<div class="refs"><h3>참고문헌</h3><ul><li>“인천시, 서해구‧검단구의 안정적 정착을 위한 업무협약”, 인천광역시 행정체제개편지원과, 2026년 12월 23일, <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016273499" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016273499</a></li><li>“검단구, 서해구와 재정 정산 합의… 안정적 구정 운영 기반 마련”, 인천광역시 검단구 기획예산실, 2026년 12월 23일</li><li>“지방자치법”(2026년 10월 15일 시행) 제8조·제47조·제165조, 국가법령정보센터, <a href="https://www.law.go.kr/법령/지방자치법" target="_blank" rel="noopener">https://www.law.go.kr/법령/지방자치법</a></li><li>“국회의원 김교흥”, 대한민국국회, <a href="https://www.assembly.go.kr/members/22nd/KIMKYOHEUNG" target="_blank" rel="noopener">https://www.assembly.go.kr/members/22nd/KIMKYOHEUNG</a></li><li>“국회의원 모경종”, 대한민국국회, <a href="https://www.assembly.go.kr/members/22nd/MOGYEONGJONG" target="_blank" rel="noopener">https://www.assembly.go.kr/members/22nd/MOGYEONGJONG</a></li></ul><h4>[사진 출처]</h4><ul><li>[사진1] 인천광역시 검단구 제공, “검단구, 서해구와 재정 정산 합의… 안정적 구정 운영 기반 마련” 붙임 사진, 2026년 12월 23일</li></ul></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
+

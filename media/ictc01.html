@@ -1,0 +1,96 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>인천교통공사 처장, 딸 응시한 채용 문서 8건 결재에 회피 신청 0건 · AI경제저널</title>
+<meta name="description" content="채용검증위원회는 내부 팀장 5명, 외부위원 0명">
+<link rel="canonical" href="https://news.weminai.com/media/ictc01.html">
+<meta property="og:type" content="article"><meta property="og:title" content="인천교통공사 처장, 딸 응시한 채용 문서 8건 결재에 회피 신청 0건">
+<meta property="og:description" content="채용검증위원회는 내부 팀장 5명, 외부위원 0명">
+<meta property="og:url" content="https://news.weminai.com/media/ictc01.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/ictc01_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">정치행정</div>
+ <h1>인천교통공사 처장, 딸 응시한 채용 문서 8건 결재에 회피 신청 0건</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.24</span><span class="dt">업데이트 2026.12.24 12:20</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>채용검증위원회는 내부 팀장 5명, 외부위원 0명</p><p>이해충돌방지법, 가족이 직무관련자면 14일 안 신고</p><p>업무 배제 간부, 정기인사 요직 발령 하루 만에 정정</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 이순학 인천시의원(더불어민주당, 검단구2)은 지난 21일 최정규 인천교통공사 사장, 인천시 교통정책국장과 면담했다고 지난 22일 밝혔다. 채용 의혹을 받는 간부를 요직에 발령했다가 하루 만에 정정한 인사를 따진 자리였다.</p>
+<figure><img src="img/ictc01_01.jpg" alt="이순학 인천시의원이 행정사무감사에서 질의하고 있다." loading="lazy"><figcaption>이순학 인천시의원이 행정사무감사에서 질의하고 있다.</figcaption></figure>
+<p>의혹의 뼈대는 채용을 총괄한 간부가 딸이 응시한 채용의 문서를 결재하고도 회피를 신청하지 않은 일이다. 이해충돌방지법은 가족이 직무관련자인 사실을 안 날부터 14일 안에 신고하고 회피를 신청하게 한다.</p>
+<h2>채용대행 선정부터 인사위원회 보고까지 결재 8건</h2>
+<p>이 의원이 11월 18일 낸 자료를 보면 경영지원처장 A씨는 올해 일반직 신입사원 채용 문서 8건을 결재했다. 4월 7일 채용대행 용역 선정계획이 처음이고 8월 13일 인사위원회 심의결과 보고가 마지막이다.</p>
+<p>A씨는 딸의 필기시험 전날인 7월 10일 문제지 인쇄 점검결과를 결재했다. 7월 29일 면접위원 선정 계획, 8월 11일과 12일 채용검증위원회 구성·결과 보고도 결재했다. 필기시험 날에는 딸이 시험을 치른 서인천고 고사장의 총괄감독책임자였다.</p>
+<p>공사는 의회에 낸 감독관 배치표에 총괄감독책임자를 적지 않았다. 친인척 임직원 감독관 지정 사항은 없다고 보고했다. A씨가 총괄감독이었다는 사실은 11월 17일 행정사무감사 질의에서 나왔다.</p>
+<p>공사 감사실 자료에서 A씨의 딸은 지난해 채용 필기전형에서 떨어졌다. 올해 채용에서는 A씨가 결재선에 있는 가운데 최종 합격했다.</p>
+<p>공사는 6월 2일 신입사원 채용공고를 냈고, 인사위원회 심의결과 보고 다음 날인 8월 14일 최종합격자를 발표했다.</p>
+<h2>지난해 4건이던 회피 신청, 올해 0건</h2>
+<p>공사가 의회에 낸 자료에서 올해 채용과 관련한 이해충돌방지법 제5조 신고·회피 신청은 한 건도 없었다. 지난해에는 면접위원이 낸 4건이 있었다.</p>
+<p>채용 공정성을 살피는 8월 12일 채용검증위원회 위원은 내부 팀장 5명이었고 외부위원은 없었다. 이해충돌·회피 항목 점검 결과는 해당사항 없음이었다. 위원회 구성과 결과 보고의 결재선은 팀장, 처장(A씨), 본부장이었다.</p>
+<p>인사위원회 위원인 시스템관리처장 B씨도 자녀가 합격했지만 회피를 신청하지 않았다. 올해 일반직 합격자 88명 가운데 임직원 친인척은 7명이고, 이 가운데 2명이 처장급 간부의 혈족이다.</p>
+<h2>이해충돌방지법 제5조 14일 안 신고, 제11조 공개채용 예외</h2>
+<p>이해충돌방지법 제2조는 공직유관단체 임직원을 공직자로, 공직자의 가족을 사적이해관계자로 정한다. 지방공사는 공직자윤리법 제3조의2에 따른 공직유관단체 지정 대상이다. 공사가 의회에 낸 자료에도 지난해 이 법 제5조에 따른 신고·회피가 4건 있었다.</p>
+<p>법 제5조 제1항은 직무관련자가 사적이해관계자인 사실을 안 공직자가 안 날부터 14일 안에 소속기관장에게 서면으로 신고하고 회피를 신청하게 한다. 같은 항 제10호는 채용·승진·전보·상벌·평가 직무를 대상으로 적었다.</p>
+<p>제28조 제2항은 제5조 제1항을 어기고 사적이해관계자를 신고하지 않은 공직자에게 2000만원 이하 과태료를 매긴다. 제26조는 법을 어긴 공직자를 공공기관의 장이 징계하도록 정한다. A씨와 B씨가 법을 어겼는지는 아직 공식 판단이 나오지 않았다.</p>
+<p>가족 채용 자체를 막는 조항은 제11조다. 채용업무를 맡은 공직자의 가족은 채용할 수 없다. 다만 공개경쟁채용시험이나 다수인 대상 채용시험에 합격하면 예외다.</p>
+<h2>배제 한 달 만에 7호선 운영사업단장 발령</h2>
+<p>공사 감사실은 10월 21일 이 사안의 익명 제보를 받았다. 사장과 상임감사는 10월 21일과 27일 보고를 받았지만 별도 직무 배제는 없었다. 감사실은 10월 26일부터 11월 13일까지 자체 조사했다.</p>
+<p>공사는 행정사무감사 다음 날인 11월 18일 A씨를 업무에서 빼고 인재개발원으로 보냈다. 이어 11월 19일 인천시에 특정감사를 요청했다.</p>
+<p>시는 11월 30일부터 지난 4일까지 사전조사를 했고, 지난 11일 공사 사장에게 ‘특정감사가 진행 중이니 인사 등 관련 업무에 신중을 기하라’는 공문을 보냈다.</p>
+<p>공사는 지난 17일 2027년 1월 1일자 정기인사를 고시했다. A씨는 7호선 운영사업단장에 이름을 올렸다. 공사는 하루 뒤인 지난 18일 A씨의 발령지를 인재개발원으로 정정했다.</p>
+<p>최 사장은 면담에서 “인천시 감사가 진행 중인 사실을 확인했다”고 해명했다고 이 의원은 전했다. 시의 본감사는 2027년 1월 11일부터 22일까지 예정돼 있다.</p>
+<p>B씨는 정년이 6개월 남았다는 이유로 보직을 지키고 있다. 최 사장은 면담에서 “자리를 비우면 안전에 문제가 생긴다”는 해명을 되풀이했다고 이 의원은 전했다.</p>
+<h2>2년 신규채용 470명 중 임직원 친인척 23명</h2>
+<p>공사가 11월 17일 의회에 낸 자료에서 2025~2026년 일반직·공무직 신규채용 470명 가운데 임직원 친인척은 23명(4.9%)이다. 일반직은 지난해 95명 중 4명(4.2%)에서 올해 88명 중 7명(8.0%)으로 늘었다.</p>
+<p>이 의원은 “알고도 발령했다면 비호이고, 몰랐다면 무능”이라고 말했다. 이어 “8년 전 친인척 27명 채용으로 지적받고도 달라진 것이 없고, 이번에도 의회의 지적은 안중에도 없었다”고 밝혔다.</p>
+<p>이 의원은 감사 종료 때까지 관련 간부의 직무 배제와 정기인사 발령·정정 경위 규명을 요구했다. 시 감사 결과에 따른 관계자 엄중 조치와 사장 관리책임 문책도 함께 요구했다.</p>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="ictr01.html">인천도시철도 무임승차 4년 새 78.7% 증가…못 받은 운임 533억원</a></li><li><a href="aiglass01.html">AI·스마트안경 부정행위 예방 조례안, 양인모 인천시의원 발의</a></li><li><a href="icdp01.html">민주당 당론 ‘조희대 탄핵’ 이후 인천 국회의원 12명 행보</a></li><li><a href="icbus01.html">인천 광역버스 첫 대광위 준공영제, 계양·검단 2개 노선 국비 50%</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#인천교통공사</span><span>#이해충돌방지법</span><span>#회피신청</span><span>#채용의혹</span><span>#채용검증위원회</span><span>#이순학</span><span>#인천시의회</span><span>#행정사무감사</span><span>#특정감사</span><span>#친인척채용</span></div>
+<div class="refs"><h3>참고문헌</h3><ul><li>“인천시의회 이순학 의원, 인천교통공사의 안일한 인사 실태 비판”, 인천광역시의회, 2026년 12월 22일, <a href="https://www.icouncil.go.kr/main/bbs/bbsMsgDetail.do?msg_seq=4559&amp;bgcd=council&amp;bcd=report" target="_blank" rel="noopener">https://www.icouncil.go.kr/main/bbs/bbsMsgDetail.do?msg_seq=4559&amp;bgcd=council&amp;bcd=report</a></li><li>“인천시의회 이순학 의원, 인천교통공사 채용비리 질타...2년간 친인척 채용만 23명”, 인천광역시의회, 2026년 11월 18일, <a href="https://www.icouncil.go.kr/main/bbs/bbsMsgDetail.do?msg_seq=4437&amp;bgcd=council&amp;bcd=report" target="_blank" rel="noopener">https://www.icouncil.go.kr/main/bbs/bbsMsgDetail.do?msg_seq=4437&amp;bgcd=council&amp;bcd=report</a></li><li>“2026년 인천교통공사 직무능력중심 신입사원 채용공고”, 인천교통공사 공고 제2026-215호, 2026년 6월 2일, <a href="https://www.ictr.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=720&amp;bcd=hire" target="_blank" rel="noopener">https://www.ictr.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=720&amp;bcd=hire</a></li><li>“2026년도 인천교통공사 신입사원 채용 서류전형 결과 및 인성검사‧필기시험 공고”, 인천교통공사, 2026년 7월 7일, <a href="https://www.ictr.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=724&amp;bcd=hire" target="_blank" rel="noopener">https://www.ictr.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=724&amp;bcd=hire</a></li><li>“2026년 인천교통공사 신입사원 채용시험 최종합격자 및 임용후보자 등록 공고”, 인천교통공사 공고 제2026-306호, 2026년 8월 14일, <a href="https://www.ictr.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=730&amp;bcd=hire" target="_blank" rel="noopener">https://www.ictr.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=730&amp;bcd=hire</a></li><li>“공직자의 이해충돌 방지법”(2026년 10월 2일 시행) 제2조·제5조·제11조·제26조·제28조, 국가법령정보센터, <a href="https://www.law.go.kr/법령/공직자의이해충돌방지법" target="_blank" rel="noopener">https://www.law.go.kr/법령/공직자의이해충돌방지법</a></li><li>“공직자윤리법”(2026년 10월 2일 시행) 제3조의2, 국가법령정보센터, <a href="https://www.law.go.kr/법령/공직자윤리법" target="_blank" rel="noopener">https://www.law.go.kr/법령/공직자윤리법</a></li></ul><h4>[사진 출처]</h4><ul><li>[사진1] 인천광역시의회 제공, “인천시의회 이순학 의원, 인천교통공사의 안일한 인사 실태 비판” 붙임, 2026년 12월 22일, <a href="https://www.icouncil.go.kr/main/bbs/bbsMsgDetail.do?msg_seq=4559&amp;bgcd=council&amp;bcd=report" target="_blank" rel="noopener">https://www.icouncil.go.kr/main/bbs/bbsMsgDetail.do?msg_seq=4559&amp;bgcd=council&amp;bcd=report</a></li></ul></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
+
