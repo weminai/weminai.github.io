@@ -1,0 +1,101 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[어민·수산] 꽃게철 NLL 중국 불법 자망 129.5㎞ 철거 · AI경제저널</title>
+<meta name="description" content="통발 8705개 함께 철거, 수산생물 10톤 방류">
+<link rel="canonical" href="https://news.weminai.com/media/ysb08.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[어민·수산] 꽃게철 NLL 중국 불법 자망 129.5㎞ 철거">
+<meta property="og:description" content="통발 8705개 함께 철거, 수산생물 10톤 방류">
+<meta property="og:url" content="https://news.weminai.com/media/ysb08.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/ysb08_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">해양</div>
+ <h1>[어민·수산] 꽃게철 NLL 중국 불법 자망 129.5㎞ 철거</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.26</span><span class="dt">업데이트 2026.12.26 05:20</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+  <div class="subs"><p>통발 8705개 함께 철거, 수산생물 10톤 방류</p><p>영해 정박·배회 처벌 근거 담은 시행령 10월 시행</p><p>중국 어업법도 12년 만에 개정</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 해양수산부가 서해 북방한계선(NLL, Northern Limit Line) 이남 해역에서 중국 불법 어구를 일곱 차례 걷어냈다고 12월 1일 밝혔다. 철거 기간은 가을 꽃게 성어기인 9월 16일부터 11월 29일까지다. 이 해역은 주요 꽃게 어장이다.</p>
+<p>철거한 자망은 172틀, 129.5㎞다. 통발은 45틀 8705개다. 해수부는 철거한 어구 값을 약 2억7000만원으로 추정했다. 철거하면서 확인한 꽃게 등 수산생물 약 10톤은 현장에서 바로 바다에 풀었다. 해수부는 그 값을 약 1억4000만원으로 잡았다.</p>
+<p>일곱 차례 철거에는 한국수산자원공단과 한국어촌어항공단 철거선 2척이 나섰다. 해양경찰청 서해5도특별경비단이 현장 안전을 맡았다. 서해5도특별경비단은 NLL 불법 외국어선 단속을 전담하려고 2017년 만든 조직이다.</p>
+<h2>소청도 남동쪽에서 시작한 철거</h2>
+<p>첫 철거는 9월 16일부터 21일까지 인천 옹진군 소청도 남동쪽 NLL 이남 해역에서 했다. 이 기간 걷어낸 것은 중국 통발 2450개와 자망 20㎞ 등이다. 철거하면서 꽃게 약 3.1톤도 바다에 풀어 줬다.</p>
+<p>해수부는 9월 22일 첫 철거 결과를 냈다. 철거만으로는 한계가 있어 중국 측에 단속 강화를 요청했고, 정보 공유 같은 공동 대응 체계도 강화할 예정이라고 밝혔다.</p>
+<p>해수부는 12월 1일 불법조업을 억제하고 한국 해역 어업질서를 세우려고 철거를 추진했다고 설명했다. 해수부는 철거 해역에서 중국 어선 동향을 계속 살피고, 어구를 다시 설치하면 추가로 철거할 계획이다.</p>
+<h2>범정부 NLL 불법조업 대응 방안</h2>
+<p>철거는 정부가 8월 27일 내놓은 서해 북방한계선 불법조업 외국어선 대응 방안에 따른 조치다. 해양경찰청·외교부·통일부·국방부·해양수산부가 함께 마련했다. 이에 앞서 8월 11일 해경·해군·해수부·지자체 등은 단속 세력 31척을 연평도 인근에 투입했다.</p>
+<p>단속 세력은 이날 연평도 인근에 장기 체류하던 중국 어선 8척을 나포하고 24척을 퇴거시켰다. 서해 NLL 해역은 외국어선 조업이 금지된 해역이다. 이 해역에는 남북 군사세력이 밀집해 단속 세력이 다가가기 어렵다. 정부는 일부 외국어선이 이 점을 알고 불법조업을 이어 간다고 설명했다.</p>
+<p>대응 방안은 네 갈래다. NLL 이남 전 해역 단속 강화, 불법 어구 강제 철거와 인공시설물 설치, 현장 단속역량 강화, 공조 단속과 외교 협력 강화다. 정부는 인공시설물이 그물을 끌며 조업하는 활동을 어렵게 한다고 설명했다.</p>
+<p>해경은 서해5도특별경비단에 신형 특수기동정 2척을 들이고, 연평·대청도 특수진압대에 이어 백령 특수진압대를 새로 두기로 했다. 통일부는 장기적으로 평화수역 조성 방안 등 협력 방안을 추진하겠다고 밝혔다.</p>
+<p>예대열 당시 순천대 인문학술원 학술연구교수는 2022년 『한국학연구』 제64집 논문에서 서해 5도 수역 불법조업의 배경을 짚었다. 2000년 한중어업협정에서 서해 5도 수역은 잠정조치수역 북단의 현행조업유지수역이 됐다.</p>
+<p>예 교수는 이 때문에 중국어선은 이 바다가 자국 배타적 경제수역 안에 있다며 자유롭게 조업하고, 한국어선은 조업한계선과 특정해역 지정으로 제약을 받는다고 분석했다. 중국어선이 해경 단속 때 NLL 북쪽으로 옮겼다가 단속이 끝나면 다시 내려오기를 되풀이한다고도 적었다.</p>
+<h2>정박·배회 처벌 근거와 벌금 상향</h2>
+<p>정부는 대응 방안에서 조업하려고 바다에 정박하거나 물품을 보급하는 행위도 처벌하겠다고 했다. 정부는 10월 27일 영해 및 접속수역법 시행령(대통령령 제36786호)을 고쳐 공포하고 같은 날 시행했다.</p>
+<p>새로 둔 제6조의2는 통항과 직접 관련 없는 행위를 둘로 정했다. 하나는 영해에서 통상적인 항행에 딸리지 않는 정박·정류·계류·배회다. 다른 하나는 통항과 직접 관련 없이 다른 선박에 선박용품을 주거나 받는 행위다.</p>
+<p>외교부는 이 조항이 불법조업 처벌 근거를 명확히 했다고 설명했다. 시행령 정비는 8월 대응 방안에서 외교부가 맡은 과제였다.</p>
+<p>벌금도 올랐다. 5월 12일 개정·시행한 경제수역어업주권법(법률 제21637호)은 불법 어업활동 벌금 상한을 3억원에서 15억원으로 올렸다. 외교부는 8월 대응 방안에서 이 개정과 처벌 사례를 재외공관을 거쳐 중국에 알리겠다고 했다.</p>
+<p>해경은 10월 14일 서·남해 전 해역에서 합동 단속을 벌이겠다고 밝혔다. 중국 타망어선(그물을 끌며 조업하는 어선)이 조업을 다시 시작하는 16일부터다. 한국 배타적경제수역(EEZ)에서 조업할 수 있는 중국 허가어선 1150척 가운데 711척이 타망어선이다.</p>
+<h2>12년 만에 바뀐 중국 어업법</h2>
+<p>중국도 법을 바꿨다. 중국 전국인민대표대회 상무위원회는 2025년 12월 27일 중화인민공화국 어업법을 고쳤다. 2013년 이후 12년 만이다. 중국은 개정법을 2026년 5월 1일부터 시행했다.</p>
+<p>개정법은 벌금을 올리고 미등록 어선 조업을 금지했다. 다른 나라 해역에서 한 불법조업을 처벌하는 규정과 관리감독 장(章)도 새로 넣었다.</p>
+<p>외교부는 12월 7일 서울에서 조업질서 담당관 회의를 열었다. 남진 동북·중앙아시아국장이 주재했고 중국 지역 공관 담당관과 해수부·해경 관계자, 해양 분야 전문가가 참석했다. 참석자들은 올해 NLL 인근을 비롯한 서해 조업질서를 평가했다.</p>
+<p>회의에서는 바뀐 시행령을 중국에 알리는 방안과 중국 어업법 개정 뒤 후속 입법 동향을 다뤘다. 참석자들은 “중국 내 주요 출항지에서부터 계도·단속 등 중측의 불법조업 근절 노력을 견인하는 것이 중요하다”는 데 인식을 같이했다.</p>
+<figure><img src="img/ysb08_02.jpg" alt="외교부가 12월 7일 서울에서 연 2026년 하반기 중국지역 조업질서 담당관회의" loading="lazy"><figcaption>외교부가 12월 7일 서울에서 연 2026년 하반기 중국지역 조업질서 담당관회의</figcaption></figure>
+<h2>줄어든 인천 꽃게 어획 한도</h2>
+<p>해수부 수산정보포털 어업생산통계를 보면 2025년 인천 꽃게 생산량은 6985톤으로 국내 생산량 26.4%를 차지했다. 충남 9426톤(35.7%)에 이어 둘째다. 인천 생산량 가운데 71.5%인 4996톤은 자망으로 잡았다.</p>
+<p>총허용어획량(TAC, Total Allowable Catch)은 어종별 연간 어획 상한이다. 해수부는 대상 업종을 정해 TAC를 배정한다.</p>
+<p>인천시가 2월 19일 낸 자료를 보면 해수부는 2025년 7월부터 적용한 시행계획에서 2026년도 꽃게 TAC를 3891톤으로 정했다. 전년도 6702톤보다 42% 적다.</p>
+<p>이 시행계획에서 인천 배정 물량은 전년도 5883톤에서 3076톤으로 48% 줄었다. 인천시는 해수부 유보량 679톤을 더 확보했다. 여기에 자체 유보량을 보태 1093톤을 어업인에게 추가 배정할 계획이라고 2월 19일 밝혔다.</p>
+<p>해수부는 2026년 7월 1일 시행한 2026/2027 어기 시행계획에서 꽃게 TAC를 업종별 총량 배분(1단계)에서 어선별 배분(2단계)으로 올렸다. NLL 어장인 서해특정해역과 연평도 수역은 이 상향에서 뺐다.</p>
+<p>인천시 수산자원연구소는 6월 9~10일 을왕리(당시 중구, 지금 영종구)와 강화군 매음리 해역에 어린 꽃게 170만마리를 풀었다.</p>
+<figure><img src="img/ysb08_01.jpg" alt="인천시 수산자원연구소 관계자가 2026년 6월 어린 꽃게 방류에 나선 배 위에서 펼침막을 들고 섰다" loading="lazy"><figcaption>인천시 수산자원연구소 관계자가 2026년 6월 어린 꽃게 방류에 나선 배 위에서 펼침막을 들고 섰다</figcaption></figure>
+<div class="refs"><h3>참고문헌</h3><ul><li>해양수산부, “해수부, 서해 북방한계선(NLL) 이남 해역의 중국 불법 어구 집중 철거 완료” 보도자료, 2026.12.01., <a href="https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69654&amp;menuSeq=971&amp;bbsSeq=10" target="_blank" rel="noopener">https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69654&amp;menuSeq=971&amp;bbsSeq=10</a> , <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791862" target="_blank" rel="noopener">https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791862</a></li><li>해양수산부, “서해 북방한계선(NLL) 이남 해역 중국 불법 어구 집중 철거” 보도자료, 2026.09.22., KDI 경제교육·정보센터 게재본, <a href="https://eiec.kdi.re.kr/policy/materialView.do?num=287352" target="_blank" rel="noopener">https://eiec.kdi.re.kr/policy/materialView.do?num=287352</a></li><li>해양경찰청·외교부·통일부·국방부·해양수산부, “정부, 서해 북방한계선(NLL) 불법조업 외국어선 대응 방안 발표” 공동 보도자료, 2026.08.27., <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775657" target="_blank" rel="noopener">https://www.korea.kr/briefing/pressReleaseView.do?newsId=156775657</a></li><li>해양경찰청, “외국어선 본격 조업 개시, 불법조업 기승 대비 서·남해 해역 대대적 단속 활동 추진” 보도자료, 2026.10.14., <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785175" target="_blank" rel="noopener">https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785175</a></li><li>외교부, “서해 조업질서 확립 및 불법조업 근절을 위한 대응 방안 점검” 보도자료, 2026.12.07., <a href="https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377863" target="_blank" rel="noopener">https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377863</a></li><li>영해 및 접속수역법 시행령 [시행 2026. 10. 27.] [대통령령 제36786호, 2026. 10. 27., 일부개정] 제6조의2, <a href="https://www.law.go.kr/법령/영해및접속수역법시행령" target="_blank" rel="noopener">https://www.law.go.kr/법령/영해및접속수역법시행령</a></li><li>배타적 경제수역에서의 외국인어업 등에 대한 주권적 권리의 행사에 관한 법률 [시행 2026. 5. 12.] [법률 제21637호, 2026. 5. 12., 일부개정] 제16조의2, <a href="https://www.law.go.kr/법령/배타적경제수역에서의외국인어업등에대한주권적권리의행사에관한법률" target="_blank" rel="noopener">https://www.law.go.kr/법령/배타적경제수역에서의외국인어업등에대한주권적권리의행사에관한법률</a></li><li>중화인민공화국 생태환경부, “中华人民共和国渔业法”(2025.12.27. 제14기 전국인민대표대회 상무위원회 제19차 회의 개정, 2026.5.1. 시행), <a href="https://www.mee.gov.cn/ywgz/fgbz/fl/202609/t20260908_1165306.shtml" target="_blank" rel="noopener">https://www.mee.gov.cn/ywgz/fgbz/fl/202609/t20260908_1165306.shtml</a></li><li>인천광역시, “인천시, 해수부와 협의 통해 꽃게 TAC 추가 물량 이끌어내” 보도자료, 2026.02.19., <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014180771" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014180771</a></li><li>해양수산부, “내일도 풍요로운 바다를 위해, ’26/’27 총허용어획량(TAC) 총 62만 톤 확정” 보도자료, 2026.06.30., KDI 경제교육·정보센터 게재본, <a href="https://eiec.kdi.re.kr/policy/materialView.do?num=283498" target="_blank" rel="noopener">https://eiec.kdi.re.kr/policy/materialView.do?num=283498</a></li><li>인천광역시, 수산 통계 꽃게생산 시도별업종별(출처 해양수산부 수산정보포털 어업생산통계), 2026.09.28. 갱신, <a href="https://www.incheon.go.kr/ocean/OC020203" target="_blank" rel="noopener">https://www.incheon.go.kr/ocean/OC020203</a></li><li>인천광역시, “인천시, 어린 꽃게 170만 마리 을왕·강화 해역 방류” 보도자료, 2026.06.10., <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014901035" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014901035</a></li><li>예대열(2022), “서해 5도 연구의 현황과 과제: 관할권 문제를 중심으로”, 『한국학연구』 제64집, 인하대학교 한국학연구소, 755~779쪽, <a href="https://korea.inha.ac.kr/sites/inhakorea/upfiles/tb_kor_study/64/22.pdf" target="_blank" rel="noopener">https://korea.inha.ac.kr/sites/inhakorea/upfiles/tb_kor_study/64/22.pdf</a></li></ul><h4>[사진 출처]</h4><ul><li>[사진1] 외교부, “2026년 하반기 중국지역 조업질서 담당관회의.jpg”, 2026.12.07. 보도자료 붙임, 공공누리 출처표시, <a href="https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377863" target="_blank" rel="noopener">https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377863</a></li><li>[사진2] 인천광역시, “꽃게 방류 사진.png”, 2026.06.10. 보도자료 “인천시, 어린 꽃게 170만 마리 을왕·강화 해역 방류” 이미지파일, 공공누리 제1유형(출처표시), <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014901035" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000014901035</a></li></ul></div>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="ysb07.html">[해운협정] 한중 해운회담 합의 반년, 인천-르자오 컨테이너 항로 첫 취항</a></li><li><a href="ysb06.html">[해양경계] 서해 공동어로구역 19년, 논문 넷이 짚은 기준선·제재·국내정치</a></li><li><a href="ysb05.html">서해5도특별경비단이 말하는 NLL 이남 영해의 허구</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#서해바다</span><span>#어민수산</span><span>#북방한계선</span><span>#NLL</span><span>#중국어선</span><span>#불법조업</span><span>#불법어구</span><span>#꽃게</span><span>#서해5도특별경비단</span><span>#총허용어획량</span></div>
+<div class="refs"><h3>참고문헌</h3><ul><li>인천항만공사, “IPA, 2027년도 예산 7,302억원 확정” 보도자료, 2026.12.17., <a href="https://www.icpa.or.kr/article/view.do?articleKey=33431&amp;boardKey=217&amp;menuKey=400" target="_blank" rel="noopener">https://www.icpa.or.kr/article/view.do?articleKey=33431&amp;boardKey=217&amp;menuKey=400</a></li><li>인천항만공사, “박인서 IPA 사장, 인천신항 1-2단계 현장경영 ‘개장·안전 직접 챙긴다’” 보도자료, 2026.11.30., <a href="https://www.icpa.or.kr/article/view.do?articleKey=33340&amp;boardKey=217&amp;menuKey=400" target="_blank" rel="noopener">https://www.icpa.or.kr/article/view.do?articleKey=33340&amp;boardKey=217&amp;menuKey=400</a></li><li>인천광역시, “개항 143년 만에 시민 품으로… 인천항 내항 1·8부두 재개발 착공식 열려” 보도자료, 2026.12.22., <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016260960" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016260960</a></li><li>인천광역시, “인천시, 시민과 가까워질 내항... 악취관리도 꼼꼼히” 보도자료, 2026.12.22., <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016257353" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016257353</a></li><li>항만공사법 [시행 2026. 9. 18.] [법률 제21467호, 2026. 3. 17., 타법개정] 제3조·제4조·제10조·제11조, <a href="https://www.law.go.kr/법령/항만공사법" target="_blank" rel="noopener">https://www.law.go.kr/법령/항만공사법</a></li><li>항만공사법 시행령 [시행 2026. 1. 2.] [대통령령 제35947호, 2025. 12. 30., 타법개정] 제5조, <a href="https://www.law.go.kr/법령/항만공사법시행령" target="_blank" rel="noopener">https://www.law.go.kr/법령/항만공사법시행령</a></li><li>해양수산부·부산·인천·울산·여수광양항만공사, “항만공사 통합 로드맵 수립 및 법제도 정비 방안 연구” 과업지시서, 2026.11.05., 해양수산부 공고 제2026-1450호, 나라장터 R26BK01813256 첨부, <a href="https://www.g2b.go.kr" target="_blank" rel="noopener">https://www.g2b.go.kr</a></li><li>해양수산부, “해양수산 공공기관 대전환의 시작, ‘공공기관 기능개혁 TF’ 발족” 보도자료, 2026.09.07., KDI 경제정보센터, <a href="https://eiec.kdi.re.kr/policy/materialView.do?num=286440" target="_blank" rel="noopener">https://eiec.kdi.re.kr/policy/materialView.do?num=286440</a></li><li>송효진·정수현(2022), “항만과 도시 간 상생을 위한 로컬 항만 거버넌스 구축방안에 관한 연구: 전문가 AHP 결과를 토대로”, 『한국항해항만학회지』 46(6), 538~546쪽, <a href="https://koreascience.kr/article/JAKO202209636297930.pdf" target="_blank" rel="noopener">https://koreascience.kr/article/JAKO202209636297930.pdf</a></li></ul><h4>[사진 출처]</h4><ul><li>[사진1] 인천광역시, “4-1 (사진자료) 조감도.png”, 2026.12.22. 보도자료 붙임, 공공누리 제1유형(출처표시), <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016260960" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016260960</a></li><li>[사진2] 인천광역시, “1-1 (사진자료) 차량사진.jpeg”, 2026.12.22. 보도자료 붙임, 공공누리 제1유형(출처표시), <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016257353" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016257353</a></li></ul></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 임시00155(인천광역시) · 등록일 2026년 11월 10일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
