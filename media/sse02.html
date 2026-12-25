@@ -1,0 +1,90 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[사회연대경제] 시행령안 우선구매 1.5%, 현장 제안 3~5% · AI경제저널</title>
+<meta name="description" content="전담기관 지방재정공제회, 중개기관 자본금 5000만원">
+<link rel="canonical" href="https://news.weminai.com/media/sse02.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[사회연대경제] 시행령안 우선구매 1.5%, 현장 제안 3~5%">
+<meta property="og:description" content="전담기관 지방재정공제회, 중개기관 자본금 5000만원">
+<meta property="og:url" content="https://news.weminai.com/media/sse02.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/sse02_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">경제</div>
+ <h1>[사회연대경제] 시행령안 우선구매 1.5%, 현장 제안 3~5%</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.26</span><span class="dt">업데이트 2026.12.26 06:00</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+    <div class="subs"><p>전담기관 지방재정공제회, 중개기관 자본금 5000만원</p><p>2025년 공공기관 사회적기업 제품 구매율 3.02%</p><p>의견 제출은 2027년 1월 11일까지</p></div>
+ <div class="body">
+<figure><img src="img/sse02_01.jpg" alt="12월 15일 정부세종컨벤션센터 2026년 사회연대경제 활성화 성과공유회에서 대구광역시가 혁신모델 우수사례를 발표하고 있다" loading="lazy"><figcaption>12월 15일 정부세종컨벤션센터 2026년 사회연대경제 활성화 성과공유회에서 대구광역시가 혁신모델 우수사례를 발표하고 있다</figcaption></figure>
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 행정안전부가 2026년 11월 30일 사회연대경제기본법 시행령 제정령안을 입법예고했다. 제정령안은 공공기관이 사회연대경제기업 제품·용역 구매목표로 담아야 하는 최저 비율을 원칙적으로 구매 총액의 1.5%로 잡았다. 의견은 2027년 1월 11일까지 받는다.</p>
+<p>사회연대경제기본법은 2027년 3월 16일 시행된다. 제정령안 부칙도 시행일을 같은 날로 잡았다. 법은 사회연대경제기업에 더할 법인·단체, 사회연대금융 전담기관, 공공기관 우선구매 비율을 대통령령에 맡겼다. 제정령안은 이 위임 사항을 담았다.</p>
+<p>제정령안 주요내용은 11개 항목이다. 기본계획과 시·도 계획 수립 절차, 사회연대경제발전위원회 구성, 중개기관 지정 요건, 공공서비스 위탁 때 우선고려 기준이 들어갔다. 제정령안은 매년 7월 첫째 목요일을 사회연대경제의 날로 두었다.</p>
+<h2>우선구매 1.5%, 현장 제안은 3%에서 5%</h2>
+<p>기본법 제19조는 공공기관 구매계획에 사회연대경제기업생산품 구매계획을 따로 담게 했다. 대통령령으로 정하는 비율 이상의 구매목표를 넣고 그 구매계획을 이행하게 했다. 실적이 목표에 현저히 못 미치면 중소벤처기업부장관이 개선조치를 요구할 수 있다.</p>
+<p>제정령안은 그 비율을 해당 연도 제품·용역 구매 총액의 1.5%로 잡았다(안 제34조). 기관 특성상 달리 정할 필요가 있으면 공공기관의 장이 중소벤처기업부장관과 협의해 따로 정할 수 있다. 공공기관의 장이 구매목표를 정할 때 전년도 실적 등을 고려해 이 비율 이상으로 잡으려 노력해야 한다는 조항도 두었다.</p>
+<p>우선구매 대상은 일곱 갈래 기업이 만든 제품과 용역이다(안 제33조). 사회적기업, 사회적협동조합, 마을기업, 자활기업, 소셜벤처기업이 들어간다. 소비자생활협동조합과 그 연합회, 행정안전부장관이 중소벤처기업부장관과 협의해 고시하는 법인·단체도 대상이다.</p>
+<p>앞서 현장 단체는 더 높은 비율을 제안했다. 제정령안이 나오기 두 달 전인 2026년 9월 30일, 국회 의원회관에서 하위법령 제정 세미나가 열렸다. 사회연대경제 단체인 한국사회연대경제는 이 자리에서 목표를 처음에는 3% 이상으로 두자고 제안했다. 장기적으로는 5%까지 높이자고 했다.</p>
+<p>사회적기업은 제정령안 우선구매 대상 일곱 갈래 가운데 하나다. 고용노동부는 해마다 공공기관 사회적기업 제품 구매실적을 공고한다. 공고를 보면 공공기관 857곳은 2025년 사회적기업 제품을 2조4160억원어치 샀다. 총구매액의 3.02%다. 2025년 4월 공고 당시 2024년 실적은 공공기관 850곳 2조3312억원, 3.08%였다. 고용노동부는 2026년 4월 공고에서 공공기관 70곳의 2022~2024년 실적을 정정했다.</p>
+<p>인천시는 2024년 총구매액 966억2100만원 가운데 130억200만원(13.46%)을 사회적기업 제품에 썼다. 2025년 계획은 134억1200만원(13.57%)이었다.</p>
+<p>인천시 2025년 사회적기업 제품 구매실적은 총구매액 1095억3900만원 가운데 66억5800만원이다. 구매율은 6.08%다. 2026년 계획도 66억7500만원(6.08%)이다.</p>
+<figure><img src="img/sse02_02.jpg" alt="12월 15일 2026년 사회연대경제 활성화 성과공유회에서 경기 광명시가 공공판로 확대 부문 최우수상을 받고 있다" loading="lazy"><figcaption>12월 15일 2026년 사회연대경제 활성화 성과공유회에서 경기 광명시가 공공판로 확대 부문 최우수상을 받고 있다</figcaption></figure>
+<h2>전담기관 지방재정공제회, 중개기관 자본금 5000만원</h2>
+<p>기본법은 사회연대금융을 사회문제를 개선하고 사회적 가치를 높이려는 금융으로 정의했다(제2조제6호). 이 금융은 사회연대경제조직과 사회연대경제 관련 사업에 투자·융자·보증 등을 하며 자금의 지속가능한 선순환을 추구한다. 기본법 제18조는 행정안전부장관이 그 전담기관을 지정할 수 있게 하고, 지정할 수 있는 기관은 대통령령으로 정하게 했다.</p>
+<p>제정령안은 행정안전부장관이 한국지방재정공제회를 전담기관으로 지정한다고 정했다(안 제30조). 행정안전부는 조문별 제정이유서에서 사회연대금융을 지원할 전담체계와 안정적인 재원 운용기반을 확보한다는 점을 입법효과로 들었다. 국가가 출연금을 주면 전담기관은 별도 계정을 두어 관리한다. 계정 돈은 사회연대경제조직 투자·융자·보증, 중개기관 육성 등에 쓴다(기본법 제18조).</p>
+<p>제정령안은 계정 용도에 중개기관이 함께 쓰는 전산설비 구축·운영, 재무구조 개선 컨설팅과 금융 교육, 정책 개발 지원을 더했다. 투자·융자·보증 등에 따른 위험 분담도 넣었다(안 제32조).</p>
+<p>한국지방재정공제회는 한국지방재정공제회법으로 세운 법인이다. 법 제1조는 지방자치단체 등을 상대로 공제제도를 운영해 지방자치단체 건전 재정 운영과 지방재정 발전에 이바지하는 것을 목적으로 삼았다. 시·도와 시·군·구, 지방자치단체가 출연하거나 출자한 법인 등이 회원이 될 수 있다.</p>
+<p>중개기관은 지방자치단체·금융기관 등에서 자금을 받아 지역기금·민간기금 관리·운용 업무를 맡는다. 사회연대경제조직 창업과 성장도 돕는다(기본법 제17조). 제정령안은 중개기관 자본금을 5000만원으로 잡았다. 회사가 아닌 법인은 납입 출자금 총액, 기본재산 가액 등을 자본금으로 본다(안 제25조).</p>
+<p>9월 세미나에서는 중개기관 자본금 요건을 3000만원 수준으로 낮추자는 제안도 나왔다. 전담기관을 공공기관에 한정하지 말고, 자격을 갖춘 민간 기관도 지정될 수 있게 하자는 제안도 있었다.</p>
+<h2>범정부 점검과 2028~2032년 제1차 기본계획</h2>
+<p>행정안전부는 12월 22일 정부세종청사에서 사회연대경제 발전 종합계획 범정부 협의체 회의를 열었다. 20개 관계부처 146개 과제 이행상황을 점검했다. 2027년 초 범정부 사회연대경제 추진계획을 발표하고, 제1차 기본계획(2028~2032년)을 세울 계획이라고 밝혔다.</p>
+<p>행정안전부는 이 회의 보도자료에서 종합계획 이행 성과도 밝혔다. 사회적협동조합과 마을기업 등의 취득세·재산세 감면을 새로 만들어 2027년 시행할 예정이다. 국유재산 사용요율을 재산가액의 2.5%에서 1%로 낮춰 기업 경영 여건을 개선했다고도 했다.</p>
+<p>시행령 제정령안에 의견이 있으면 국민참여입법센터 누리집에 내거나 우편·전자우편·팩스로 행정안전부장관에게 낸다. 마감은 2027년 1월 11일이다.</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>&quot;사회연대경제기본법 시행령 제정령안 입법예고&quot;(행정안전부 공고 제2026-1495호), 행정안전부, 2026.11.30., <a href="https://opinion.lawmaking.go.kr/gcom/ogLmPp/89716" target="_blank" rel="noopener">https://opinion.lawmaking.go.kr/gcom/ogLmPp/89716</a></li><li>행정안전부, &quot;사회연대경제기본법 시행령 제정령(안)&quot;, 2026.11.30., 국민참여입법센터 입법예고 89716 첨부, <a href="https://opinion.lawmaking.go.kr/gcom/ogLmPp/89716" target="_blank" rel="noopener">https://opinion.lawmaking.go.kr/gcom/ogLmPp/89716</a></li><li>행정안전부, &quot;사회연대경제기본법 시행령 제정안 조문별 제정이유서&quot;, 2026.11.30., 국민참여입법센터 입법예고 89716 첨부, <a href="https://opinion.lawmaking.go.kr/gcom/ogLmPp/89716" target="_blank" rel="noopener">https://opinion.lawmaking.go.kr/gcom/ogLmPp/89716</a></li><li>사회연대경제기본법(법률 제21921호, 2026.9.15. 제정, 2027.3.16. 시행), 국가법령정보센터, <a href="https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289577" target="_blank" rel="noopener">https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289577</a></li><li>한국지방재정공제회법(법률 제15805호), 국가법령정보센터, <a href="https://www.law.go.kr/법령/한국지방재정공제회법" target="_blank" rel="noopener">https://www.law.go.kr/법령/한국지방재정공제회법</a></li><li>&quot;사회연대경제기본법 시행 앞두고 범정부 정책 추진 상황 점검&quot;, 행정안전부 보도자료, 2026.12.22., <a href="https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&amp;nttId=131997" target="_blank" rel="noopener">https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&amp;nttId=131997</a></li><li>&quot;2025년 공공기관의 사회적기업 제품 구매실적 및 2026년 구매계획&quot;(고용노동부 공고 제2026-247호), 고용노동부, 2026.4.30., <a href="https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20260401559" target="_blank" rel="noopener">https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20260401559</a></li><li>&quot;2024년 공공기관의 사회적기업 제품 구매실적 및 2025년 구매계획&quot;(고용노동부 공고 제2025-210호), 고용노동부, 2025.4.30., <a href="https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20250402182" target="_blank" rel="noopener">https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20250402182</a></li><li>&quot;행안부, &#x27;2026년 사회연대경제 활성화 성과공유회&#x27;&quot;, 행정안전부 사진자료실, 2026.12.15., <a href="https://www.mois.go.kr/frt/bbs/type002/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000010&amp;nttId=131772" target="_blank" rel="noopener">https://www.mois.go.kr/frt/bbs/type002/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000010&amp;nttId=131772</a></li></ul><h4>[사진 출처]</h4><ul><li>[사진1] 행정안전부 사진자료실 배포 사진, &quot;행안부, &#x27;2026년 사회연대경제 활성화 성과공유회&#x27;&quot;(2026.12.15.)</li><li>[사진2] 행정안전부 사진자료실 배포 사진, 같은 게시물(2026.12.15.)</li></ul></div>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="sse01.html">[사회연대경제] 국내총생산 0.8%를 10%로, 열쇠는 시행령 30곳</a></li><li><a href="pp01.html">인천시 사회적기업 제품 구매액, 1년 새 130억원에서 67억원으로 감소</a></li><li><a href="jahwal01.html">자활근로 5000명 증원과 자활성공지원금 75% 감액안</a></li><li><a href="sewage01.html">[사회연대경제] 취약계층 고용지원금 월 144만원→50만원, 환노위 213억 증액</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#사회연대경제</span><span>#사회연대경제기본법</span><span>#시행령</span><span>#우선구매</span><span>#사회연대금융</span><span>#한국지방재정공제회</span><span>#사회적기업</span><span>#행정안전부</span><span>#한국사회연대경제</span><span>#인천시</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 임시00155(인천광역시) · 등록일 2026년 11월 10일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
