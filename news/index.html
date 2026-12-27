@@ -224,9 +224,16 @@ fetch('/data/posts.json',{cache:'no-cache'}).then(function(r){return r.json();})
      톱 = 「맨위」 날짜가 가장 늦은 글(같으면 글 시각이 늦은 글). 나머지 = 「헤드라인」 지정 시각이 늦은 차례로 넷까지. 지정 글이 다섯보다 적으면 있는 만큼만 보인다. 「헤드라인」:「내림」 글과 오피니언·기획연재는 서지 않는다. 2026-12-01 소장님 「헤드라인톱은 불평등이라고」 — 기획연재도 소장님이 「맨위」·「헤드라인」 지정을 단 글은 선다 */
   var dkey=function(s){ var m=String(s||"").match(/(\d{4})-(\d{2})-(\d{2})(?:\s+(\d{1,2}):(\d{2}))?/); return m?Date.UTC(+m[1],m[2]-1,+m[3],m[4]?+m[4]:0,m[5]?+m[5]:0):0; };
   /* 2026-12-16 소장님 「이기사 헤드라인으로 올리라」(sacho04 경세사초) — 오피니언도 소장님이 「맨위」·「헤드라인」 지정을 단 글은 선다(기획연재 12-01 예외와 같은 꼴). 지정 없는 오피니언은 그대로 서지 않는다 */   var okHL=function(p){ return p["헤드라인"]!=="내림" && ((secOf(p)!=="오피니언" && p["섹션"]!=="기획연재") || dkey(p["맨위"]) || /^지정/.test(String(p["헤드라인"]||""))); };
-  var tops=list.filter(function(p){ return okHL(p) && dkey(p["맨위"]); }).sort(function(a,b){ return (dkey(b["맨위"])-dkey(a["맨위"])) || (tm(b)-tm(a)); });
-  var picks=list.filter(function(p){ return okHL(p) && /^지정/.test(String(p["헤드라인"]||"")) && tops.indexOf(p)<0; }).sort(function(a,b){ return (dkey(b["헤드라인"])-dkey(a["헤드라인"])) || (tm(b)-tm(a)); });
-  var slots=tops.concat(picks).slice(0,5);
+  /* 2026-12-27 소장님 「최신순으로 상단에 배치되는 게 우선 아닙니까?」 「헤드라인도 마찬가지로 최신순 기사가 우선하는 게 상식이자 원칙 아니에요?」 「승인」 — 헤드라인 다섯 칸은 최신순이 원칙이다.
+     톱 = 「맨위」 날짜가 오늘·어제인 글 가운데 가장 늦게 지정한 글(없으면 1면에 걸 수 있는 가장 새 글). 나머지 넷 = 24시간 안에 「헤드라인」 지정한 글을 지정 시각이 늦은 차례로 먼저, 모자라면 가장 새 글 차례로 채운다.
+     채우는 글에서 오피니언과 「헤드라인」:「내림」 글은 뺀다(기획연재는 든다). 11-29 「지정한 글만 선다」는 이 줄로 갈음한다. 지정이 하루를 넘기면 저절로 최신 글에 자리를 내준다 */
+  var nowH=Date.now()+9*36e5;
+  var tops=list.filter(function(p){ return okHL(p) && dkey(p["맨위"]) && top(p); }).sort(function(a,b){ return (dkey(b["맨위"])-dkey(a["맨위"])) || (tm(b)-tm(a)); });
+  var picks=list.filter(function(p){ return okHL(p) && /^지정/.test(String(p["헤드라인"]||"")) && tops.indexOf(p)<0 && (nowH-dkey(p["헤드라인"]))<=864e5; }).sort(function(a,b){ return (dkey(b["헤드라인"])-dkey(a["헤드라인"])) || (tm(b)-tm(a)); });
+  var fillHL=function(p){ return p["헤드라인"]!=="내림" && secOf(p)!=="오피니언"; };
+  var slots=tops.length?[tops[0]]:[]; if(!slots.length){ var nf=list.filter(fillHL)[0]; if(nf) slots.push(nf); }
+  picks.forEach(function(p){ if(slots.length<5 && slots.indexOf(p)<0) slots.push(p); });
+  list.forEach(function(p){ if(slots.length<5 && slots.indexOf(p)<0 && fillHL(p)) slots.push(p); });
   if(!slots.length){ document.querySelector('.hero').hidden=true; slots=[]; }
   slots.forEach(use);
   var t=slots[0]||null;
@@ -256,19 +263,18 @@ fetch('/data/posts.json',{cache:'no-cache'}).then(function(r){return r.json();})
      4. 사진 칸 열하나째(옛 기획연재 칸)는 기획·학술(연재 아닌 학술 글) 섹션 칸으로 돌리고 1·2를 따른다 */
   var nowK=Date.now()+9*36e5, DAY=864e5, fresh=function(p){ return !!p && (nowK-tm(p))<=DAY; };
   var wd=new Date(nowK).getUTCDay(), opDay=(wd===1||wd===3||wd===5);
-  var LBL=FIX.slice(), got=[], stale={};
-  FIX.forEach(function(s,i){ var p;
-    if(i===5) return; /* 2026-12-22 소장님 “AI로 고정하지 말라” — 여섯째 칸은 아래에서 맨 나중에 채운다 */
-    if(i===8){ if(opDay){ LBL[i]="오피니언"; p=list.filter(function(q){ return secOf(q)==="오피니언" && pic(q); })[0]; } else { LBL[i]="기획연재"; p=list.filter(function(q){ return q["섹션"]==="기획연재" && pic(q) && slots.indexOf(q)<0; })[0]; } got[i]=p||null; if(p) used[p.id]=1; return; }
-    if(i===10){ LBL[i]="기획·학술"; p=list.filter(function(q){ return free(q) && pic(q) && secOf(q)==="기획·학술" && q["섹션"]!=="기획연재"; })[0]; }
-    else p=bySec(s,i>=6);
-    if(fresh(p)){ use(p); got[i]=p; } else { if(p) use(p); got[i]=p||null; stale[i]=p||null; } }); /* 하루 넘긴 섹션 글도 일단 그 칸에 잡아 두어 같은 섹션 두 칸이 한 글을 다투지 않게 한다 */
-  /* 2026-12-22 소장님 “이기사 한 자리에 너무 올래 머물러 있는 거 아닌가?”(aisemi01, 12.13 AI 칸 아흐레) “다른 기사로 채우라” — 2항에서 24시간 안 글이 모자라 하루 넘긴 섹션 글이 그대로 남으면, 1면에 안 걸린 글 가운데 그 글보다 새 가장 새 글(기획연재·오피니언 뺌)로 채운다. 칸 이름은 그 글의 섹션. 그보다 새 글이 없을 때만 섹션 글 그대로 */
-  Object.keys(stale).forEach(function(k){ var i=+k, ok=function(q){ return free(q) && (i<6||pic(q)) && q["섹션"]!=="기획연재" && secOf(q)!=="오피니언"; }, f=list.filter(function(q){ return ok(q) && fresh(q); })[0];
-    if(!f) f=list.filter(function(q){ return ok(q) && (!stale[i] || tm(q)>tm(stale[i])); })[0];
-    if(f){ if(stale[i]) delete used[stale[i].id]; use(f); got[i]=f; LBL[i]=secOf(f); } });
-  /* 2026-12-22 소장님 “AI로 고정하지 말라” “중요기사로 채우라” — 제목 칸 여섯째(옛 AI 칸)는 섹션을 고정하지 않는다. 다른 칸을 다 채운 뒤 1면에 안 걸린 글 가운데 가장 중요한 글을 건다. 중요도는 11-01 1면 배치 원칙 「중요도 순」(날짜·시각이 새 차례, 같은 때는 섹션 중요도 순)을 따르고 기획연재·오피니언은 뺀다. 칸 이름은 그 글의 섹션 */
-  (function(){ var p=list.filter(function(q){ return free(q) && q["섹션"]!=="기획연재" && secOf(q)!=="오피니언"; })[0]; got[5]=p||null; if(p){ use(p); LBL[5]=secOf(p); } })();
+  /* 2026-12-27 소장님 「어떻게 제2공항철도 기사가 아래에 있지?」 「최신순으로 상단에 배치되는 게 우선 아닙니까?」 「승인」 — 열두 칸은 최신순이 첫째다.
+     위 제목 칸 여섯 → 아래 사진 칸 여섯 차례로, 헤드라인에 안 걸린 가장 새 글부터 채운다(기획연재 포함, 오피니언 뺌). 사진 칸은 대표그림 있는 글.
+     섹션은 한 줄 안에 한 섹션 두 편까지로만 가른다. 칸 이름은 그 글의 섹션. 월·수·금 사진 칸 셋째는 가장 새 오피니언(12-12 요일 칸 가운데 오피니언만 남김).
+     12-02·12-12·12-22 섹션 고정·24시간 갈음·여섯째 중요기사 칸 규칙은 이 줄로 갈음한다. 아래 기획연재 칸은 12-19 「코너마다 최신」대로 따로 선다 */
+  var LBL=[], got=[];
+  deep.forEach(function(p){ if(slots.indexOf(p)<0) delete used[p.id]; });
+  var rowT=take(6,false), rowP;
+  if(opDay){ var opP=list.filter(function(q){ return secOf(q)==="오피니언" && pic(q); })[0]; rowP=take(5,true); if(opP) rowP.splice(Math.min(2,rowP.length),0,opP); }
+  else rowP=take(6,true);
+  for(var gi=0;gi<6;gi++){ got[gi]=rowT[gi]||null; got[6+gi]=rowP[gi]||null; }
+  got.forEach(function(p,i){ LBL[i]=p?secOf(p):"중요기사"; });
+  deep.forEach(use);
   var EMP=function(s,ph){ return '<a href="'+K(s)+'">'+(ph?'<div class="ph emp"></div>':'')+'<div class="k"><span class="s">'+esc(s)+'</span></div><h3>'+esc(MSG0[s]||"첫 기사를 준비하고 있습니다")+'</h3></a>'; };
   var MSG0={"기획·학술":"논문 해설과 역사·문학·철학 연재가 이 자리에 실립니다","인문·학술":"논문 해설과 역사·문학·철학 연재가 이 자리에 실립니다","기획연재":"연재는 아래 「기획연재」 칸에서 돌아가며 보입니다"};
   var K3=function(p,s){ return '<div class="k"><span class="s">'+esc(s)+'</span><span class="d">'+esc(dstr(p["날짜"]))+'</span></div>'; };
