@@ -1,0 +1,102 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 “김갑봉 기자”. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. “경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다” 안내 문구, “전체기사 · 첫 화면” 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 “인천해양주권”(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 “가운데 정열하세요” “하단부” “지침입니다”
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 “이 양식을 우리 기사에 준용해야 한다” “올린 기사 전부”)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 “김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm”, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 “AI경제저널=김갑봉 기자 |”로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 “하한선 5개 상한선 20개”
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 “--›” 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[해양 AI 융복합⑱·최종] 2032년 새 해기사, 수요의 절반 · AI경제저널</title>
+<meta name="description" content="필요 3866명에 공급 1876명, 자율운항 규칙도 그해">
+<link rel="canonical" href="https://news.weminai.com/media/mai18.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[해양 AI 융복합⑱·최종] 2032년 새 해기사, 수요의 절반">
+<meta property="og:description" content="필요 3866명에 공급 1876명, 자율운항 규칙도 그해">
+<meta property="og:url" content="https://news.weminai.com/media/mai18.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/mai18_02.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">해양</div>
+ <h1>[해양 AI 융복합⑱·최종] 2032년 새 해기사, 수요의 절반</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.27</span><span class="dt">업데이트 2026.12.27 18:16</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+  <div class="subs"><p>필요 3866명에 공급 1876명, 자율운항 규칙도 그해</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 2026년 12월 18일 영국 런던에서 국제해사기구(IMO) 제112차 해사안전위원회가 끝났다. 위원회는 자율운항선박 강제 기준을 2030년에 채택해 2032년에 발효한다는 일정표에 합의했다. 자율운항선박은 사람이 덜 타거나 아예 타지 않고 다니는 배다.</p>
+<p>한국 시간표도 2032년에 겹친다. 완전자율운항선박 기술개발 사업이 그해까지고, 부산항 진해신항 1단계도 그해 문을 열 계획이다. 한국은 수출입 물동량 99.7%가 항만을 거친다.</p>
+<p>그런데 배를 다룰 사람이 모자란다. 정부는 자율운항선박 기본계획에 2032년 새로 필요한 해기사(배를 모는 항해사와 기관을 맡는 기관사)를 3866명, 공급을 1876명 수준으로 적었다. 절반에 못 미친다.</p>
+<h2>당장 줄지 않는 해기사 수요</h2>
+<p>자율운항선박이 나오면 해기사 수요가 준다는 예측이 있다. 정영석·정대율·이상일(2025)은 이 예측을 전하면서도 당장 기존 배를 대체해 수요가 줄지는 않는다고 봤다.</p>
+<p>이 논문은 국내 항만을 오가는 내항상선 해기사 부족이 2022년 589명에서 2032년 3936명으로 는다는 전망을 실었다.</p>
+<p>외국을 오가는 외항상선도 다르지 않다. 신상훈·신용존(2024)은 외국인 해기사를 태워도 2030년 2645명이 모자란다고 예측했다.</p>
+<p>기본계획은 3866명이 어떤 배까지 셈한 수치인지 밝히지 않았다. 세 전망은 대상과 셈법이 달라 크기를 견줄 수 없지만 모두 부족을 가리킨다.</p>
+<p>기본계획은 해기사가 모자란 까닭을 고령화와 청년 선원 이직에서 찾았다. 선원 44%가 60세 이상이다. 20대와 30대를 더해도 21%다.</p>
+<h2>배에서 육지로 넓어지는 해기사 일</h2>
+<p>해기사가 맡을 일도 달라진다. 정부는 배에 타는 선원 중심 교육을 육지에서 배를 다루는 원격운항자까지 넓히고, 원격운항 면허와 자격을 새로 설계하기로 했다.</p>
+<p>임성주·신용존(2022)은 원격제어와 자동화로 항해사와 기관사 일의 경계가 사라진다고 봤다. 두 일을 함께 맡는 원격운항 해기사를 기르자고 제안했다.</p>
+<p>IMO는 선원 국제 자격 기준도 손질하고 있다. 지난해 6월 선원 훈련·자격 협약 전면 검토를 끝내는 목표를 2031~2032년에서 2029~2030년으로 앞당겼다.</p>
+<p>항만에서는 위험한 일부터 기계에 맡긴다. 해양수산부(해수부) 전략은 컨테이너 고정과 줄잡이(배를 부두에 묶고 푸는 일)를 무인화하는 기술을 담았다. 노·사·정 협의체를 꾸려 단계적으로 바꾸겠다고 했다.</p>
+<h2>기술보다 2년 먼저 정해질 규칙</h2>
+<p>IMO는 5월 화물선에 쓰는 강제력 없는 기준을 채택했고 7월 1일부터 시행했다. 이번 위원회는 각국이 배를 띄워 본 경험을 모으는 틀과 보고 양식을 승인했다. 원격으로 배를 다루는 사람의 능력도 살필 항목이다.</p>
+<p>한국 정부 사업은 올해 시작해 2032년까지 간다. 사람 없이 배가 스스로 판단해 다니는 가장 높은 단계(레벨4)가 목표다. 국제 강제 기준은 이 사업이 끝나기 2년 전에 채택될 예정이다.</p>
+<figure><img src="img/mai18_c1.png" alt="2032년으로 모이는 사람·배·항만 시간표(국제해사기구·해양수산부·산업통상부·부산항만공사 자료, 경세제민 AI·경제 연구소 작성)" loading="lazy"><figcaption>2032년으로 모이는 사람·배·항만 시간표(국제해사기구·해양수산부·산업통상부·부산항만공사 자료, 경세제민 AI·경제 연구소 작성)</figcaption></figure>
+<p>정부는 국제표준 제안을 늘린다. 기본계획은 국제표준 제안·채택 목표를 올해 2건, 2030년 15건, 2035년 25건으로 잡았다. 해수부는 9월에 20개 기관이 함께하는 대응협의체를 가동했다.</p>
+<p>정도현 해수부 해사안전국장은 국제기준에 “국내기술과 경험을 적극적으로 반영하는 것이 중요하다”고 말했다.</p>
+<p>바다에서는 시험선 해양누리호가 자료를 쌓고 있다. 자율운항선박법에 따른 국내 첫 운항 승인을 받은 배다. 승인 기간은 2027년 11월 30일까지다. 선박해양플랜트연구소는 이 자료를 국제표준과 규범을 만드는 근거로 쓸 예정이다.</p>
+<figure><img src="img/mai18_01.jpg" alt="운항 승인 뒤 첫 시범운항에 나선 자율운항 시험선 해양누리호. 2026년 7월 9일 공개(선박해양플랜트연구소)" loading="lazy"><figcaption>운항 승인 뒤 첫 시범운항에 나선 자율운항 시험선 해양누리호. 2026년 7월 9일 공개(선박해양플랜트연구소)</figcaption></figure>
+<h2>진해신항 첫 부두 2030년, 광양 시험장 2029년</h2>
+<p>배를 맞을 항만도 바쁘다. 해수부는 광양항에서 검증한 기술을 진해신항에 들여와 1단계를 AI 항만 본보기로 짓겠다고 했다.</p>
+<p>경쟁 항만은 더 빠르다. 배 한 척을 대는 자리(선석)에서 한 시간 동안 배와 부두 사이로 컨테이너를 옮긴 횟수는 지난해 칭다오항 116회, 싱가포르항 80회, 부산항 75회였다.</p>
+<p>진해신항 첫 부두 3선석 총사업비는 1조7183억원이다. 부산항만공사 계획에서 51%인 8779억원이 2028년 이후 몫이다(경세제민 AI·경제 연구소 계산).</p>
+<p>해수부는 2021년 12월 첫 부두를 2029년에 먼저 연다고 했다. 지금 부산항만공사가 적은 사업 기간은 2030년까지다.</p>
+<p>기술을 먼저 검증할 광양항 자동화 시험장(테스트베드)은 일정이 밀렸다. 해수부는 2021년 11월 사업 기간을 2022~2026년, 사업비를 6915억원으로 밝혔다. 올해 7월 착공 때는 2029년까지 7724억원으로 바뀌었다.</p>
+<figure><img src="img/mai18_02.jpg" alt="광양항 항만자동화 테스트베드 착공식에서 안전 시공을 다짐하는 참여업체 사람들. 2026년 7월 30일(해양수산부)" loading="lazy"><figcaption>광양항 항만자동화 테스트베드 착공식에서 안전 시공을 다짐하는 참여업체 사람들. 2026년 7월 30일(해양수산부)</figcaption></figure>
+<p>인천 신항도 비슷하다. 인천항만공사는 2024년 5월 1-2단계 자동화 부두를 2027년에 연다고 했다. 올해 3월에는 개장 목표를 2028년 하반기로 적었다.</p>
+<h2>2032년보다 먼저 오는 네 해</h2>
+<p>2027년에는 IMO가 각국 운항 경험을 모으기 시작할 예정이다. 2028년에는 강제 기준을 만들기 시작한다는 계획이다. 2029년은 광양 시험장 완공 목표 해다.</p>
+<p>2030년은 강제 기준 채택 목표 해다. 같은 해 진해신항 첫 부두 사업이 끝날 예정이다. 광양 시험장 완공 목표보다 1년 뒤다.</p>
+<p>정부가 완전자율운항선박을 띄우겠다고 잡은 해는 2035년이다. 그보다 3년 앞선 2032년, 정부 전망대로면 새로 필요한 해기사 3866명 가운데 1990명이 빈다(경세제민 AI·경제 연구소 계산).</p>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="mai17.html">[해양 AI 융복합⑰] 북극 얼음 AI 예측, 두께는 현장 실측</a></li><li><a href="mai16.html">[해양 AI 융복합⑯] 주기관 제어시스템 사이버 공격 가정한 민·관·군 훈련과 선박 사이버안전 법제화 계획</a></li><li><a href="mai15.html">[해양 AI 융복합⑮] 원격운항자 국가자격 신설 과제와 줄어드는 한국인 선원</a></li><li><a href="mai13.html">[해양 AI 융복합⑬] 2032년 1단계 9선석 진해신항, 2조원 장비와 단일 운영사로 짜는 피지컬 AI 항만</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#해양AI융복합</span><span>#자율운항선박</span><span>#국제해사기구</span><span>#해사안전위원회</span><span>#진해신항</span><span>#피지컬AI항만</span><span>#광양항</span><span>#해양누리호</span><span>#원격운항자</span><span>#해기사</span></div>
+<div class="refs"><h3>참고문헌</h3><ul><li>International Maritime Organization, &quot;IMO addresses threats to shipping and sets next steps for autonomous shipping rules&quot;(제112차 해사안전위원회, 2026년 12월 14~18일 결과), 2026년 12월 23일 열람. <a href="https://www.imo.org/en/mediacentre/pressbriefings/pages/msc-112-autonomous-shipping-maritime-security.aspx" target="_blank" rel="noopener">https://www.imo.org/en/mediacentre/pressbriefings/pages/msc-112-autonomous-shipping-maritime-security.aspx</a></li><li>International Maritime Organization, &quot;IMO adopts first global Code for autonomous ships&quot;, 2026년 5월 22일. <a href="https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-adopts-mass-code.aspx" target="_blank" rel="noopener">https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-adopts-mass-code.aspx</a></li><li>International Maritime Organization, &quot;Comprehensive review of the STCW Convention and Code&quot;(선원 훈련·자격 협약 전면 검토 안내), 2026년 11월 18일 열람. <a href="https://www.imo.org/en/mediacentre/hottopics/pages/comprehensive-review-of-the-stcw-convention-and-code-faq.aspx" target="_blank" rel="noopener">https://www.imo.org/en/mediacentre/hottopics/pages/comprehensive-review-of-the-stcw-convention-and-code-faq.aspx</a></li><li>산업통상부·해양수산부, 「자율운항선박 개발 및 상용화 촉진 기본계획」(제1차, 2026~2035), 2026년 10월 12일 공개. <a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172280/view" target="_blank" rel="noopener">https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172280/view</a></li><li>해양수산부, &quot;국내 자율운항 선박 기술 경쟁력 확보 위해 국제기준 논의에 산·학·연 공동 대응한다&quot;, 2026년 9월 8일. <a href="https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=68561&amp;menuSeq=971&amp;bbsSeq=10" target="_blank" rel="noopener">https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=68561&amp;menuSeq=971&amp;bbsSeq=10</a></li><li>선박해양플랜트연구소, &quot;국내 첫 운항승인 획득한 KRISO ‘해양누리호’, 운항승인 후 첫 시범운항 실시&quot;, 2026년 7월 9일. <a href="https://www.kriso.re.kr/gallery.es?mid=a10403000000&amp;bid=0019&amp;act=view&amp;list_no=1093" target="_blank" rel="noopener">https://www.kriso.re.kr/gallery.es?mid=a10403000000&amp;bid=0019&amp;act=view&amp;list_no=1093</a></li><li>해양수산부, &quot;항만이 ‘하나의 거대한 지능형 로봇’으로, 피지컬 AI 항만혁신 본격 추진&quot;, 2026년 7월 22일. <a href="https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=67543&amp;menuSeq=971&amp;bbsSeq=10" target="_blank" rel="noopener">https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=67543&amp;menuSeq=971&amp;bbsSeq=10</a></li><li>해양수산부, &quot;북극항로 시대 열 범정부 컨트롤타워 첫 가동&quot;(붙임2 남부 해양수도권 육성 중점 추진과제), 2026년 12월 17일. <a href="https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69941&amp;menuSeq=971&amp;bbsSeq=10" target="_blank" rel="noopener">https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69941&amp;menuSeq=971&amp;bbsSeq=10</a></li><li>부산항만공사, &quot;2026 BPA 항만개발 현황&quot;(진해신항 1-1단계 컨테이너부두 건설사업), 2026년 12월 23일 열람. <a href="https://www.busanpa.com/index.bpa?menuCd=DOM_000000103002002000" target="_blank" rel="noopener">https://www.busanpa.com/index.bpa?menuCd=DOM_000000103002002000</a></li><li>해양수산부, &quot;부산항, 한국형 스마트항만 개발로 세계TOP3 물류허브로 도약&quot;, 2021년 12월 28일. <a href="https://eiec.kdi.re.kr/policy/materialView.do?num=222158" target="_blank" rel="noopener">https://eiec.kdi.re.kr/policy/materialView.do?num=222158</a></li><li>해양수산부, &quot;국내 기술로 만든 자동화항만, 광양항에서 시작한다&quot;, 2021년 11월 26일. <a href="https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=43851&amp;menuSeq=971&amp;bbsSeq=10" target="_blank" rel="noopener">https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=43851&amp;menuSeq=971&amp;bbsSeq=10</a></li><li>해양수산부, &quot;피지컬 AI 항만 혁신, 광양항에서 시작한다&quot;, 2026년 7월 28일. <a href="https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=67620&amp;menuSeq=971&amp;bbsSeq=10" target="_blank" rel="noopener">https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=67620&amp;menuSeq=971&amp;bbsSeq=10</a></li><li>인천항만공사, &quot;IPA, 인천신항 1-2단계 컨테이너부두사업 우선협상대상자 선정&quot;, 2024년 5월 17일. <a href="https://www.icpa.or.kr/article/view.do?articleKey=27491&amp;boardKey=217&amp;menuKey=400" target="_blank" rel="noopener">https://www.icpa.or.kr/article/view.do?articleKey=27491&amp;boardKey=217&amp;menuKey=400</a></li><li>인천항만공사, &quot;인천항만공사, 인천신항 1-2단계 컨테이너부두 상부공사 착공&quot;, 2026년 3월 16일. <a href="https://www.icpa.or.kr/article/view.do?articleKey=31818&amp;boardKey=217&amp;menuKey=400" target="_blank" rel="noopener">https://www.icpa.or.kr/article/view.do?articleKey=31818&amp;boardKey=217&amp;menuKey=400</a></li><li>정영석·정대율·이상일, 「내항상선 해기사 수급위기와 외국인 해기사 도입에 관한 고찰」, 『해양환경안전학회지』 제31권 제1호, 해양환경안전학회, 2025년 2월, 80~87쪽. <a href="https://doi.org/10.7837/kosomes.2025.31.1.080" target="_blank" rel="noopener">https://doi.org/10.7837/kosomes.2025.31.1.080</a></li><li>신상훈·신용존, 「외항 상선 해기사 인력 수요 및 공급 예측에 관한 연구」, 『한국항해항만학회지』 제48권 제1호, 한국항해항만학회, 2024년 2월, 7~16쪽. <a href="https://doi.org/10.5394/KINPR.2024.48.1.7" target="_blank" rel="noopener">https://doi.org/10.5394/KINPR.2024.48.1.7</a></li><li>임성주·신용존, 「자율운항선박 도입에 따른 해기사 직능 변화와 인력양성에 관한 연구」, 『한국항해항만학회지』 제46권 제1호, 한국항해항만학회, 2022년 2월, 1~10쪽. <a href="https://doi.org/10.5394/KINPR.2022.46.1.1" target="_blank" rel="noopener">https://doi.org/10.5394/KINPR.2022.46.1.1</a></li><li>경세제민 AI·경제 연구소 계산 — 진해신항 첫 부두 총사업비 가운데 2028년 이후 몫 51% = 8779억원 ÷ 1조7183억원 × 100. 자료 부산항만공사, 2026 BPA 항만개발 현황(진해신항 1-1단계 컨테이너부두 건설사업), 2026년 12월 23일 열람. <a href="https://www.busanpa.com/index.bpa?menuCd=DOM_000000103002002000" target="_blank" rel="noopener">https://www.busanpa.com/index.bpa?menuCd=DOM_000000103002002000</a></li><li>경세제민 AI·경제 연구소 계산 — 2032년 신규 해기사 부족분 1990명 = 필요 3866명 − 공급 1876명. 자료 산업통상부·해양수산부, 자율운항선박 개발 및 상용화 촉진 기본계획(제1차, 2026~2035), 2026년 10월 12일 공개. <a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172280/view" target="_blank" rel="noopener">https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172280/view</a></li></ul><h4>사진 출처</h4><ul><li>[사진1] 선박해양플랜트연구소, 2026년 7월 9일 보도자료 사진, 공공기관 보도자료 사진(출처 표시)</li><li>[사진2] 해양수산부 사진뉴스, &quot;광양항에서 ‘항만자동화 시험장’ 구축사업 착공식 개최&quot;, 촬영 2026년 7월 30일, 공공기관 자료(출처 표시)</li><li>[도표1] 경세제민 AI·경제 연구소 작성. 자료 위 참고문헌의 국제해사기구, 산업통상부·해양수산부, 부산항만공사 발표</li></ul></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p>
+</div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
+
