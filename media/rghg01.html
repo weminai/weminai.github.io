@@ -1,0 +1,121 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[기후위기] 지역 2.3% 줄 때 79만톤 늘어난 인천 온실가스 · AI경제저널</title>
+<meta name="description" content="서해구 69만톤·옹진군 55만톤 증가">
+<link rel="canonical" href="https://news.weminai.com/media/rghg01.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[기후위기] 지역 2.3% 줄 때 79만톤 늘어난 인천 온실가스">
+<meta property="og:description" content="서해구 69만톤·옹진군 55만톤 증가">
+<meta property="og:url" content="https://news.weminai.com/media/rghg01.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/rghg01_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1>[기후위기] 지역 2.3% 줄 때 79만톤 늘어난 인천 온실가스</h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">기후·에너지</div>
+ <h1>[기후위기] 지역 2.3% 줄 때 79만톤 늘어난 인천 온실가스</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.27</span><span class="dt">업데이트 2026.12.27 18:04</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>서해구 69만톤·옹진군 55만톤 증가</p><p>에너지산업 부문 3105만톤, 인천 배출의 66.5%</p><p>전력 자급률 234%, 2019~2021년 시·도 1위</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 기후에너지환경부 소속 온실가스종합정보센터가 23일 2024년 지역 온실가스 확정치를 발표했다. 지역 총배출량은 6억9020만톤으로 1년 전보다 2.3% 줄었다. 인천은 4666만톤으로 79만톤(1.7%) 늘었다(경세제민 AI·경제 연구소 계산).</p>
+<p>증가는 서해구와 옹진군에 몰렸다. 두 곳에서 124만톤이 늘고 나머지 군·구 9곳은 모두 합쳐 45만톤 줄었다(경세제민 AI·경제 연구소 계산). 인천 배출의 66.5%는 발전과 열 생산이 든 에너지산업 부문에서 나왔다(경세제민 AI·경제 연구소 계산).</p>
+<figure><img src="img/rghg01_01.jpg" alt="2026년 8월 15일 인천 옹진군 덕적도바다역 앞에서 기후행동 실천단 자원활동가와 주민 등이 ‘함께 실천하는 탄소중립, 함께 지키는 덕적도’ 펼침막을 들고 기념촬영을 하고 있다" loading="lazy"><figcaption>2026년 8월 15일 인천 옹진군 덕적도바다역 앞에서 기후행동 실천단 자원활동가와 주민 등이 ‘함께 실천하는 탄소중립, 함께 지키는 덕적도’ 펼침막을 들고 기념촬영을 하고 있다</figcaption></figure>
+<h2>시·도 7곳 증가, 인천 증가량 넷째</h2>
+<p>시·도별 총배출량은 충남이 1억3650만톤으로 가장 많다. 전남광주 9850만톤, 경기 8680만톤이 뒤를 이었고 인천은 4666만톤으로 다섯째다(경세제민 AI·경제 연구소 계산).</p>
+<p>전남광주는 2026년 7월 출범한 통합특별시 기준으로 전남과 광주를 합친 값이다. 센터는 철강·석유화학 생산이 늘어난 전남광주(3.0%)와 경기의 배출이 늘었다고 설명했다.</p>
+<p>센터는 발전 부문 배출이 줄어든 강원이 1650만톤(27.1%) 줄어 감소 폭이 가장 컸다고 밝혔다. 경북 220만톤, 충북 190만톤이 뒤를 이었다.</p>
+<p>1년 새 배출이 늘어난 시·도는 7곳으로 전남광주 285만톤, 경기 133만톤, 울산 90만톤, 인천 79만톤 순이다(경세제민 AI·경제 연구소 계산). 세종 29만톤, 전북 9만톤, 대전 5500톤이 뒤를 이었다(경세제민 AI·경제 연구소 계산).</p>
+<p>인천에서는 에너지산업 부문이 3003만톤에서 3105만톤으로 101만톤(3.4%), 화학산업 공정 배출이 16만톤 늘었다(경세제민 AI·경제 연구소 계산). 수송은 19만톤, 폐기물은 13만톤 줄었다(경세제민 AI·경제 연구소 계산).</p>
+<h2>서해구 에너지산업 비중 70.9%, 옹진군 98.3%</h2>
+<p>센터 통계표는 인천 군·구 배출도 영종구·제물포구·서해구·검단구 같은 새 행정구역으로 나눠 냈다. 2024년 배출은 옹진군 2040만톤, 서해구 1388만톤으로 두 곳이 인천 총배출량의 73.5%다(경세제민 AI·경제 연구소 계산).</p>
+<p>1년 새 서해구는 69만톤 늘었다(경세제민 AI·경제 연구소 계산). 배출의 70.9%인 985만톤이 에너지산업 부문이고, 이 부문이 54만톤 늘었다(경세제민 AI·경제 연구소 계산). 서해구 배출은 2018년 1285만톤보다 8.0% 많다(경세제민 AI·경제 연구소 계산).</p>
+<p>옹진군은 55만톤 늘었고, 배출의 98.3%인 2004만톤이 에너지산업 부문이다(경세제민 AI·경제 연구소 계산). 옹진군 배출은 2018년 3433만톤보다 40.6% 적다(경세제민 AI·경제 연구소 계산).</p>
+<p>나머지 군·구 9곳은 모두 합쳐 45만톤 줄었다(경세제민 AI·경제 연구소 계산). 남동구가 14만톤으로 가장 많이 줄었고 제물포구 8만톤, 부평구와 연수구가 6만톤씩 줄었다(경세제민 AI·경제 연구소 계산).</p>
+<figure><img src="img/rghg01_c1.png" alt="인천 군·구별 온실가스 총배출량 증감, 2023→2024년. 자료 온실가스종합정보센터 「2026 지역 온실가스 통계」, 그림 AI경제저널." loading="lazy"><figcaption>인천 군·구별 온실가스 총배출량 증감, 2023→2024년. 자료 온실가스종합정보센터 「2026 지역 온실가스 통계」, 그림 AI경제저널.</figcaption></figure>
+<h2>2015년 정점보다 25.2% 감소</h2>
+<p>인천 총배출량은 2010년 5005만톤에서 2015년 6236만톤으로 정점을 찍은 뒤 2018년 6031만톤, 2023년 4587만톤으로 줄었다. 2024년 값은 정점보다 25.2% 적다(경세제민 AI·경제 연구소 계산).</p>
+<p>정부는 2025년 11월 2035 국가 온실가스 감축목표(NDC, Nationally Determined Contribution)를 확정했다. 2018년 순배출량 7억4230만톤 대비 53~61% 감축이다.</p>
+<p>같은 순배출량 기준으로 인천은 2018년 6011만톤에서 2024년 4636만톤으로 22.9% 줄었다(경세제민 AI·경제 연구소 계산). 시·도 16개 순배출량 합계는 13.4% 줄었다(경세제민 AI·경제 연구소 계산).</p>
+<p>총배출량으로 견주면 2018년 대비 인천은 22.6%, 시·도 16개 합계는 12.2% 줄었다(경세제민 AI·경제 연구소 계산). 두 합계 모두 지역에 나누지 못한 냉매 등 ‘기타’ 배출을 뺀 값이고, 2024년 기타는 3590만톤이다.</p>
+<p>인천 에너지산업 부문 배출은 2015년 4719만톤에서 2023년 3003만톤으로 줄었다. 이 부문 비중은 2013년 76.6%에서 2023년 65.5%로 내려갔다가 2024년 66.5%로 올랐다(경세제민 AI·경제 연구소 계산).</p>
+<figure><img src="img/rghg01_c2.png" alt="인천 온실가스 총배출량과 에너지산업 부문 배출, 2010~2024년. 자료 온실가스종합정보센터 「2026 지역 온실가스 통계」, 그림 AI경제저널." loading="lazy"><figcaption>인천 온실가스 총배출량과 에너지산업 부문 배출, 2010~2024년. 자료 온실가스종합정보센터 「2026 지역 온실가스 통계」, 그림 AI경제저널.</figcaption></figure>
+<h2>인천 에너지산업 배출, 시·도 16개 가운데 넷째</h2>
+<p>센터 인포그래픽을 보면 에너지산업(전력 생산) 배출에서 인천 비중은 11.4%로 충남 31.8%, 경기 14.0%, 경남 13.2% 다음 넷째다.</p>
+<p>센터는 2024년 인천 석탄 발전량이 2만2872GWh로 충남, 경남 다음 셋째로 많다고 밝혔다. 액화천연가스(LNG) 발전량은 2만4581GWh로 경기 다음 둘째다.</p>
+<p>센터 인포그래픽에 실린 한국전력거래소 발전설비현황(2024)을 보면 인천 화력 설비용량은 13.7GW이고 석탄이 37%, LNG가 62%다.</p>
+<h2>인천 간접배출 1266만톤, 전기·열 1153만톤</h2>
+<p>지역 통계는 국가 통계에 없는 간접배출량도 따로 낸다. 전기·열 간접배출은 공공 전기·열 생산 배출을 전기·열을 쓴 지역에 나눈 값이다. 폐기물 간접배출은 폐기물이 발생한 지역 기준이다.</p>
+<p>2024년 간접배출량은 2억5280만톤이다. 인천은 1266만톤으로 전기·열 1153만톤(전력 1087만톤, 열 67만톤), 폐기물 112만톤이다.</p>
+<p>에너지산업 부문 배출과 전기·열 간접배출은 산정 범위가 다르다. 시·도 16개 합계로 에너지산업 부문 배출은 2억7227만톤, 전기·열 간접배출은 2억3215만톤으로 에너지산업 부문이 4012만톤 많다(경세제민 AI·경제 연구소 계산).</p>
+<p>이 범위 차이를 그대로 둔 채 인천 에너지산업 부문 배출 3105만톤을 전기·열 간접배출 1153만톤으로 나누면 2.7배다(경세제민 AI·경제 연구소 계산). 충남 3.8배 다음 둘째다(경세제민 AI·경제 연구소 계산).</p>
+<p>경남 2.3배, 강원 2.0배, 전남광주 1.4배, 울산 1.1배가 뒤를 이었고 경기는 0.7배, 서울은 0.1배다(경세제민 AI·경제 연구소 계산). 전기·열 간접배출에서 인천 비중은 5.0%다(경세제민 AI·경제 연구소 계산).</p>
+<p>센터는 충남 전력 부문 배출을 7816만톤(국내 전력 부문의 33.7%)으로 따로 밝혔다. 충남 에너지산업 부문 배출 8669만톤의 90%다(경세제민 AI·경제 연구소 계산). 충남 전기·열 간접배출 2263만톤으로 나누면 3.5배다(경세제민 AI·경제 연구소 계산).</p>
+<figure><img src="img/rghg01_c3.png" alt="시·도별 에너지산업 부문 배출과 전기·열 간접배출, 2024년. 자료 온실가스종합정보센터 「2026 지역 온실가스 통계」, 그림 AI경제저널." loading="lazy"><figcaption>시·도별 에너지산업 부문 배출과 전기·열 간접배출, 2024년. 자료 온실가스종합정보센터 「2026 지역 온실가스 통계」, 그림 AI경제저널.</figcaption></figure>
+<h2>인천 전력 자급률 234%, 옹진군 1만3606%</h2>
+<p>이정섭 경상국립대 부교수와 이강원 서울대 부교수(당시)는 2023년 6월 『한국경제지리학회지』 논문에서 전력 자급률을 계산했다. 2019~2021년 평균 송전단 발전량을 한국전력 판매량으로 나눈 값이다.</p>
+<p>인천 자급률은 234.01%로 당시 시·도 17개 가운데 가장 높았다. 연평균 발전량은 5680만MWh, 소비량은 2427만MWh였다. 시·군·구 가운데 옹진군은 1만3605.56%였다.</p>
+<p>두 교수는 송변전·배전 손실을 통제하지 못해 생산지역 자급률이 실제보다 크게 나올 수 있다고 한계를 적었다. 결론은 “지역별 차등 전기요금제는 도입되어야 한다”였다.</p>
+<h2>인천 산업용 전기요금 kWh당 4.4~7.4원 인하</h2>
+<p>기후에너지환경부는 12월 22일 국무회의에 산업용 지역요금제 추진계획을 보고했다. 2027년 4월 1일부터 제주를 뺀 시·군·구 228곳을 지역 11곳으로 나눠 산업용 전기요금을 달리 매긴다.</p>
+<p>기후부는 송전비용과 전력자급률에 따라 광역권별로 킬로와트시(kWh)당 최대 11.4원, 지역 균형성장 여건에 따라 최대 5원을 내린다고 밝혔다. 서울과 경기 남부 대부분은 지금 요금을 유지한다.</p>
+<p>기후부 보도자료 붙임을 보면 kWh당 인하 폭은 수도권 남부 0~1원, 수도권 북부 4.4~7.4원, 중부권 9.5~13.5원, 남부권 12.4~16.4원이다.</p>
+<p>기후부와 한국전력공사가 8월 26일 공청회에서 공개한 설계안은 인천 등이 든 수도권 북부 인하 폭을 최대 10원으로 제시했다. 최종안에서 인천은 수도권 북부에 들어 kWh당 4.4~7.4원 내려간다.</p>
+<h2>인천 매립 배출, 처리지 기준 202만톤·발생지 기준 82만톤</h2>
+<p>센터는 폐기물을 처리한 곳 기준으로 매립 배출은 수도권매립지가 있는 인천이 202만톤(23.0%)으로 가장 많다고 밝혔다. 발생지 기준으로는 서울이 349만톤(26.3%)으로 가장 많다.</p>
+<p>인천에서 발생한 폐기물의 매립 배출은 82만톤이다. 인천 처리지 기준 202만톤은 인천 발생분의 2.5배다(경세제민 AI·경제 연구소 계산).</p>
+<h2>인천시 기후위기 적응대책, 2027~2031년 적용</h2>
+<figure><img src="img/rghg01_02.jpg" alt="2026년 9월 29일 인천지속가능발전협의회 회의실에서 ‘제4차 인천광역시 기후위기 적응대책 수립 중간보고회’가 열리고 있다" loading="lazy"><figcaption>2026년 9월 29일 인천지속가능발전협의회 회의실에서 ‘제4차 인천광역시 기후위기 적응대책 수립 중간보고회’가 열리고 있다</figcaption></figure>
+<p>인천시는 9월 29일 제4차 기후위기 적응대책 중간보고회를 열었다. 적응대책은 2027~2031년 5년 동안 적용할 법정계획이다. 시는 12월까지 계획을 확정해 기후에너지환경부에 낼 계획이라고 밝혔다.</p>
+<h2>통계 재계산 19건, 2027년부터 지역 잠정배출량</h2>
+<p>이번 통계는 탄소중립기본법 제36조에 따라 광역·시군구 245곳의 2010~2024년 배출량과 흡수량을 산정했다. 지역 온실가스 통계관리위원회 심의를 거쳤다. 재계산 사유 19건이 생겨 과거 연도 값도 다시 계산했다.</p>
+<p>통계표는 도로수송 배출을 주행거리(VKT, Vehicle Kilometers Traveled) 기준과 연료 공급량 기준으로 나눠 낸다. 보도자료의 시·도 총배출량은 주행거리 기준이다.</p>
+<p>연료 공급량 기준으로는 인천이 4509만톤으로 시·도 16개 가운데 일곱째이고, 1년 새 74만톤 늘었다(경세제민 AI·경제 연구소 계산). 센터는 확정 통계와 별도로 2027년부터 전 분야 지역별 잠정배출량을 산정해 지역에 공유할 계획이다.</p>
+<p>최민지 온실가스종합정보센터장은 지역 배출 목록(인벤토리) 보고서를 내고 지역 잠정배출량을 발표하겠다고 밝혔다. 그는 지방정부가 탄소중립 감축정책을 세우고 이행하게 적극 지원하겠다고 했다.</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>이정섭·이강원, 「지역별 차등 전기요금제 적용을 위한 공간 단위 검토: 시·군·구별 전력 자급률을 기준으로」, 『한국경제지리학회지』 26권 2호, 한국경제지리학회, 2023.6., 96~109쪽, https://doi.org/10.23841/egsk.2023.26.2.96</li><li>기후에너지환경부 온실가스종합정보센터, &quot;2024년 지역 온실가스 총배출량, 전년 대비 2.3% 감소한 6억 9,020만 톤 확정&quot; 보도자료(붙임·참고1 질의응답 포함), 2026.12.23.(센터 누리집 게시 2026.12.24. 「2024년도 지역 온실가스 배출량 발표」), https://www.gir.go.kr/home/board/read.do?menuId=11&amp;boardId=2037&amp;boardMasterId=4</li><li>온실가스종합정보센터, &quot;2026년 지역 온실가스 인벤토리(2010-2024) 공표&quot; 통계표(2026 지역 온실가스 통계_인천 등 시·도 16개)와 인포그래픽, 2026.12.24., https://www.gir.go.kr/home/board/read.do?menuId=36&amp;boardId=92&amp;boardMasterId=2</li><li>기후에너지환경부 기후에너지정책과, &quot;2035 국가 온실가스 감축목표 및 제4기 배출권거래제 할당계획, 국무회의서 확정&quot; 보도자료, 2025.11.11., https://www.mcee.go.kr/home/web/board/read.do?menuId=10598&amp;boardMasterId=939&amp;boardId=1819080</li><li>기후에너지환경부 전력시장과, &quot;산업용 지역요금제, 내년(2027년) 4월 1일 시행&quot; 보도자료(붙임 산업용 지역요금제 개요), 2026.12.22., https://www.mcee.go.kr/home/web/board/read.do?menuId=10598&amp;boardMasterId=939&amp;boardId=1917580</li><li>대한민국 정책브리핑(기후에너지환경부), &quot;산업용 전기요금, 11개 지역별 차등 반영…남부 최대 10% 저렴&quot;, 2026.8.26., https://www.korea.kr/news/policyNewsView.do?newsId=148970678</li><li>인천광역시 기후행동실천과, &quot;인천시,‘제4차 기후위기 적응대책’수립 중간보고회 개최&quot; 보도자료, 2026.9.29., https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015656157</li><li>경세제민 AI·경제 연구소 계산 — 인천 1년 증감(79만톤·1.7%, 에너지산업 101만톤·3.4%, 화학산업 16만톤, 수송 −19만톤, 폐기물 −13만톤) = 2024년 값 − 2023년 값(광역, 주행거리 기준). 온실가스종합정보센터, 2026 지역 온실가스 통계_인천, 2026.12.24., https://www.gir.go.kr/home/board/read.do?menuId=36&amp;boardId=92&amp;boardMasterId=2</li><li>경세제민 AI·경제 연구소 계산 — 시·도 순위(인천 총배출량 다섯째, 연료 공급량 기준 4509만톤 일곱째·1년 증가 74만톤), 증가 시·도 7곳(전남광주 285만톤, 경기 133만톤, 울산 90만톤, 인천 79만톤, 세종 29만톤, 전북 9만톤, 대전 5500톤) = 시·도별 2024년 총배출량 − 2023년 총배출량과 그 정렬. 온실가스종합정보센터, 2026 지역 온실가스 통계 시·도 16개, 2026.12.24., https://www.gir.go.kr/home/board/read.do?menuId=36&amp;boardId=92&amp;boardMasterId=2</li><li>경세제민 AI·경제 연구소 계산 — 군·구 비중(옹진군 2040만톤 + 서해구 1388만톤 = 인천의 73.5%), 1년 증감(서해구 +69만톤, 옹진군 +55만톤, 나머지 군·구 9곳 합계 −45만톤, 남동구 −14만톤, 제물포구 −8만톤, 부평구 −6만톤, 연수구 −6만톤), 서해구 에너지산업 985만톤 ÷ 1388만톤 = 70.9%·1년 증가 54만톤, 옹진군 에너지산업 2004만톤 ÷ 2040만톤 = 98.3%, 옹진군 2018년 3433만톤 대비 40.6% 감소, 서해구·옹진군 증가 합계 124만톤, 서해구 2018년 1285만톤 대비 8.0% 증가 = 군·구 시트 총배출량과 에너지산업 값. 온실가스종합정보센터, 2026 지역 온실가스 통계_인천(군·구별 주행거리 기준 시트), 2026.12.24., https://www.gir.go.kr/home/board/read.do?menuId=36&amp;boardId=92&amp;boardMasterId=2</li><li>경세제민 AI·경제 연구소 계산 — 에너지산업 비중 66.5%(2024)·65.5%(2023)·76.6%(2013) = 에너지산업 부문 배출 ÷ 총배출량. 온실가스종합정보센터, 2026 지역 온실가스 통계_인천, 2026.12.24., https://www.gir.go.kr/home/board/read.do?menuId=36&amp;boardId=92&amp;boardMasterId=2</li><li>경세제민 AI·경제 연구소 계산 — 총배출량 정점 대비 25.2%, 2018년 대비 22.6%(인천), 12.2%(시·도 16개 합계 7억4531만톤→6억5428만톤), 순배출량 2018년 대비 22.9%(인천 6011만톤→4636만톤), 13.4%(시·도 16개 합계 7억476만톤→6억1051만톤) = 2024년 ÷ 비교 연도 − 1. 온실가스종합정보센터, 2026 지역 온실가스 통계 시·도 16개, 2026.12.24., https://www.gir.go.kr/home/board/read.do?menuId=36&amp;boardId=92&amp;boardMasterId=2</li><li>경세제민 AI·경제 연구소 계산 — 에너지산업 부문 배출 ÷ 전기·열 간접배출(인천 3105만톤 ÷ 1153만톤 = 2.7배, 충남 3.8배, 경남 2.3배, 강원 2.0배, 전남광주 1.4배, 울산 1.1배, 경기 0.7배, 서울 0.1배), 충남 전력 부문 7816만톤(센터 보도자료) ÷ 충남 전기·열 간접 2263만톤 = 3.5배, 7816만톤 ÷ 충남 에너지산업 8669만톤 = 90%, 시·도 16개 합계 에너지산업 2억7227만톤 − 전기·열 간접 2억3215만톤 = 4012만톤, 인천 비중 11.4%·5.0%(인천 값 ÷ 시·도 16개 합계), 시·도 에너지산업 배출 순위(인천 넷째). 본문의 간접배출량 2억5280만톤·전기·열 2억3220만톤·폐기물 2070만톤은 센터 보도자료 값이고, 셈에 쓴 2억3215만톤은 시·도 16개 통계표 값의 합. 온실가스종합정보센터, 2026 지역 온실가스 통계 시·도 16개, 2026.12.24., https://www.gir.go.kr/home/board/read.do?menuId=36&amp;boardId=92&amp;boardMasterId=2</li><li>경세제민 AI·경제 연구소 계산 — 매립 배출 처리지 기준 202만톤 ÷ 발생지 기준 82만톤 = 2.5배. 온실가스종합정보센터, 2026 지역 온실가스 통계 시·도 16개, 2026.12.24., https://www.gir.go.kr/home/board/read.do?menuId=36&amp;boardId=92&amp;boardMasterId=2</li></ul><h4>[사진 출처]</h4><ul><li>[사진1] 인천광역시 환경기후정책과, &quot;인천시, 덕적도서‘기후행동 실천 캠페인’전개 “쓰레기 없는 섬, 함께 만든다”&quot; 보도자료 붙임 현장사진, 2026.8.17., 공공누리 제1유형(출처표시), <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015334333" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015334333</a></li><li>[사진2] 인천광역시 기후행동실천과, &quot;인천시,‘제4차 기후위기 적응대책’수립 중간보고회 개최&quot; 보도자료 사진자료(보고회 사진), 2026.9.29., 공공누리 제1유형(출처표시), <a href="https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015656157" target="_blank" rel="noopener">https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015656157</a></li><li>[도표1·2·3] AI경제저널 작성(자료 온실가스종합정보센터 2026 지역 온실가스 통계)</li></ul></div>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="ndc01.html">[기후위기] 안탈리아 합의 무산, 한 해 약 3000만톤 줄일 한국과 영흥 품은 인천</a></li><li><a href="enpov01.html">[기후위기] 난방비 5042억원과 집 고칠 3만7000가구</a></li><li><a href="jtr01.html">[기후위기] 석탄발전 노동자 특별법, 폐지의 시계와 법의 시계</a></li><li><a href="ets01.html">[기후위기] 탄소값 세 배 가까이, 영흥화력 청구서는 누가 받나</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#기후위기</span><span>#인천온실가스</span><span>#지역온실가스통계</span><span>#온실가스종합정보센터</span><span>#에너지산업</span><span>#간접배출량</span><span>#전력자급률</span><span>#수도권매립지</span><span>#탄소중립</span><span>#산업용지역요금제</span></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p>
+</div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 임시00155(인천광역시) · 등록일 2026년 11월 10일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>

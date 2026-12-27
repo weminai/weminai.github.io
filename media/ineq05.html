@@ -1,0 +1,106 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[성장과 불평등⑤] 상위 20% 순자산 증가액 1억829만원 · AI경제저널</title>
+<meta name="description" content="상위 20% 증가액 60%는 사는 집">
+<link rel="canonical" href="https://news.weminai.com/media/ineq05.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[성장과 불평등⑤] 상위 20% 순자산 증가액 1억829만원">
+<meta property="og:description" content="상위 20% 증가액 60%는 사는 집">
+<meta property="og:url" content="https://news.weminai.com/media/ineq05.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/ineq05_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">경제</div>
+ <h1>[성장과 불평등⑤] 상위 20% 순자산 증가액 1억829만원</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.27</span><span class="dt">업데이트 2026.12.27 18:04</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+    <div class="subs"><p>상위 20% 증가액 60%는 사는 집</p><p>상위 10% 문턱 8.6%, 50% 자리 1.7% 상승</p><p>순자산 상위 20% 재산소득, 하위 20%의 48배</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 국가데이터처·금융감독원·한국은행이 2026년 12월 3일 가계금융복지조사 결과를 발표했다. 순자산 상위 20% 가구 평균 순자산은 2026년 3월 말 16억2914만원이다.</p>
+<p>1년 전 상위 20% 가구 평균 15억2085만원보다 1억829만원, 7.1% 많다(경세제민 AI·경제 연구소 계산). 이 증가액은 하위 20~40% 가구 평균 순자산 1억634만원보다 많다.</p>
+<p>증가액 가운데 6516만원(60.2%)은 사는 집 보유액이, 3777만원(34.9%)은 금융자산이 늘어난 데서 나왔다(경세제민 AI·경제 연구소 계산).</p>
+<figure><img src="img/ineq05_01.jpg" alt="2026년 11월 5일 한 시민이 인천 구월 B1구역 재건축 주민대표단 후보자 모집 펼침막이 걸린 아파트 단지 앞을 지나고 있다(김갑봉 촬영)" loading="lazy"><figcaption>2026년 11월 5일 한 시민이 인천 구월 B1구역 재건축 주민대표단 후보자 모집 펼침막이 걸린 아파트 단지 앞을 지나고 있다(김갑봉 촬영)</figcaption></figure>
+<h2>1분위 13.7%, 2·3분위 1%대 증가</h2>
+<p>가계금융복지조사는 표본 2만여가구를 순자산 순으로 줄 세워 분위 5개로 나눈다. 1분위가 하위 20%, 5분위가 상위 20%다. 순자산은 자산에서 부채를 뺀 값이고, 금액은 모두 명목이다.</p>
+<p>분위별 증가액은 같은 가구를 따라간 값이 아니다. 해마다 새로 나눈 같은 분위 가구 평균끼리 견준 값이다. 국가데이터처는 상대표준오차(1.0~25.0%)를 고려해 해석해야 한다고 밝혔다.</p>
+<p>1분위 평균 순자산은 1287만원으로 1년 전보다 155만원 많다. 2분위는 1억634만원으로 173만원, 3분위는 2억4538만원으로 432만원 많다(경세제민 AI·경제 연구소 계산).</p>
+<p>4분위는 4억9557만원으로 1704만원 많다(경세제민 AI·경제 연구소 계산). 증가율은 1분위가 13.7%로 가장 높다. 1분위는 자산이 3890만원에서 3871만원으로 줄었지만 부채가 6.3% 줄었다.</p>
+<p>2분위와 3분위 증가율은 1.7%와 1.8%로 분위 5개 가운데 가장 낮다. 전체 순자산에서 5분위 점유율은 64.6%에서 65.5%로 0.9%포인트 올랐다.</p>
+<p>가구 평균 순자산은 1년 새 2655만원 늘었다. 이 가운데 2166만원, 81.6%가 상위 20% 가구에서 나왔다(경세제민 AI·경제 연구소 계산). 상위 20% 증가액에 가구 비중 20%를 곱한 값이다.</p>
+<p>가구 평균 순자산은 2012년 2억6875만원에서 2026년 4억9799만원으로 85.3% 늘었다(경세제민 AI·경제 연구소 계산). 이 사이 2013년(0.2%)과 2023년(4.5%)에는 줄었다.</p>
+<figure><img src="img/ineq05_03.png" alt="순자산 5분위별 가구 평균 순자산과 1년 증가액, 2025년·2026년 3월 말(자료 국가데이터처·금융감독원·한국은행)" loading="lazy"><figcaption>순자산 5분위별 가구 평균 순자산과 1년 증가액, 2025년·2026년 3월 말(자료 국가데이터처·금융감독원·한국은행)</figcaption></figure>
+<h2>상위 10% 문턱 11억9500만원</h2>
+<p>분위 경계값은 가구를 순자산 순으로 줄 세웠을 때 10%, 20% 같은 자리에 선 가구 순자산이다. 상위 10% 문턱은 11억9500만원으로 1년 새 9480만원, 8.6% 올랐다(경세제민 AI·경제 연구소 계산).</p>
+<p>50% 자리 경계값은 2억4256만원으로 396만원, 1.7% 올랐다(경세제민 AI·경제 연구소 계산). 상위 10% 문턱은 50% 자리 경계값의 4.6배에서 4.9배로 커졌다(경세제민 AI·경제 연구소 계산).</p>
+<p>하위 40% 자리는 1억6595만원으로 0.7% 올라 경계값 9개 가운데 상승률이 가장 낮다. 하위 10%는 1280만원으로 5.8%, 하위 20%는 5333만원으로 4.4% 올랐다.</p>
+<figure><img src="img/ineq05_04.png" alt="순자산 분위 경계값 1년 상승률, 2025년→2026년 3월 말(자료 국가데이터처·금융감독원·한국은행)" loading="lazy"><figcaption>순자산 분위 경계값 1년 상승률, 2025년→2026년 3월 말(자료 국가데이터처·금융감독원·한국은행)</figcaption></figure>
+<h2>상위 20% 사는 집 보유액 6516만원 증가</h2>
+<p>순자산 5분위 가구 평균 사는 집 보유액은 6억8677만원에서 7억5193만원으로 6516만원 늘었다. 4분위는 750만원 늘었고, 2분위와 3분위는 176만원, 251만원 줄었다(경세제민 AI·경제 연구소 계산).</p>
+<p>사는 집 보유액은 집이 없는 가구도 넣은 분위 평균이다. 사는 집이 있는 가구 비율은 5분위가 84.2%에서 84.8%로 올랐다. 2~4분위는 1.0~1.1%포인트 내렸다(경세제민 AI·경제 연구소 계산).</p>
+<figure><img src="img/ineq05_05.png" alt="순자산 5분위별 1년 순자산 증가 구성, 2025년→2026년 3월 말(자료 국가데이터처·금융감독원·한국은행)" loading="lazy"><figcaption>순자산 5분위별 1년 순자산 증가 구성, 2025년→2026년 3월 말(자료 국가데이터처·금융감독원·한국은행)</figcaption></figure>
+<p>가구 평균 금융자산은 1년 새 8.8% 늘었다. 국가데이터처는 브리핑에서 주식·채권·펀드가 크게 오른 영향이라고 설명했다. 조사 기준일이 3월 말이어서 그런 현상이 나타났다고 덧붙였다.</p>
+<p>순자산 5분위 가구 평균 자산은 18억5561만원이다. 실물자산이 79.3%, 금융자산이 20.7%다. 부동산은 14억784만원이고 이 가운데 사는 집이 7억5193만원이다.</p>
+<p>사는 집 말고 다른 부동산(구입 계약금·중도금 포함)은 6억5591만원으로 자산의 35.3%다(경세제민 AI·경제 연구소 계산). 부채 2억2647만원 가운데 42.9%인 9704만원은 세입자에게 받은 임대보증금이다.</p>
+<p>순자산 1분위 가구 평균 자산은 3871만원이고 실물자산 비중은 38.9%다. 금융자산 2364만원 가운데 1355만원이 전·월세보증금이다.</p>
+<p>1분위 부채는 2583만원으로 자산의 66.7%이고, 금융부채는 저축액의 234.1%다. 두 비율 모두 분위 5개 가운데 가장 높다. 1년 전에는 70.9%와 261.5%였다.</p>
+<figure><img src="img/ineq05_02.jpg" alt="2026년 10월 9일 밤 인천 연수구 동춘동 물가에서 바라본 고층 건물 불빛(김갑봉 촬영)" loading="lazy"><figcaption>2026년 10월 9일 밤 인천 연수구 동춘동 물가에서 바라본 고층 건물 불빛(김갑봉 촬영)</figcaption></figure>
+<h2>재산소득 48배, 근로소득 4.1배</h2>
+<p>조사에서 소득은 2025년 한 해 값이다. 순자산 5분위 가구 평균 소득은 1억4181만원으로 근로소득 8342만원, 사업소득 2665만원, 재산소득 2107만원이다.</p>
+<p>순자산 1분위 가구 평균 소득은 3300만원으로 근로소득 2018만원, 사업소득 457만원, 재산소득 44만원이다. 재산소득은 이자와 배당, 임대료처럼 가진 자산에서 나오는 소득이다.</p>
+<p>5분위와 1분위 근로소득 배율은 4.1배, 재산소득 배율은 48.3배다. 재산소득은 가구소득의 14.9%와 1.3%이고, 한 달로 나누면 176만원과 4만원이다(경세제민 AI·경제 연구소 계산).</p>
+<p>2025년 소득 상위 20% 가구 52.7%는 2026년 3월 말 순자산도 상위 20%다. 소득 하위 20% 가구 48.9%는 2026년 3월 말 순자산도 하위 20%다.</p>
+<p>두 비율은 1년 전보다 1.2%포인트, 0.5%포인트 내렸다. 같은 조사에서 균등화 처분가능소득 기준 지니계수는 2025년 0.327로 1년 전보다 0.002 올랐다.</p>
+<h2>KDI가 꼽은 자산 격차 핵심 요인 부동산</h2>
+<p>한국개발연구원(KDI) 이승희 부연구위원은 2025년 12월 31일 보고서 「불평등에 관한 연구: 소득과 자산을 중심으로」를 냈다. 소득 불평등은 줄고 자산 불평등은 커졌다고 분석했다.</p>
+<p>처분가능소득 기준 지니계수는 2015년 0.35에서 2023년 0.32로 낮아졌다. 자산 지니계수는 2017년 이후 계속 올랐다. 보고서는 자산 상위 25% 계층 점유율이 커진 결과로 분석했다.</p>
+<p>보고서는 자산의 약 75%를 차지하는 부동산을 자산 불평등 심화의 핵심 요인으로 꼽았다. 단순한 주택 보유 여부보다 수도권 주택 보유 여부가 자산 격차를 키우는 데 결정적이라고 분석했다.</p>
+<p>이 부연구위원은 경제협력개발기구(OECD) 회원국보다 낮은 보유세는 강화하고, 상대적으로 부담이 큰 거래세와 양도세는 완화하는 개편이 필요하다고 봤다.</p>
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="ineq04.html">[성장과 불평등④] 국민소득 가계 몫 21.6%포인트 하락</a></li><li><a href="ineq03.html">[성장과 불평등③] 노동소득분배율 11.7%포인트 하락</a></li><li><a href="ineq02.html">[성장과 불평등②] 반도체 생산성 연 11.3%, 실질임금 하락 산업 노동자 53.2%</a></li><li><a href="hfw01.html">인천 가구 순자산 3억2450만원, 2년 내리 시·도 최저</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#성장과불평등</span><span>#가계금융복지조사</span><span>#순자산</span><span>#자산격차</span><span>#분위경계값</span><span>#재산소득</span><span>#부동산</span><span>#국가데이터처</span><span>#한국개발연구원</span><span>#불평등</span></div>
+<div class="refs"><h3>참고문헌</h3><ul><li>국가데이터처·금융감독원·한국은행, &quot;2026년 가계금융복지조사 결과&quot; 보도자료, 2026.12.3., https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792146</li><li>국가데이터처·금융감독원·한국은행, &quot;2026년 가계금융복지조사 부록 통계표&quot;(통계표 1~10·11·12·14), 2026.12.3., 위 보도자료 첨부, https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792146</li><li>국가데이터처, &quot;2026년 가계금융복지조사 결과&quot; 브리핑 속기록(복지통계과), 2026.12.3., 대한민국 정책브리핑 부처 브리핑, https://www.korea.kr/briefing/policyBriefingView.do?newsId=156792169</li><li>이승희, 『불평등에 관한 연구: 소득과 자산을 중심으로』, 정책연구시리즈 2025-20, 한국개발연구원, 2025.12.31., DOI 10.22740/kdi.ps.2025.20, https://www.kdi.re.kr/research/reportView?pub_no=19257</li><li>경세제민 AI·경제 연구소 계산 — 순자산 분위별 1년 증가액 = 2026년 3월 말 분위 평균 순자산 − 2025년 3월 말 분위 평균 순자산(통계표 12 원값). 국가데이터처·금융감독원·한국은행, 2026년 가계금융복지조사 부록 통계표 12, 2026.12.3., https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792146</li><li>경세제민 AI·경제 연구소 계산 — 분위 경계값 1년 증가액 = 2026년 3월 말 경계값 − 2025년 3월 말 경계값(90% 11억9500만원 − 11억20만원, 50% 2억4256만원 − 2억3860만원). 국가데이터처·금융감독원·한국은행, 2026년 가계금융복지조사 부록 통계표 12, 2026.12.3., https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792146</li><li>경세제민 AI·경제 연구소 계산 — 81.6% = 5분위 증가액 1억829만원 × 0.2(2166만원) ÷ 가구 평균 증가액 2655만원(통계표 12 원값). 국가데이터처·금융감독원·한국은행, 2026년 가계금융복지조사 부록 통계표 12, 2026.12.3., https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792146</li><li>경세제민 AI·경제 연구소 계산 — 85.3% = 2026년 평균 순자산 4억9799만원 ÷ 2012년 2억6875만원 − 1. 국가데이터처·금융감독원·한국은행, 2026년 가계금융복지조사 부록 통계표 14, 2026.12.3., https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792146</li><li>경세제민 AI·경제 연구소 계산 — 4.6배·4.9배 = 90% 경계값 ÷ 50% 경계값(2025년 11억20만원÷2억3860만원, 2026년 11억9500만원÷2억4256만원). 국가데이터처·금융감독원·한국은행, 2026년 가계금융복지조사 부록 통계표 12, 2026.12.3., https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792146</li><li>경세제민 AI·경제 연구소 계산 — 35.3% = (부동산 14억784만원 − 거주주택 7억5193만원) ÷ 자산 18억5561만원. 국가데이터처·금융감독원·한국은행, 2026년 가계금융복지조사 결과 보도자료 표 2-7, 2026.12.3., https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792146</li><li>경세제민 AI·경제 연구소 계산 — 4.1배·48.3배·14.9%·1.3% = 순자산 5분위·1분위 근로소득(8342만원·2018만원), 재산소득(2107만원·44만원), 가구소득(1억4181만원·3300만원)의 배율과 비중(원값 기준, 반올림값 2107÷44로 셈하면 47.9배). 국가데이터처·금융감독원·한국은행, 2026년 가계금융복지조사 부록 통계표 11, 2026.12.3., https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792146</li><li>경세제민 AI·경제 연구소 계산 — 순자산 5분위 증가액 구성(사는 집 6516만원 = 7억5193만원 − 6억8677만원, 60.2%; 금융자산 3777만원 = 3억8342만원 − 3억4565만원, 34.9%), 분위별 사는 집 보유액 변화(4분위 +750만원, 2분위 −176만원, 3분위 −251만원), 보유가구 비율 변화(5분위 84.2%→84.8%, 2·3·4분위 −1.0·−1.0·−1.1%포인트) = 2026년 − 2025년 분위 평균(통계표 1~10 원값, 거주주택 전체가구 평균·보유가구 비율). 국가데이터처·금융감독원·한국은행, 2026년 가계금융복지조사 부록 통계표 1~10, 2026.12.3., https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792146</li><li>경세제민 AI·경제 연구소 계산 — 재산소득 월 환산(5분위 2107만원 ÷ 12 = 176만원, 1분위 44만원 ÷ 12 = 4만원). 국가데이터처·금융감독원·한국은행, 2026년 가계금융복지조사 부록 통계표 11, 2026.12.3., https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792146</li></ul><h4>[사진 출처]</h4><ul><li>[사진1] 김갑봉 촬영, 2026.11.5., 인천</li><li>[사진2] 김갑봉 촬영, 2026.10.9., 인천 연수구 동춘동</li><li>[도표1·2·3] AI경제저널 작성(자료 국가데이터처·금융감독원·한국은행 2026년 가계금융복지조사 부록 통계표 1~10·12)</li></ul></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 인천 아02034 · 등록일 2026년 10월 26일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
+
