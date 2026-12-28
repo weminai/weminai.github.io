@@ -1,0 +1,73 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 “김갑봉 기자”. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. “경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다” 안내 문구, “전체기사 · 첫 화면” 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 ‹div class="tags"› 에 ‹span›#…‹/span› 로
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 “인천해양주권”(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 “가운데 정열하세요” “하단부” “지침입니다”
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ {{ }} 칸을 채운다
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>인천 제조업 1분기 경기전망 82, 자동차·부품 17포인트 하락 · AI경제저널</title>
+<meta name="description" content="인천상의 184개사 조사, 기준치 100 밑돌아 반도체 장비 수요에 기계·장비 102 기업 57.1% 비용 절감 위주 수비 경영">
+<link rel="canonical" href="https://news.weminai.com/media/icbsi01.html">
+<meta property="og:type" content="article"><meta property="og:title" content="인천 제조업 1분기 경기전망 82, 자동차·부품 17포인트 하락">
+<meta property="og:description" content="인천상의 184개사 조사, 기준치 100 밑돌아 반도체 장비 수요에 기계·장비 102 기업 57.1% 비용 절감 위주 수비 경영">
+<meta property="og:url" content="https://news.weminai.com/media/icbsi01.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/icbsi01_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">발행 경세제민 AI·경제연구소(주)<br>창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">인천경제</div>
+ <h1>인천 제조업 1분기 경기전망 82, 자동차·부품 17포인트 하락</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.28</span><span class="dt">업데이트 2026.12.28 17:20</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>인천상의 184개사 조사, 기준치 100 밑돌아</p><p>반도체 장비 수요에 기계·장비 102</p><p>기업 57.1% 비용 절감 위주 수비 경영</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 인천 제조업체가 내다본 새해 1분기 경기는 여전히 어둡다. 인천상공회의소가 조사한 2027년 1분기 기업경기실사지수(BSI) 전망치는 82로 기준치 100을 밑돌았다. BSI는 기업이 체감하는 경기를 0~200으로 나타낸 지수다.</p>
+<p>인천상의는 인천지역 제조업체 184개사를 조사해 이런 결과를 28일 발표했다. BSI가 100보다 낮으면 경기가 전 분기보다 나빠질 것으로 본 기업이 좋아질 것으로 본 기업보다 많다는 뜻이다.</p>
+<p>지난 분기 전망치 78보다는 4포인트 올랐다. 응답 기업은 지난 분기 209개사, 이번 184개사로 달라 단순 비교에는 한계가 있다.</p>
+<p>전망 BSI는 2024년 2분기(102) 뒤로 11분기 연속 기준치 100 아래다. 2026년에는 1분기 67, 2분기 72, 3분기 83, 4분기 78이었다.</p>
+<p>인천상의는 국내 수요 부진이 길어지고 원자재·에너지 가격 부담과 국내외 시장 경쟁이 겹치면서 기업 수익성과 자금 사정이 나빠질 우려가 여전하다고 분석했다.</p>
+<h2>자동차·부품 64, 기계·장비 102</h2>
+<p>업종별로는 희비가 갈렸다. 기계·장비는 102로 기준치를 넘었다. 인천상의는 반도체 장비 수요와 신규 수주가 늘어 기계·장비 업황이 전 분기와 비슷하거나 조금 나아질 것으로 봤다.</p>
+<p>반면 자동차·부품은 64, 식음료는 62로 경기가 나빠질 것으로 본 기업이 많았다. 전자제품·통신은 지난 분기 62에서 89로 올랐지만 기준치에는 못 미쳤다.</p>
+<p>지난 분기 조사에서는 자동차·부품(81)이 기계·장비(70)보다 높았다. 이번에는 순위가 뒤집혔다.</p>
+<figure><img src="img/icbsi01_01.jpg" alt="인천 제조업 업종별 기업경기실사지수 2026년 4분기 전망과 2027년 1분기 전망 비교 막대그림" loading="lazy"><figcaption>[그림1] 인천 제조업 주요 업종 BSI 전망. 기계·장비는 70에서 102로 오르고 자동차·부품은 81에서 64로 내렸다.</figcaption></figure>
+<p>경영 부문별 전망도 모두 기준치 아래였다. 설비투자는 91, 매출액은 81, 영업이익과 자금사정은 각각 74였다.</p>
+<p>지난 분기보다 매출액은 86에서 81로, 영업이익은 76에서 74로 내렸다. 설비투자는 86에서 91로, 자금사정은 70에서 74로 올랐다.</p>
+<h2>수비 경영 57.1%, 공격 경영 23.9%</h2>
+<p>기업은 새해 경영 전략도 보수적으로 잡았다. 응답 기업 57.1%가 비용 절감과 내실 다지기에 초점을 맞춘 수비 경영을 택했다. 사업 축소와 구조조정을 포함한 비상 경영을 계획한 기업도 10.9%였다. 둘을 합치면 68.0%로 10곳 가운데 7곳 가까이다.</p>
+<p>투자 확대와 시장 공략에 나서는 공격 경영은 23.9%에 그쳤다. 아직 새해 경영 전략을 세우지 못한 기업은 7.6%였다.</p>
+<figure><img src="img/icbsi01_02.jpg" alt="인천 제조업체 2027년 경영전략 응답 비율 막대그림. 수비 경영 57.1%, 공격 경영 23.9%, 비상 경영 10.9%, 미수립 7.6%" loading="lazy"><figcaption>[그림2] 인천 제조업체 2027년 경영전략. 비용 절감 위주 수비 경영이 57.1%로 가장 많았다.</figcaption></figure>
+<p>기업은 정부와 국회에 바라는 과제로 운전자금 등 경영안정 금융지원(22.0%)을 가장 많이 꼽았다. 소비 촉진 등 내수 활성화(20.6%)와 원자재·에너지 안정적 확보 지원(15.4%)이 뒤를 이었다.</p>
+<p>해외 신규시장·판로 개척 지원은 11.7%, 투자·기술개발 세제지원 확대는 8.1%였다.</p>
+<p>인천상의는 보도자료에서 “인천지역 제조업체들은 올해 어려운 경영환경 속에서도 묵묵히 버텨 왔지만, 내년에도 쉽지 않은 한 해를 예상하고 있다”고 밝혔다.</p>
+<p>이어 “일부 업종의 호황 온기가 전 산업으로 퍼질 수 있도록 금융지원을 확대하고, 통상환경 변화 대응을 위한 수출시장 다변화 지원, 기업의 인력 부담을 덜어 고용을 유지할 수 있도록 하는 등 실효성 있는 정책으로 기업의 활력을 높여주길 기대한다”고 덧붙였다.</p>
+
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="ieh11.html">[인천경제&amp;경제사⑪] 인천 제조업 1인당 부가가치, 국내의 82%</a></li><li><a href="mnj09.html">[한국경제 민낯⑨] 고환율 잠재 수혜, 82개 업종 중 17개</a></li><li><a href="trade01.html">수출 1209억달러 역대 최대, 제조업 고용보험 가입자는 외국인 빼면 4000명 줄어</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#인천상공회의소</span><span>#기업경기실사지수</span><span>#BSI</span><span>#인천제조업</span><span>#경기전망</span><span>#자동차부품</span><span>#기계장비</span><span>#수비경영</span><span>#경영안정금융지원</span><span>#AI경제저널</span></div>
+<div class="refs"><h3>참고문헌</h3><ul><li>인천상공회의소, “2027년 1분기 인천지역 제조업 경기전망조사 결과” 보도자료, 2026년 12월 28일(14시 보도), 인천상공회의소 누리집 새소식·보도자료 https://incheon.korcham.net</li><li>인천상공회의소, “2026년 4/4분기 인천지역 제조업 경기전망 보고서”, 2026년 10월, https://incheon.korcham.net/file/dext5uploaddata/2026/1-1.%20(%EB%B3%B4%EA%B3%A0%EC%84%9C)%202026%EB%85%84%204%EB%B6%84%EA%B8%B0%20%EC%9D%B8%EC%B2%9C%EC%A7%80%EC%97%AD%20%EC%A0%9C%EC%A1%B0%EC%97%85%EA%B2%BD%EA%B8%B0%EC%A0%84%EB%A7%9D.pdf</li><li>인천상공회의소, “2026년 3/4분기 인천지역 제조업 경기전망 보고서”, 2026년 6월, https://incheon.korcham.net/file/dext5uploaddata/2026/%28%EB%B3%B4%EA%B3%A0%EC%84%9C%29%202026%EB%85%84%203%EB%B6%84%EA%B8%B0%20%EC%9D%B8%EC%B2%9C%EC%A7%80%EC%97%AD%20%EC%A0%9C%EC%A1%B0%EC%97%85%EA%B2%BD%EA%B8%B0%EC%A0%84%EB%A7%9D.pdf</li></ul><h4>[사진 출처]</h4><ul><li>[그림1·2] 인천상공회의소 2027년 1분기·2026년 4분기 인천지역 제조업 경기전망조사 자료로 경세제민 AI·경제 연구소가 그렸다.</li></ul></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">발행 경세제민 AI·경제연구소(주) (Gyeongsejemin AI &amp; Economic Research Institute Co., Ltd.) · 발행인 김효진 · 편집인 김효진<br>(22180) 인천광역시 미추홀구 수봉남로24번길 74 · 사업자등록번호 170-86-04032 · 032-777-0421 · weminaimax@weminai.com<br>청소년보호책임자 김갑봉 · 032-777-0421 · weminaimax@weminai.com</div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">자료의 글과 그림은 연구소의 지적재산입니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
