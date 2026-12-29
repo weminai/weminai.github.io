@@ -1,0 +1,88 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 “김갑봉 기자”. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. “경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다” 안내 문구, “전체기사 · 첫 화면” 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 ‹div class="tags"› 에 ‹span›#…‹/span› 로
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 “인천해양주권”(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 “가운데 정열하세요” “하단부” “지침입니다”
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ {{ }} 칸을 채운다
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>인천 GRDP 128조원, 1인당 가계소득은 전국 평균 아래 · AI경제저널</title>
+<meta name="description" content="실질 성장률 -0.7%로 경인경제권서 인천만 역성장, 건설업 -11.5%·제조업 -2.2% 1인당 지역총소득 4437만원은 전국 평균의 84.3%, 가계총처분가능소득 2825만원은 전국 평균보다 104만원 적어">
+<link rel="canonical" href="https://news.weminai.com/media/icgrdp01.html">
+<meta property="og:type" content="article"><meta property="og:title" content="인천 GRDP 128조원, 1인당 가계소득은 전국 평균 아래">
+<meta property="og:description" content="실질 성장률 -0.7%로 경인경제권서 인천만 역성장, 건설업 -11.5%·제조업 -2.2% 1인당 지역총소득 4437만원은 전국 평균의 84.3%, 가계총처분가능소득 2825만원은 전국 평균보다 104만원 적어">
+<meta property="og:url" content="https://news.weminai.com/media/icgrdp01.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/icgrdp01_p1.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">발행 경세제민 AI·경제연구소(주)<br>창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">인천경제</div>
+ <h1>인천 GRDP 128조원, 1인당 가계소득은 전국 평균 아래</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.29</span><span class="dt">업데이트 2026.12.29</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs">
+<p>실질 성장률 -0.7%로 경인경제권서 인천만 역성장, 건설업 -11.5%·제조업 -2.2%</p>
+<p>1인당 지역총소득 4437만원은 전국 평균의 84.3%, 가계총처분가능소득 2825만원은 전국 평균보다 104만원 적어</p>
+</div>
+ <div class="body">
+<p>
+<span class="dl">AI경제저널=김갑봉 기자 |</span> 인천 지역내총생산(GRDP)이 지난해 128조1780억원으로 특별·광역시 가운데 서울 다음 규모였지만, 시민 1인당 가계소득은 전국 평균보다 104만원 적었다. 경인경제권 3곳 가운데 가장 낮다.</p>
+<p>국가데이터처가 2026년 12월 29일 발표한 '2025년 지역소득(잠정)'에서 드러났다. 물가를 뺀 인천 실질 성장률은 -0.7%로, 5년 만에 뒷걸음질했다.</p>
+<figure>
+<img src="img/icgrdp01_p1.jpg" alt="연수구 동춘동에서 본 아파트 야경" loading="lazy">
+<figcaption>인천 연수구 동춘동에서 본 아파트 야경. 2026년 10월 9일 김갑봉 촬영 자료사진</figcaption>
+</figure>
+<h2>128조원 규모, 5년 만의 역성장</h2>
+<p>인천 명목 GRDP는 2024년 124조8480억원에서 2025년 128조1780억원으로 2.7% 늘었다. 전국 2680조원의 4.8%다. 특별·광역시 가운데 서울 599조3220억원 다음이고, 부산은 125조7450억원이다(인천일보, 2026.12.29).</p>
+<p>실질 성장률은 전국 1.1%, 서울 2.0%, 경기 2.5%였다. 경인경제권에서 인천만 줄었다. 서울은 금융·보험업, 경기는 반도체 산업이 성장을 이끌었다(인천in). 인천이 줄어든 것은 2020년 -2.7% 이후 처음이다(인천in, 2026.12.29).</p>
+<p>업종별로 건설업이 -11.5%, 광업·제조업이 -2.2%였다. 광업·제조업은 산업 비중이 28.3%이고, 2024년에는 7.7% 성장했다(인천일보).</p>
+<p>건설업 비중은 5.8%다(인천일보). 보건·사회복지업은 6.8%, 도소매업은 3.9% 늘었다(인천in).</p>
+<h2>1인당 소득은 전국 평균 아래</h2>
+<p>시민 1인당 수치를 지표별로 보면 이렇다. 1인당 GRDP는 4191만원으로 전국 평균 5185만원보다 994만원 적다(인천in).</p>
+<p>1인당 지역총소득은 4437만원으로 전국 평균 5264만원에 못 미친다. 서울은 7088만원, 경기는 5447만원이다(인천일보). 전국 1위 울산은 7319만원으로, 5년 만에 서울을 앞섰다(헤럴드경제).</p>
+<p>지역총소득은 지역내총생산에 지역주민이 외지에서 벌어온 소득을 더하고, 외지주민이 그 지역에서 벌어나간 소득을 뺀 값이다(경인일보, 2026.2.23).</p>
+<p>서울은 63조원, 경기는 59조원의 소득이 순유입됐다(파이낸셜뉴스, 2026.12.29). 인천은 1인당 지역총소득이 1인당 GRDP보다 246만원 많다.</p>
+<p>가계가 쓸 수 있는 1인당 가계총처분가능소득은 2825만원이다. 전국 평균 2929만원보다 104만원 적다. 서울은 3391만원, 경기는 2919만원이다. 전국 평균은 1년 전보다 4.2% 늘었다(인천in, 서플, 아시아투데이).</p>
+<figure>
+<img src="img/icgrdp01_02.jpg" alt="경인경제권 1인당 가계총처분가능소득 도표(경세제민 AI·경제 연구소 작성)" loading="lazy">
+<figcaption>경인경제권 1인당 가계총처분가능소득, 2025년 잠정(경세제민 AI·경제 연구소 도표)</figcaption>
+</figure>
+<h2>가계소득 격차가 생산 격차보다 작았다</h2>
+<p>전국 평균을 100으로 놓으면 인천 1인당 GRDP는 80.8, 1인당 지역총소득은 84.3, 1인당 가계총처분가능소득은 96.4다. 생산 격차 994만원보다 가계소득 격차 104만원이 작다(경세제민 AI·경제 연구소 계산).</p>
+<figure>
+<img src="img/icgrdp01_01.jpg" alt="인천 1인당 소득 전국 평균 대비 도표(경세제민 AI·경제 연구소 작성)" loading="lazy">
+<figcaption>인천 1인당 소득, 전국 평균을 100으로 놓은 값(경세제민 AI·경제 연구소 도표)</figcaption>
+</figure>
+<p>1인당 지역총소득 대비 1인당 가계총처분가능소득 비율은 인천 63.7%, 전국 55.6%, 서울 47.8%다. 서울 대비로 보면 인천은 지역총소득이 62.6%, 가계소득이 83.3% 수준이다(같은 방식 계산).</p>
+<p>다른 시도에서도 생산 순위와 가계소득 순위가 어긋났다. 충남은 1인당 GRDP가 6999만원으로 전국 2위지만, 1인당 가계총처분가능소득은 전국 평균의 91.9%로 13위다(헤럴드경제).</p>
+<p>전남은 1인당 GRDP 6107만원이 전국 평균을 웃돌지만 가계총처분가능소득은 2829만원으로 평균에 못 미친다(헤럴드경제).</p>
+<p>가계총처분가능소득은 물가 변동을 반영하지 않은 명목 금액이다(아시아투데이). 같은 해 12월 인천 소비자물가는 1년 전보다 2.2% 올랐다(인천연구원 인천경제동향분석센터 「최근 인천경제」, 2026.1.29). 경인경제권 가계소득은 서울 3391만원, 경기 2919만원, 인천 2825만원 순이다.</p>
+
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="ieh13.html">[인천경제&amp;경제사⑬] 20년째 순이출 적자 처음 넘은 역외소득</a></li><li><a href="ieh06.html">[인천경제&amp;경제사⑥] 인천 가구 평균소득·순자산 시·도 최저, 1인당 숫자의 착시</a></li><li><a href="ieh01.html">[인천경제&amp;경제사①] 인천 1인당 생산 11위·가계소득 7위, 인천 안 소비는 특·광역시 꼴찌</a></li><li><a href="ioa04.html">[인천 산업연관분석④] 인천 지역내총생산 125조6000억원, 1인당은 전국의 83%</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#인천GRDP</span><span>#지역소득</span><span>#1인당가계소득</span><span>#가계총처분가능소득</span><span>#지역총소득</span><span>#실질성장률</span><span>#건설업</span><span>#제조업</span><span>#경인경제권</span><span>#국가데이터처</span></div>
+<div class="refs"><h3>참고문헌</h3><h4>통계·보도</h4><ul><li>국가데이터처 발표 「2025년 지역소득(잠정)」, 2026년 12월 29일. 아래 보도로 수치를 대조했다.</li><li>인천in, “건설·제조업 불황에... 인천 실질 GRDP 5년 만에 역성장”, 2026년 12월 29일. http://www.incheonin.com/news/articleView.html?idxno=123381</li><li>인천일보, “인천 GRDP ‘128조’ 우뚝…실질 성장률은 다소 저조”, 2026년 12월 29일. https://www.incheonilbo.com/news/articleView.html?idxno=1340434</li><li>헤럴드경제, “1인당 소득 7319만원…울산, 5년 만에 서울 제치고 전국 1위”, 2026년 12월 29일. https://biz.heraldcorp.com/article/10982725</li><li>파이낸셜뉴스, “수도권 2% 성장할 때 지방은 0.2%… 성장 격차 5년만에 ‘최대’”, 2026년 12월 29일. https://www.fnnews.com/news/202612291120139325</li><li>이투데이, “수도권 지역내총생산 53%⋯건설업 급락에 지역경제 양극화”, 2026년 12월 29일. https://www.etoday.co.kr/news/view/2666201</li><li>아시아투데이, “지난해 서울 1인당 개인소득 3391만원…10년째 전국 1위”, 2026년 12월 29일. https://www.asiatoday.co.kr/kn/view.php?key=20261229010011322</li><li>서플(머니투데이 기사 게재), “작년 비수도권 성장률 2020년 이후 최저…1인당 소득, 울산 1위”, 2026년 12월 29일. https://supple.kr/news/cmy84omaxi7y9z2y9afwlk6qo</li><li>경인일보, “[경인아고라] 인천시민의 1인당 평균 소득 수준”, 2026년 2월 23일. https://www.kyeongin.com/article/1759373</li><li>인천연구원 인천경제동향분석센터, 「최근 인천경제」 2026년 1월호(2025년 12월 소비자물가), 2026년 1월 29일. https://www.ii.re.kr/storage/board/basic/2026/01/29/BASIC_ATTACH_1769664025211.pdf</li></ul></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">발행 경세제민 AI·경제연구소(주) (Gyeongsejemin AI &amp; Economic Research Institute Co., Ltd.) · 발행인 김효진 · 편집인 김효진<br>(22180) 인천광역시 미추홀구 수봉남로24번길 74 · 사업자등록번호 170-86-04032 · 032-777-0421 · weminaimax@weminai.com<br>청소년보호책임자 김갑봉 · 032-777-0421 · weminaimax@weminai.com</div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">자료의 글과 그림은 연구소의 지적재산입니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
