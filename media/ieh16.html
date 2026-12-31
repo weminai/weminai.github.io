@@ -1,0 +1,85 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 “김갑봉 기자”. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. “경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다” 안내 문구, “전체기사 · 첫 화면” 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 ‹div class="tags"› 에 ‹span›#…‹/span› 로
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 “인천해양주권”(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 “가운데 정열하세요” “하단부” “지침입니다”
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ {{ }} 칸을 채운다
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[인천경제&amp;경제사⑯] 인천 설비투자의 44%는 운수장비 · AI경제저널</title>
+<meta name="description" content="기계류·연구개발 비중 시도 12위">
+<link rel="canonical" href="https://news.weminai.com/media/ieh16.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[인천경제&amp;경제사⑯] 인천 설비투자의 44%는 운수장비">
+<meta property="og:description" content="기계류·연구개발 비중 시도 12위">
+<meta property="og:url" content="https://news.weminai.com/media/ieh16.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/ieh16_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">발행 경세제민 AI·경제연구소(주)<br>창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">기획연재</div>
+ <h1>[인천경제&amp;경제사⑯] 인천 설비투자의 44%는 운수장비</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2026.12.31</span><span class="dt">업데이트 2026.12.31</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>기계류·연구개발 비중 시도 12위</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 기자 |</span> 2025년(잠정) 인천 설비투자 12조2025억원 가운데 43.6%가 비행기와 배, 차량 같은 운수장비였다. 국내 전체는 22.5%다(경세제민 AI·경제 연구소 계산).</p>
+<p>산업 현장에서 쓰는 기계류는 지역내총생산 대비 비중이 시도 17개 가운데 열두째였다. 연구개발 투자 비중도 열두째다(경세제민 AI·경제 연구소 계산). 지역내총생산은 지역에서 한 해 새로 만든 가치의 합이다.</p>
+<p>투자는 건설투자와 설비투자, 지식재산 투자로 나뉜다. 15편은 건설투자를 다뤘고 이번 편은 나머지 둘을 다룬다. 비중은 지역내총생산, 몫은 투자액과 견준 값이다. 금액은 명목값이다. 투자 통계는 12월 29일 국가데이터처가 냈다.</p>
+<figure><img src="img/ieh16_01.jpg" alt="인천공항 첨단복합항공단지 화물기 개조시설에서 개조 작업 중인 보잉 777(인천국제공항공사, 2026년 8월 6일 제공)" loading="lazy"><figcaption>인천공항 첨단복합항공단지 화물기 개조시설에서 개조 작업 중인 보잉 777(인천국제공항공사, 2026년 8월 6일 제공)</figcaption></figure>
+<h2>운수장비 비중 4.2%, 부산 다음</h2>
+<p>2025년 운수장비 투자는 5조3220억원으로 지역내총생산의 4.2%였다. 부산 5.0% 다음으로 높다. 국내 2.1%의 2.0배다. 2006년부터 20년 내리 국내보다 높았다(경세제민 AI·경제 연구소 계산).</p>
+<p>김하운 당시 (사)함께하는인천사람들 이사장은 2023년 7월 인천투데이 칼럼에서 인천 설비투자 가운데 운수장비 몫이 큰 까닭을 인천공항과 항만에서 찾았다. 운송업 비중이 커서 항공기와 선박, 수송차량 투자 비중도 높다고 했다.</p>
+<p>설비투자에서 운수장비가 차지한 몫은 2018년 47.9%까지 올랐다가 2020년 32.2%로 내려갔다. 그 뒤 5년 내리 올랐다(경세제민 AI·경제 연구소 계산).</p>
+<p>2025년 인천 설비투자는 1년 사이 4651억원 늘었다. 늘어난 금액 가운데 3725억원이 운수장비였다. 기계류는 926억원 늘었다(경세제민 AI·경제 연구소 계산).</p>
+<p>2025년 설비투자 전체는 지역내총생산의 9.5%, 국내는 9.1%다. 운수장비는 국내보다 2.1%포인트 높고 기계류는 1.7%포인트 낮다(경세제민 AI·경제 연구소 계산).</p>
+<h2>기계류 비중 5.4%, 국내 7.1%</h2>
+<p>2025년 기계류 투자는 6조8806억원으로 지역내총생산의 5.4%였다. 국내는 7.1%다. 20년 가운데 인천이 국내보다 높았던 해는 2014년과 2020년뿐이다(경세제민 AI·경제 연구소 계산).</p>
+<p>2025년 비중은 충남이 14.6%로 가장 높고 경북 12.4%, 전남 10.7%가 뒤를 이었다. 인천 비중을 국내와 같게 놓고 셈하면 투자액은 실제보다 2조1821억원 많아진다(경세제민 AI·경제 연구소 계산).</p>
+<p>바이오만 보면 국내 설비투자액의 90.3%가 인천에 몰려 있다고 인천시는 11월 18일 밝혔다. 제약·바이오 생산액은 7조7000억원으로 국내의 61.8%라고 했다.</p>
+<p>김 당시 이사장은 같은 칼럼에서 삽을 든 노동자와 불도저를 모는 노동자는 생산성이 다를 수밖에 없다고 했다. 기계류 투자가 늘어야 노동생산성이 오르고 노동자 소득도 높아진다고 봤다.</p>
+<p>2024년 인천 제조업의 종사자 1인당 부가가치는 1억3449만원으로 국내의 81.6%였다(경세제민 AI·경제 연구소 계산).</p>
+<h2>연구개발 비중, 18년 내리 국내 아래</h2>
+<p>지식재산 투자는 연구개발에 소프트웨어 같은 것을 더한 투자다. 2025년 인천은 7조7233억원이었다. 재고 증감까지 넣은 투자 전체에서 차지한 몫은 18.8%로 국내 24.4%보다 작다(경세제민 AI·경제 연구소 계산).</p>
+<p>지식재산 투자 가운데 연구개발이 5조7493억원이었다. 2006년 1조3521억원의 4.3배다. 국내는 같은 기간 5.1배로 늘었다(경세제민 AI·경제 연구소 계산).</p>
+<p>2007년에는 인천의 연구개발 비중이 2.9%로 국내 2.8%보다 높았다. 2008년에 순서가 바뀌었고 18년 동안 그대로다. 2025년에는 인천이 4.5%, 국내가 5.2%다(경세제민 AI·경제 연구소 계산).</p>
+<p>2025년 비중은 울산이 12.0%, 대전이 11.8%로 높다. 인천 비중을 국내와 같게 놓고 셈하면 투자액은 실제보다 8971억원 많아진다(경세제민 AI·경제 연구소 계산).</p>
+<p>집계 방식이 다른 과학기술정보통신부 조사에서 2024년 인천에서 쓴 연구개발비는 3조6800억원으로 국내의 2.8%였다(경세제민 AI·경제 연구소 계산).</p>
+<figure><img src="img/ieh16_02.jpg" alt="2026년 6월 26일 인천 송도 오크우드 프리미어 호텔에서 열린 인천반도체포럼 기술교류회(인천광역시 보도자료)" loading="lazy"><figcaption>2026년 6월 26일 인천 송도 오크우드 프리미어 호텔에서 열린 인천반도체포럼 기술교류회(인천광역시 보도자료)</figcaption></figure>
+<h2>기업부설연구소 1793개, 혁신기관 18개</h2>
+<p>인천연구원의 올해 보고서 표를 보면 2025년 인천의 기업부설연구소는 1793개다. 특별·광역시 가운데 서울 다음으로 많고 93.6%가 중소기업 연구소다. 중소기업 연구소 한 곳의 평균 연구원은 4.6명으로 국내 5.2명보다 적다.</p>
+<p>기술개발과 시험, 인력양성을 돕는 혁신기관은 2024년 18개로 시도 가운데 가장 적었다. 그해 인천에서 집행한 정부 연구개발사업비는 5538억원으로 열두째였다. 부산은 1조1100억원으로 다섯째였다.</p>
+<p>연구진은 인천 산업과 바로 이어지는 혁신 거점이 부족하다고 진단했다. 2024년 인천시 자체 연구개발사업 집행액은 30억4000만원으로 2023년보다 32.5% 줄었다. 인천연구원과 인천테크노파크 운영지원비는 뺀 값이다.</p>
+<p>송도에는 2029년 한국기초과학지원연구원 수도권통합센터, 2032년 한국생산기술연구원 수도권캠퍼스가 들어올 예정이다. 연구진은 두 기관이 들어오면 부족한 역량을 일부 보완할 수 있다고 봤다.</p>
+<h2>새해 1월 1일 지역과학기술혁신법 시행</h2>
+<p>지역주도 과학기술혁신 촉진에 관한 법률과 시행령이 새해 1월 1일 시행된다. 정부는 12월 22일 국무회의에서 시행령을 의결했다. 시·도지사는 5년마다 혁신계획을 세우고 정부는 행정과 재정으로 지원할 수 있다.</p>
+<p>인천시와 한국수출입은행은 12월 24일 금융지원 협약을 맺었다. 은행은 3년 동안 3조원 이상을 바이오와 반도체, 로봇 같은 인천 전략산업에 공급하기로 했다. 연구개발과 생산설비 신설·확충, 경영활동에 드는 돈을 지원한다.</p>
+<p>인천공항 부품지원단지는 12월 17일 자유무역지역으로 운영을 시작했다. 공항공사는 입주할 기업을 모으고 있다. 대한항공은 2029년부터 2031년까지 영종항공일반산업단지에 약 1500억원을 들여 엔진·부품 정비시설을 지을 계획이다.</p>
+
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="ieh15.html">[인천경제&amp;경제사⑮] 인천 투자율 하락폭의 절반은 주택 투자</a></li><li><a href="ieh14.html">[인천경제&amp;경제사⑭] 인천 민간소비 100원 중 인천산 44원</a></li><li><a href="ieh08.html">[인천경제&amp;경제사⑧] 인구 몫 5.89%와 생산 몫 4.90%, 1994년 뒤집힌 인천의 두 몫</a></li><li><a href="ieh01.html">[인천경제&amp;경제사①] 인천 1인당 생산 11위·가계소득 7위, 인천 안 소비는 특·광역시 꼴찌</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#인천경제와경제사</span><span>#인천설비투자</span><span>#운수장비</span><span>#기계류투자</span><span>#연구개발</span><span>#지식재산투자</span><span>#인천국제공항</span><span>#기업부설연구소</span><span>#지역과학기술혁신법</span><span>#인천경제</span></div>
+<div class="refs"><h3>참고문헌</h3><h4>통계와 공공기관 자료</h4><ul><li>경세제민 AI·경제 연구소 계산 — 운수장비 몫 인천 43.6% = 5조3220억원 ÷ 12조2025억원 × 100, 국내 22.5% = 55조412억원 ÷ 244조5317억원 × 100, 2018년 47.9% = 4조8091억원 ÷ 10조435억원 × 100, 2020년 32.2% = 3조2780억원 ÷ 10조1956억원 × 100. 자료 국가데이터처 국가통계포털, 시도별 지역내총생산에 대한 지출(DT_1C93, 당해년가격, 2025년 잠정), 2026년 12월 29일 갱신, https://kosis.kr/statHtml/statHtml.do?orgId=101&amp;tblId=DT_1C93</li><li>경세제민 AI·경제 연구소 계산 — 비중 = 투자액 ÷ 지역내총생산(2025년 인천 128조1775억원, 국내 2680조689억원) × 100. 인천 설비투자 9.52%, 운수장비 4.15%, 기계류 5.37%, 연구개발 4.49%, 국내 9.12%, 2.05%, 7.07%, 5.19%. 운수장비 2.0배 = 4.152 ÷ 2.054. 차이는 운수장비 2.098%포인트, 기계류 1.702%포인트. 시도 순위와 다른 해의 비중도 같은 셈법. 자료 국가데이터처 국가통계포털, 시도별 지역내총생산에 대한 지출(DT_1C93, 당해년가격, 2025년 잠정), 2026년 12월 29일 갱신, https://kosis.kr/statHtml/statHtml.do?orgId=101&amp;tblId=DT_1C93</li><li>경세제민 AI·경제 연구소 계산 — 설비투자 증가액 4651억원 = 2025년 12조2025억원 − 2024년 11조7374억원(원값으로 셈), 운수장비 3725억원 = 5조3220억원 − 4조9495억원, 기계류 926억원 = 6조8806억원 − 6조7880억원. 기계류 2조1821억원 = (국내 비중 7.070% − 인천 비중 5.368%) × 인천 지역내총생산 128조1775억원(원값으로 셈). 자료 국가데이터처 국가통계포털, 시도별 지역내총생산에 대한 지출(DT_1C93, 당해년가격, 2025년 잠정), 2026년 12월 29일 갱신, https://kosis.kr/statHtml/statHtml.do?orgId=101&amp;tblId=DT_1C93</li><li>경세제민 AI·경제 연구소 계산 — 연구개발 투자 인천 4.3배 = 5조7493억원 ÷ 1조3521억원, 국내 5.1배 = 138조9707억원 ÷ 27조3685억원. 8971억원 = (국내 비중 5.185% − 인천 비중 4.485%) × 128조1775억원(원값으로 셈). 지식재산 투자 몫 18.8% = 7조7233억원 ÷ 총자본형성 41조1422억원 × 100, 국내 24.4% = 189조3860억원 ÷ 776조6850억원 × 100. 자료 국가데이터처 국가통계포털, 시도별 지역내총생산에 대한 지출(DT_1C93, 당해년가격, 2025년 잠정), 2026년 12월 29일 갱신, https://kosis.kr/statHtml/statHtml.do?orgId=101&amp;tblId=DT_1C93</li><li>경세제민 AI·경제 연구소 계산 — 제조업 1인당 부가가치 81.6% = 인천 1억3449만원(32조5590억원 ÷ 24만2091명) ÷ 국내 1억6478만원(685조4470억원 ÷ 415만9656명) × 100. 자료 국가데이터처, 2025년 지역소득(잠정) 보도자료 통계표(2024년 확정), 2026년 12월 29일, https://eiec.kdi.re.kr/policy/materialView.do?num=292201 과 국가통계포털 전국사업체조사(DT_1K52F01) 2024년, https://kosis.kr/statHtml/statHtml.do?orgId=101&amp;tblId=DT_1K52F01</li><li>경세제민 AI·경제 연구소 계산 — 연구개발비 인천 몫 2.8% = 3조6800억원 ÷ 131조460억원 × 100. 자료 과학기술정보통신부·한국과학기술기획평가원 연구개발활동조사, 지표누리 지역별 연구개발비, 2026년 5월 13일 갱신, https://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=1329</li><li>과학기술정보통신부, 지역과학기술혁신법 시행령 제정 보도자료, 2026년 12월 22일. https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794959</li><li>국가법령정보센터, 지역주도 과학기술혁신 촉진에 관한 법률(법률 제21653호, 2026년 5월 19일 제정, 2027년 1월 1일 시행). https://law.go.kr/LSW/lsInfoP.do?lsiSeq=286081</li><li>인천광역시 미래산업정책과, 한국수출입은행 금융지원 협약 보도자료, 2026년 12월 24일. https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016278725</li><li>인천국제공항공사, 첨단복합항공단지 부품지원단지 자유무역지역 운영 개시 보도자료, 2026년 12월 17일. https://www.airport.kr/bbs/co_ko/84/139753/artclView.do</li><li>인천광역시 영종청라계획과, 영종 대한항공 항공정비 클러스터 투자·입주 협약 보도자료, 2026년 9월 30일. https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015674700</li><li>인천광역시 신성장산업유치과, 롯데바이오로직스 송도 바이오캠퍼스 준공 보도자료(바이오 설비투자·생산액 비중), 2026년 11월 18일. https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000016011826</li></ul><h4>논문과 연구보고서, 지난 칼럼</h4><ul><li>이정영·최태림, 「지역 주도형 연구개발 혁신체계 구축을 위한 인천시 정책 방안」, 인천연구원, 2026년(기업부설연구소 순위는 표 3-5의 값으로 셈, 보고서 본문에는 3위로 적힘). https://www.ii.re.kr/base/board/read?boardManagementNo=14&amp;boardNo=19190&amp;menuLevel=2&amp;menuNo=76</li><li>김하운, 「인천의 투자구조 개선방안」, 인천투데이 경세제민 연재, 2023년 7월 23일.</li></ul><h4>[사진 출처]</h4><ul><li>[사진1] 인천국제공항공사 보도자료(첨단복합항공단지 화물기 개조시설 핵심 공정 착수) 별첨 사진2, 2026년 8월 6일 제공. https://www.airport.kr/bbs/co_ko/84/139516/artclView.do</li><li>[사진2] 인천광역시 보도자료(반도체바이오과) 인천반도체포럼 기술교류회, 2026년 6월 28일 제공, 2026년 6월 26일 촬영, 공공누리 출처표시. https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000015026492</li></ul></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">발행 경세제민 AI·경제연구소(주) (Gyeongsejemin AI &amp; Economic Research Institute Co., Ltd.) · 발행인 김효진 · 편집인 김효진<br>(22180) 인천광역시 미추홀구 수봉남로24번길 74 · 사업자등록번호 170-86-04032 · 032-777-0421 · weminaimax@weminai.com<br>청소년보호책임자 김갑봉 · 032-777-0421 · weminaimax@weminai.com</div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">자료의 글과 그림은 연구소의 지적재산입니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
