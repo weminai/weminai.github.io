@@ -1,0 +1,92 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 “김갑봉 편집국장”. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. “경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다” 안내 문구, “전체기사 · 첫 화면” 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 ‹div class="tags"› 에 ‹span›#…‹/span› 로
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 “인천해양주권”(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 “가운데 정열하세요” “하단부” “지침입니다”
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ {{ }} 칸을 채운다
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>[정치밥상] 청년 고용률 31개월 하락에도 국회는 탄핵 대치 · AI경제저널</title>
+<meta name="description" content="줄어든 청년 일자리 94% AI 고노출 업종 정년 65세 찬성 70%, 순서는 청년 먼저 세대 상생 특위, 일몰 법안 당일 이송">
+<link rel="canonical" href="https://news.weminai.com/media/pbap05.html">
+<meta property="og:type" content="article"><meta property="og:title" content="[정치밥상] 청년 고용률 31개월 하락에도 국회는 탄핵 대치">
+<meta property="og:description" content="줄어든 청년 일자리 94% AI 고노출 업종 정년 65세 찬성 70%, 순서는 청년 먼저 세대 상생 특위, 일몰 법안 당일 이송">
+<meta property="og:url" content="https://news.weminai.com/media/pbap05.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/pbap05_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">발행 경세제민 AI·경제연구소(주)<br>창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">오피니언</div>
+ <h1>[정치밥상] 청년 고용률 31개월 하락에도 국회는 탄핵 대치</h1>
+ <div class="byl"><span class="nm">김갑봉 편집국장</span><span class="dt">입력 2027.01.01</span><span class="dt">업데이트 2027.01.01 06:00</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+ <div class="subs"><p>줄어든 청년 일자리 94% AI 고노출 업종</p><p>정년 65세 찬성 70%, 순서는 청년 먼저</p><p>세대 상생 특위, 일몰 법안 당일 이송</p></div>
+ <div class="body">
+<p><span class="dl">AI경제저널=김갑봉 편집국장 |</span> 2026년 12월 29일 국회 본회의는 청년고용촉진 특별법 개정안을 재석 232명 전원 찬성으로 의결했다.</p>
+<p>공공기관과 지방공기업이 해마다 정원 3% 이상을 미취업 청년으로 뽑게 한 조항을 2029년 12월 31일까지 연장하는 법이다. 이 법은 31일 오전까지 정부로 넘어가지 못했다.</p>
+<p>국회의장실은 산회 뒤 이송하는 것이 원칙이라고 했고, 국민의힘은 산회 전에도 이송할 수 있다고 반박했다. 본회의장에서는 국민의힘 필리버스터(무제한 토론)가 이어졌다.</p>
+<figure><img src="img/pbap05_01.jpg" alt="서울 여의도 국회의사당 전경" loading="lazy"><figcaption>[사진1] 서울 여의도 국회의사당(2024년 6월 촬영). 2026년 연말 국회에서는 일몰 법안을 두고 필리버스터가 이어졌다.</figcaption></figure>
+<p>여야 원내대표는 31일 오후 6시50분께 만나 일몰 법안 8건 가운데 5건 처리에 합의했다. 국민의힘은 오후 8시께 필리버스터를 멈췄고, 국회는 지방세기본법과 지방세법 개정안을 재석 의원 전원 찬성으로 차례로 가결했다. 국민의힘은 표결에 참여하지 않았다.</p>
+<p>정부는 밤 9시40분께 임시국무회의를 열어 청년고용촉진 특별법 등 공포안 5건을 의결했다. 일몰을 2시간여 앞둔 때였다.</p>
+<p>지방교육재정교부금법과 세종특별자치시 설치 등에 관한 특별법, 지방자치단체 기금관리기본법 개정안 3건은 끝내 해를 넘겼다. 지방교육재정교부금법 개정안은 교원 AI 역량 강화 같은 디지털 교육혁신과 방과후학교에 쓰는 특별교부금 특례를 2029년까지 3년 늘리는 법이었다.</p>
+<p>한성숙 국무총리는 “재입법 절차를 즉각 진행해 새해 조속히 처리될 수 있도록 최선을 다하겠다”고 했다.</p>
+<p>이 장면에 시대의 물음이 겹쳐 있다. AI가 일자리를 바꾸고 인구 구조가 늙어 가는 시대에, 그 비용을 세대 사이에서 어떻게 나눌 것인가. 2026년 한국 정치는 이 물음에 얼마나 답했는가.</p>
+<h2>청년 고용률 31개월 하락</h2>
+<p>국가데이터처가 2026년 12월 16일 낸 11월 고용동향을 보면 15~29세 고용률은 43.2%로 1년 전보다 1.1%포인트 내렸다. 31개월째 하락이다. 청년 취업자는 14만6000명 줄었고, 60세 이상 취업자는 13만3000명 늘었다.</p>
+<p>한국은행은 2026년 8월 보고서에서 2022년 6월부터 2026년 6월까지 청년 일자리가 28만5000개 줄었다고 분석했다. 이 가운데 26만8000개, 94%가 AI 노출이 큰 업종에서 줄었다. 같은 기간 50대 일자리는 23만개 늘었다.</p>
+<p>한은은 이 감소를 AI 탓으로만 단정하지 않았다. 팬데믹 때 늘린 채용의 정상화와 경력직 중심 채용의 가능성도 함께 짚었다. 원인이 무엇이든 청년 자리는 줄고 50대 자리는 늘었다.</p>
+<h2>정년 연장과 청년 고용, 시민의 순서</h2>
+<p>정년을 65세로 올리는 법안은 2026년 12월 3일 소병훈 더불어민주당 의원 등 62명이 냈다. 2029년 61세부터 2년마다 한 살씩 올려 2037년 65세에 닿는 안이다. 연내 처리는 무산됐다.</p>
+<figure><img src="img/pbap05_02.jpg" alt="연령별 일자리 증감과 정년 연장·청년 고용 여론 그림" loading="lazy"><figcaption>[그림1] 2022년 6월~2026년 6월 청년 일자리는 28만5000개 줄고 50대 일자리는 23만개 늘었다. 시민 70%가 정년 65세 상향에 찬성했지만 일자리 정책은 청년 고용이 먼저라는 응답이 73%였다.</figcaption></figure>
+<p>정부와 여당은 12월 20일 고위당정협의회에서 경제부총리를 단장으로 하는 상생고용추진단(가칭)을 꾸리기로 했다. 세대와 업종에 미칠 영향을 먼저 따져 보겠다는 뜻이다.</p>
+<p>재계는 일률적인 법정 정년 연장에 반대한다. 손경식 한국경영자총협회 회장은 12월 29일 신년사에서 “높은 임금 연공성과 고용 경직성을 그대로 둔 채 일률적으로 정년만 늘린다면”이라는 조건을 달았다.</p>
+<p>그는 이어 “청년 고용을 위축시키고 노동시장 이중구조를 심화시킬 것이 자명하다”고 했다. 노동계는 법정 정년을 올려야 한다고 맞선다. 1969년생부터 국민연금은 65세에 나오는데 정년이 60세면 5년이 빈다.</p>
+<p>시민은 둘 다를 원한다. 한국갤럽 12월 8~10일 조사에서 법정 정년 65세 상향 찬성은 70%였다. 같은 조사에서 일자리 정책은 청년 고용이 먼저라는 응답이 73%, 정년 연장이 먼저라는 응답이 18%였다.</p>
+<p>갤럽은 정년 상향 찬성자도 청년 고용을 더 중시했다고 분석했다. 시민은 정년 연장을 받아들이되 순서는 청년이 먼저라고 답했다.</p>
+<h2>더 내고 더 받는 연금, 멈춘 구조개혁</h2>
+<p>국회는 2025년 3월 20일 국민연금법 개정안을 재석 277명 가운데 찬성 193명으로 의결했다. 보험료율을 9%에서 2033년 13%로 올리고 소득대체율을 43%로 정했다. 반대 40명, 기권 44명이었다.</p>
+<p>더 내고 더 받는 모수개혁은 했지만, 기금 구조와 세대 간 부담을 손볼 구조개혁은 남았다. 연금개혁특별위원회는 2026년 12월 31일 21개월 만에 그 합의 없이 활동을 마쳤다.</p>
+<p>아동수당법 개정안도 해를 넘겼다. 2027년 1월 1일 이후 태어난 아이부터 13세 미만 아동기본수당을 월 20만원 이상으로 올리는 법이다. 12월 21일 법제사법위원회를 통과했지만 29일 본회의 안건에 오르지 못했다.</p>
+<h2>탄핵 대치에 묶인 연말 국회</h2>
+<p>국회는 12월 10일 조희대 대법원장 탄핵소추안을 재석 180명 가운데 찬성 169표로 가결했다. 12·3 비상계엄 당시 대응과 이재명 대통령이 후보 시절 받은 공직선거법 사건의 이례적 재판 운영 등 6가지가 소추 사유였다.</p>
+<p>국민의힘은 23일 일몰 법안 8건 모두에 필리버스터를 예고했다가 29일 청년고용촉진 특별법 등 3건을 뺐다. 나머지 지방세기본법 등 5건에는 탄핵소추 취소 결의안 상정을 철회 조건으로 걸었다.</p>
+<p>민주당 161석만으로는 필리버스터 종결 요건인 재적 5분의 3을 채우지 못한다. 조국혁신당 등 범여권 4당은 청해부대 작전구역을 넓힌 파병연장 동의안을 일몰 법안보다 먼저 처리한 데 반발해 종결 표결에 협조하지 않았다.</p>
+<p>나경원 국민의힘 의원실은 2026년 6월 국회사무처 통계를 공개했다. 22대 국회 전반기 2년 동안 상임위원회와 소위원회에서 이의가 있는데도 표결로 의결한 안건은 320건이었다. 21대 국회 4년 동안은 60여건이었다.</p>
+<p>대학가에서는 학생총회가 탄핵소추 규탄 결의를 이어 갔다. 전북대 학생총회는 12월 28일 1526명이 표결해 95.3%가 찬성했다. 같은 결의를 낸 대학은 20곳을 넘었다.</p>
+<p>민심은 탄핵 반대로 기울었지만 어느 한 당으로 쏠리지도 않았다. 한국갤럽 12월 15~17일 조사에서 대법원장 탄핵 찬성은 32%, 반대는 54%였다. 양대 정당 지지도는 민주당 32%, 국민의힘 33%로 붙었고 무당층이 28%였다.</p>
+<h2>세대 상생을 다루는 국회</h2>
+<p>시민은 정년 연장을 받아들이되 청년 고용을 먼저 챙기라고 했다. AI 시대 교육 재원을 담은 법은 정쟁 끝에 해를 넘겼다. 연금은 더 내고 더 받는 쪽으로 한 걸음 옮겼다. 청년 고용 감소와 정년 연장 요구는 원인이 다르지만, 비용은 같은 노동시장에서 세대 사이에 나뉜다.</p>
+<p>정부가 상생고용추진단을 꾸렸으니 국회도 짝을 둬야 한다. 활동을 마친 연금특위를 세대상생특별위원회로 넓혀 다시 꾸리고, 정년 연장 속도와 청년 의무고용, 임금체계 개편, 연금 구조개혁을 함께 다루자.</p>
+<p>연금특위가 21개월 동안 구조개혁안을 내지 못한 전례를 되풀이하지 않으려면 활동 기한과 결과물을 처음부터 정해야 한다. 이 합의는 탄핵 쟁점과 떼어 여야 원내대표가 먼저 맺어야 한다.</p>
+<p>의결한 법은 그날 정부로 넘겨야 한다. 국회법 제98조는 의장이 의결된 의안을 정부에 이송한다고만 정하고 시점은 정하지 않았다.</p>
+<p>일몰 기한이 걸린 법률안은 자구 정리와 번안 기간을 의결 당일로 묶고, 산회와 상관없이 그날 이송하게 적어 두자.</p>
+<p>2028년 총선까지 1년 3개월여가 남았다. 갤럽 12월 셋째 주 조사에서 야당 다수 당선을 바라는 정부 견제론은 54%, 정부 지원론은 31%였다. 다음 세대의 밥상을 먼저 차리는 정치가 2027년 국회 첫 과제다.</p>
+
+</div>
+ <div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="pbap04.html">[정치밥상] 2004년 노무현 탄핵반대와 2026년 조희대 탄핵반대</a></li><li><a href="nun05.html">[경세제민의 눈] 탄핵 규탄 부메랑, 발 묶인 청년 의무고용</a></li><li><a href="sacho05.html">[경세사초] 6분 날치기 30년, 특구로 돌아온 노동 유연화</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 편집국장</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#정치밥상</span><span>#시대의물음</span><span>#청년고용</span><span>#정년연장</span><span>#AI일자리</span><span>#연금개혁</span><span>#세대상생</span><span>#필리버스터</span><span>#대법원장탄핵</span><span>#AI경제저널</span></div>
+<div class="refs"><h3>참고문헌</h3><ul><li>국가데이터처, “2026년 11월 고용동향”, 2026년 12월16일, https://mods.go.kr/board.es?act=view&amp;bid=210&amp;list_no=448328&amp;mid=a10301030100</li><li>한국은행, 이슈노트 제2026-19호, 2026년 8월18일, https://www.bok.or.kr/portal/bbs/P0002353/view.do?menuNo=200433&amp;nttId=11063845</li><li>청년고용촉진 특별법 일부개정법률안(2026년 12월29일 국회 본회의 의결), 법제처 국가법령정보센터 현행 청년고용촉진 특별법 제5조, https://www.law.go.kr/법령/청년고용촉진특별법</li><li>법정 정년 65세 연장 법률 개정안(소병훈 의원 등 62인, 의안 제2223544호, 2026년 12월3일), 국회 입법현황, https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2223544/detailRP</li><li>한국갤럽, 데일리 오피니언 제686호(2026년 12월 2주), 2026년 12월11일, https://www.gallup.co.kr/gallupdb/reportContent.asp?seqNo=1672</li><li>한국갤럽, 데일리 오피니언 제687호(2026년 12월 3주), https://www.gallup.co.kr/gallupdb/reportContent.asp?seqNo=1677</li><li>보건복지부·국민연금공단, “연금개혁으로 국민연금이 이렇게 달라집니다”, 복지로, 2025년 3월24일, https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/promotion/1307972_1118.html</li><li>국회법 제91조·제97조·제98조·제106조의2, 법제처 국가법령정보센터, https://www.law.go.kr/법령/국회법</li></ul><h4>[사진 출처]</h4><ul><li>[사진1] Leslieyun, “대한민국 국회 전경 1”(2024년 6월16일), 위키미디어 공용, CC BY 4.0(https://creativecommons.org/licenses/by/4.0/), 가로 1600픽셀로 줄임, https://commons.wikimedia.org/wiki/File:대한민국_국회_전경_1.jpg</li><li>[그림1] 경세제민 AI·경제 연구소 작성. 자료: 한국은행 이슈노트 제2026-19호, 한국갤럽 데일리 오피니언 제686호</li></ul></div>
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">발행 경세제민 AI·경제연구소(주) (Gyeongsejemin AI &amp; Economic Research Institute Co., Ltd.) · 발행인 김효진 · 편집인 김효진<br>(22180) 인천광역시 미추홀구 수봉남로24번길 74 · 사업자등록번호 170-86-04032 · 032-777-0421 · weminaimax@weminai.com<br>청소년보호책임자 김갑봉 · 032-777-0421 · weminaimax@weminai.com</div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">자료의 글과 그림은 연구소의 지적재산입니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
