@@ -1,0 +1,87 @@
+<!doctype html>
+<!--
+ AI경제저널 뉴스 기사 공용 틀 (2026-10-22 개정, 처음 2026-10-21, 18 지침 1-3의4 바목 · 소통판 15·16·17항)
+ 1. 바이라인 「김갑봉 기자」. 머리 .byl 과 끝 .af 기자 칸 둘 다. 기자 칸에 사진 넣지 않는다
+ 2. 사진 ‹figure› 의 ‹figcaption› 에는 사진 설명만. 출처 ‹span class="cr"› 넣지 않는다. 출처는 맨 아래 [사진 출처] 목록에만
+ 3. 「경제·AI저널 ○○. 수치는 본문에 적힌 기준일을 따릅니다」 안내 문구, 「전체기사 · 첫 화면」 줄을 넣지 않는다
+ 4. 해시태그는 꼭 열 개. 본문·참고문헌 칸에 두지 않고 끝 .af 의 tags 칸(div, class 이름 tags)에 span 하나씩 # 붙여 넣는다
+ 5. 끝 .af 순서 — ※ AI 고지 → 관련기사 넷(같은 묶음 가까운 편, 모자라면 같은 분야) → 기자 칸(weminaimax@weminai.com, 다른기사 보기) → 해시태그 → 저작권
+ 6. 연재 「인천해양주권」(옛 5극3특 해양주권). 정책 용어 5극3특은 본문에서 그대로
+ 8. ★ 기사 끝 .af 는 .wrap 안에 둔다(본문 폭 가운데 정렬). 소장님 2026-10-21 「가운데 정열하세요」 「하단부」 「지침입니다」
+ 7. 모양은 /news/frame.css(.af, 제호 고딕). 글 쪽에서 따로 꾸미지 않는다
+ 9. ★ 기사 양식은 인천투데이 양식을 준용한다(소장님 2026-10-22 「이 양식을 우리 기사에 준용해야 한다」 「올린 기사 전부」)
+    가. 제목 위 꼬리표는 분야(posts.json 분야 — 경제·국제·정책브리핑·AI·해양·항공·철도 …). 연재 이름은 제목의 [ ] 안에 둔다
+    나. 바이라인 「김갑봉 기자 | 입력 yyyy.mm.dd | 업데이트 yyyy.mm.dd hh:mm」, 그 아래 굵은 가로줄(article.css)
+    다. 부제는 가로줄 아래 본문 첫머리에 굵게(‹div class="subs"›)
+    라. 첫 문단은 「AI경제저널=김갑봉 기자 |」로 시작한다
+    마. 소제목은 번호 없이 굵게(1. 2. 붙이지 않는다)
+    바. 본문 왼쪽 도구 단추 넷(글자 크기·저장·인쇄·공유) — art.js
+ 10. ★ 참고문헌은 꼭 필요한 핵심만 5개 이상 20개 이하(사진 출처는 따로 센다). 소장님 2026-10-22 「하한선 5개 상한선 20개」
+ {{ }} 칸을 채운다
+ ★ 이 주석에 꺾쇠 태그 글자를 적지 않는다. 바꿔 넣기는 「--›」 뒤 본문에만 건다(2026-11-05 흰 화면 네 편, 공통지침 최우선 말미 쉰넷)
+-->
+
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6DE0">
+<title>인천항 수출 컨테이너 절반이 빈 상자, 짐 실은 수출은 감소 · AI경제저널</title>
+<meta name="description" content="짐 실은 수출 5.1% 줄고 빈 상자 6.5% 늘어 / 평택·당진항 짐 실은 수출은 6.7% 증가">
+<link rel="canonical" href="https://news.weminai.com/media/icempt01.html">
+<meta property="og:type" content="article"><meta property="og:title" content="인천항 수출 컨테이너 절반이 빈 상자, 짐 실은 수출은 감소">
+<meta property="og:description" content="짐 실은 수출 5.1% 줄고 빈 상자 6.5% 늘어 / 평택·당진항 짐 실은 수출은 6.7% 증가">
+<meta property="og:url" content="https://news.weminai.com/media/icempt01.html">
+<meta property="og:image" content="https://news.weminai.com/media/img/icempt01_01.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/png" href="../favicon_64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="article.css">
+<style>.sitehd,.sitefoot{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.62}.sitehd a,.sitefoot a{color:inherit;text-decoration:none}.sitehd .swrap,.sitefoot .swrap{max-width:1160px;margin:0 auto;padding:0 18px}.sitefoot::after{content:none!important}.sitefoot a{text-decoration:underline}.sitehd .util{background:#F2F6FD;border-bottom:1px solid #DDE4F0;font-size:12.5px;color:#71716E}.sitehd .util .swrap{display:flex;justify-content:space-between;padding:6px 18px}.sitehd .mast{border-bottom:1px solid #DDE4F0;background:#fff}.sitehd .mast .swrap{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}.sitehd .logo{display:block;line-height:0}.sitehd .logo img{width:276px;height:auto;display:block}.sitehd .mast .rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.sitehd .mast .date{font-size:13px;color:#71716E}.sitehd .srchtop{display:flex;gap:6px;align-items:center;margin:0}.sitehd .srchtop input{font:inherit;font-size:14px;padding:7px 11px;border:1px solid #9FB2D4;width:220px;max-width:46vw;border-radius:0}.sitehd .srchtop input:focus{outline:0;border-color:#1A6DFF}.sitehd .srchtop button{font:inherit;font-weight:700;font-size:14px;padding:7px 14px;border:0;background:#1A6DFF;color:#fff;cursor:pointer}.sitehd .srchtop .asktop{font-weight:800;font-size:14px;padding:7px 16px;background:#FF9A33;color:#141414;white-space:nowrap;margin-left:18px;position:relative}.sitehd .srchtop .asktop::before{content:'';position:absolute;left:-10px;top:4px;bottom:4px;border-left:1px solid #C9CED8}.sitehd .srchtop .asktop:hover{background:#FFB15E}.sitehd .gnb{border-bottom:2px solid #0B4FCE;background:#fff}.sitehd .gnb .swrap{display:flex;gap:26px;padding:0 18px;font-weight:700;font-size:16px;overflow-x:auto}.sitehd .gnb a{padding:12px 0 10px;border-bottom:3px solid transparent;white-space:nowrap}.sitehd .gnb a:hover,.sitehd .gnb a.on{border-color:#0B4FCE;color:#0B4FCE}.sitefoot{margin-top:36px;background:#141414;color:#BEBEBA;border-top:5px solid #0B4FCE}.sitefoot .swrap{padding:22px 18px 28px;font-size:13px;line-height:1.9}.sitefoot b{color:#fff}.sitefoot a{text-decoration:underline}@media(max-width:700px){.sitehd .srchtop input{width:100%}.sitehd .mast .rt{align-items:stretch;width:100%}.sitehd .srchtop{flex-wrap:wrap}.sitehd .srchtop .asktop{margin-left:0}.sitehd .srchtop .asktop::before{display:none}}</style>
+<link rel="stylesheet" href="/news/frame.css"><script src="/news/fit.js" defer></script><meta name="art-form" content="261022"><script src="art.js" defer></script>
+</head><body>
+<div class="nf"><div class="top"><div class="wrap"><span>經世濟民 · 두루두루 고루고루 잘 사는 사회</span><span><a href="/news/member.html">후원하기</a> · 032-777-0421</span></div></div><header class="mast"><div class="wrap"><div class="lft"></div><div class="title"><h1><a href="/news/"><span class="lat">AI</span>경제저널</a></h1><span class="en">AI ECONOMY JOURNAL</span><span class="slo">일하는 사람들의 전문지</span></div><div class="rgt">창간 준비호</div></div></header><nav class="gnb"><div class="wrap"><a class="all" href="/news/s.html?k=전체">전체기사</a><a href="/news/s.html?k=인천경제">인천경제</a><a href="/news/s.html?k=경제">경제</a><a href="/news/s.html?k=교통경제">교통경제</a><a href="/news/s.html?k=해양">해양</a><a href="/news/s.html?k=항공">항공</a><a href="/news/s.html?k=도시·부동산">도시·부동산</a><a href="/news/s.html?k=지방자치">지방자치</a><a href="/news/s.html?k=기후·에너지">기후·에너지</a><a href="/news/s.html?k=AI">AI</a><a href="/news/s.html?k=국제">국제</a><a href="/news/s.html?k=학술">학술</a><a href="/news/s.html?k=기획연재">기획연재</a><span class="tools"><form class="sch" action="/news/s.html" method="get" role="search"><input type="search" name="q" placeholder="기사 검색" aria-label="기사 검색"><button type="submit">검색</button></form><a class="tip" href="/news/tip.html">제보</a><a class="join" href="/news/member.html">후원하기</a></span></div></nav></div>
+<article class="art"><div class="wrap">
+ <div class="kick">해양</div>
+ <h1>인천항 수출 컨테이너 절반이 빈 상자, 짐 실은 수출은 감소</h1>
+ <div class="byl"><span class="nm">김갑봉 기자</span><span class="dt">입력 2027.01.02</span><span class="dt">업데이트 2027.01.02 10:44</span></div>
+<div class="toolsbox"><div class="tools" role="toolbar" aria-label="기사 도구"><button type="button" data-a="fs" title="글자 크기" aria-label="글자 크기">가</button><button type="button" data-a="save" title="저장" aria-label="저장"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button type="button" data-a="print" title="인쇄" aria-label="인쇄"><svg viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7z"/></svg></button><button type="button" data-a="share" title="공유" aria-label="공유"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button></div></div>
+  <div class="subs"><p>짐 실은 수출 5.1% 줄고 빈 상자 6.5% 늘어</p><p>평택·당진항 짐 실은 수출은 6.7% 증가</p></div>
+ <div class="body"><p><span class="dl">AI경제저널=김갑봉 기자 |</span> 지난해 1~11월 인천항에서 수출로 나간 컨테이너 153만8941TEU 가운데 81만4768TEU가 빈 상자였다. 절반이 넘는 52.9%다. 짐을 실은 컨테이너는 72만4173TEU로 1년 전보다 5.1% 줄었고 빈 상자는 6.5% 늘었다.</p>
+<p>해양수산부 통계는 빈 상자를 배에 실어 내보내도 수출 컨테이너로 센다. 1TEU는 20피트 컨테이너 1개다. 짐과 빈 상자를 합친 수출은 0.7% 늘어(경세제민 AI·경제 연구소 계산), 합계만 보면 짐 실은 수출 감소가 드러나지 않는다.</p>
+<figure><img src="img/icempt01_01.jpg" alt="2026년 8월 20일 인천신항. 유리창 너머로 보이는 컨테이너" loading="lazy"><figcaption>2026년 8월 20일 인천신항. 유리창 너머로 보이는 컨테이너</figcaption></figure>
+<h2>짐 실은 수출, 네 해 가운데 최저</h2>
+<p>수출입과 다른 배로 옮겨 싣는 환적을 더한 1~11월 물동량은 316만7271TEU로 1년 전보다 2만5493TEU, 0.8% 늘었다. 이 가운데 2만2829TEU, 89.6%가 빈 컨테이너 증가분이다(경세제민 AI·경제 연구소 계산).</p>
+<p>짐 실은 수출은 1~11월 기준 2023년 74만6434TEU, 2024년 74만6564TEU, 2025년 76만2817TEU였다. 지난해가 네 해 가운데 가장 적다.</p>
+<p>수출 컨테이너 가운데 빈 상자 비중은 2023년 51.0%, 2024년 52.7%, 2025년 50.1%였다. 지난해 52.9%가 네 해 가운데 가장 높다(경세제민 AI·경제 연구소 계산).</p>
+<figure><img src="img/icempt01_c1.png" alt="인천항 1~11월 수출 컨테이너" loading="lazy"><figcaption>[도표 1] 인천항 1~11월 수출 컨테이너. 자료 해양수산부 항만물류통계</figcaption></figure>
+<p>짐 실은 수입은 148만6977TEU로 2.6% 늘어 짐 실은 수출의 2.05배가 됐다(경세제민 AI·경제 연구소 계산). 빈 컨테이너 수입은 10만4125TEU로 18.7% 줄었다.</p>
+<p>해양수산부는 수출입과 환적을 합친 지난해 3분기 인천항 물동량이 86만TEU로 1년 전보다 2.1% 줄었다고 발표했다. 중국 남동부 태풍으로 배 일정이 늦어져 인천항에 들어오지 못한 배가 늘어난 것을 까닭으로 꼽았다.</p>
+<h2>빈 상자 비중 부산항의 2.5배</h2>
+<p>지난해 1~11월 평택·당진항의 짐 실은 수출은 16만3866TEU로 6.7% 늘었다. 부산항은 391만8989TEU로 0.9% 줄었고(경세제민 AI·경제 연구소 계산), 국내 항만 전체는 559만8979TEU로 1.9% 줄었다.</p>
+<p>평택·당진항은 빈 상자 수출도 31만2668TEU로 14.3% 늘었다. 빈 상자 비중은 65.6%로 인천항보다 높다. 국내 전체는 30.4%, 부산항은 20.9%다. 인천항 비중은 부산항의 2.5배다(경세제민 AI·경제 연구소 계산).</p>
+<figure><img src="img/icempt01_c2.png" alt="지난해 1~11월 항만별 수출 컨테이너 중 빈 상자 비중" loading="lazy"><figcaption>[도표 2] 지난해 1~11월 항만별 수출 컨테이너 중 빈 상자 비중. 자료 해양수산부 항만물류통계</figcaption></figure>
+<h2>2016년 조사, 빈 상자 반납에 대기료</h2>
+<p>신철환·문하연·박진희 연구진은 2016년 2월 화주와 운송기업, 운송기사 등 100명을 면접했다. 수도권 수입화물이 수출화물을 넘어서는 일이 길어지면서 반납지에 빈 컨테이너가 쌓였다고 설명했다.</p>
+<p>연구진은 당시 인천항이 배에 싣고 내리는 작업에 치중해, 기사들이 빈 상자를 반납하려고 기다리며 대기료까지 부담한다고 분석했다. 2015년 문을 연 인천신항은 구항보다 반납 처리가 빠르다고 봤다.</p>
+<p>의왕 내륙컨테이너기지를 선호하는 까닭을 묻자 100명 가운데 50명이 짧은 대기시간을 들었다. 연구진은 인천항 장비를 바꾸거나 늘리고 경인지역에 빈 컨테이너 전용 장치장을 새로 확보하는 방안을 냈다.</p>
+<h2>하이퐁 새 항로 한 해 5만TEU 기대</h2>
+<p>지난해 12월 5일 인천과 베트남 하이퐁, 중국 서커우, 부산을 잇는 주 1회 항로 첫 배가 인천신항에 들어왔다. 인천항만공사는 이 항로에서 한 해 5만TEU 이상을 기대한다고 밝혔다.</p>
+<p>인천항만공사는 주요 외국적 선사 19곳이 지난해 1~10월 인천항에서 처리한 컨테이너가 약 105만TEU로 1년 전보다 2.5% 늘었다고 밝혔다. 같은 기간 인천항 컨테이너 물동량에서 외국적 선사가 차지한 비중은 37.7%라고 했다.</p>
+<div class="refs"><h3>참고문헌</h3><ul><li>해양수산부, "항만물류통계 컨테이너 전년대비 항만별(2023~2026년 1~11월)", 해운항만물류정보시스템(PORT-MIS), 2026년 12월 30일 조회, <a href="https://new.portmis.go.kr" target="_blank" rel="noopener">https://new.portmis.go.kr</a></li><li>해양수산부, "2026년 3분기, 전국 무역항에서 4억 691만 톤의 물동량 처리", 보도자료, 2026년 10월 29일, <a href="https://m.korea.kr/briefing/pressReleaseView.do?newsId=156787025" target="_blank" rel="noopener">https://m.korea.kr/briefing/pressReleaseView.do?newsId=156787025</a></li><li>인천항만공사, "IPA, 인천↔하이퐁 컨테이너 신규 항로 유치", 보도자료, 2026년 12월 6일, <a href="https://www.icpa.or.kr/article/view.do?menuKey=3996&amp;boardKey=217&amp;articleKey=33367" target="_blank" rel="noopener">https://www.icpa.or.kr/article/view.do?menuKey=3996&amp;boardKey=217&amp;articleKey=33367</a></li><li>인천항만공사, "인천항만공사, 주한 외국적 선사 대표 초청 간담회 개최", 보도자료, 2026년 12월 13일, <a href="https://www.icpa.or.kr/article/view.do?menuKey=3996&amp;boardKey=217&amp;articleKey=33411" target="_blank" rel="noopener">https://www.icpa.or.kr/article/view.do?menuKey=3996&amp;boardKey=217&amp;articleKey=33411</a></li><li>신철환·문하연·박진희, "경인지역 내 효율적인 공 컨테이너 반납처리 방안 연구: 의왕ICD와 인천항을 중심으로", 『한국항해항만학회지』 40(6), 2016, 459~468쪽, <a href="https://doi.org/10.5394/KINPR.2016.40.6.459" target="_blank" rel="noopener">https://doi.org/10.5394/KINPR.2016.40.6.459</a></li><li>경세제민 AI·경제 연구소 계산 — 인천항 수출 컨테이너 가운데 빈 컨테이너 비중 51.0%, 52.7%, 50.1%, 52.9% = 2023년 77만7595 ÷ 152만4029, 2024년 83만2270 ÷ 157만8834, 2025년 76만5384 ÷ 152만8201, 2026년 81만4768 ÷ 153만8941. 자료 해양수산부, 항만물류통계 컨테이너 전년대비 항만별, 2026년 12월 30일 조회, <a href="https://new.portmis.go.kr" target="_blank" rel="noopener">https://new.portmis.go.kr</a></li><li>경세제민 AI·경제 연구소 계산 — 인천항 늘어난 물동량 가운데 빈 컨테이너 비중 89.6% = 2만2829TEU ÷ 2만5493TEU. 빈 컨테이너 92만3520 − 90만691 = 2만2829TEU, 짐 실은 컨테이너 224만3752 − 224만1087 = 2665TEU, 전체 316만7271 − 314만1778 = 2만5493TEU(통계 반올림으로 1TEU 차이). 자료 해양수산부, 항만물류통계 컨테이너 전년대비 항만별, 2026년 12월 30일 조회, <a href="https://new.portmis.go.kr" target="_blank" rel="noopener">https://new.portmis.go.kr</a></li><li>경세제민 AI·경제 연구소 계산 — 짐 실은 수입과 수출 배율 2.05배 = 148만6977TEU ÷ 72만4173TEU. 자료 해양수산부, 항만물류통계 컨테이너 전년대비 항만별, 2026년 12월 30일 조회, <a href="https://new.portmis.go.kr" target="_blank" rel="noopener">https://new.portmis.go.kr</a></li><li>경세제민 AI·경제 연구소 계산 — 항만별 빈 컨테이너 수출 비중 65.6%, 30.4%, 20.9% = 평택·당진항 31만2668 ÷ 47만6534, 국내 전체 244만8850 ÷ 804만7829, 부산항 103만2735 ÷ 495만1724. 자료 해양수산부, 항만물류통계 컨테이너 전년대비 항만별, 2026년 12월 30일 조회, <a href="https://new.portmis.go.kr" target="_blank" rel="noopener">https://new.portmis.go.kr</a></li><li>경세제민 AI·경제 연구소 계산 — 평택·당진항 빈 컨테이너 수출 증가율 14.3%와 부산항 짐 실은 수출 감소율 0.9% = (31만2668 − 27만3495) ÷ 27만3495, (395만4851 − 391만8989) ÷ 395만4851. 자료 해양수산부, 항만물류통계 컨테이너 전년대비 항만별, 2026년 12월 30일 조회, <a href="https://new.portmis.go.kr" target="_blank" rel="noopener">https://new.portmis.go.kr</a></li><li>경세제민 AI·경제 연구소 계산 — 인천항 전체 수출 컨테이너 증가율 0.7% = (153만8941 − 152만8201) ÷ 152만8201, 부산항 대비 빈 상자 비중 2.5배 = 52.9 ÷ 20.9. 자료 해양수산부, 항만물류통계 컨테이너 전년대비 항만별, 2026년 12월 30일 조회, <a href="https://new.portmis.go.kr" target="_blank" rel="noopener">https://new.portmis.go.kr</a></li></ul><h4>[사진 출처]</h4><ul><li>사진 1 해양수산부, "남재헌 해수부 차관, 인천신항 현장 점검" 사진뉴스, 2026년 8월 20일 촬영, 일부 잘라 씀, <a href="https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=68134&amp;menuSeq=381&amp;bbsSeq=15" target="_blank" rel="noopener">https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=68134&amp;menuSeq=381&amp;bbsSeq=15</a></li><li>도표 1, 도표 2 경세제민 AI·경제 연구소 작성</li></ul></div>
+</div>
+<div class="af">
+<p class="ai">※ 이 기사는 AI 프로그램 클로드를 활용해 작성했습니다.</p>
+<h3>관련기사</h3><ul class="rel"><li><a href="dpark01.html">국비 없는 인천신항, 수도권 화물 40% 부산행</a></li><li><a href="ysb07.html">[해운협정] 한중 해운회담 합의 반년, 인천-르자오 컨테이너 항로 첫 취항</a></li><li><a href="ucexp01.html">중고차 수출, 1~10월 중량 26.7%·금액 31% 감소</a></li><li><a href="ipa03.html">항만공사 통합 예산 200억원 요구 주장, 인천 몫 60억원</a></li></ul>
+<div class="by"><div class="who"><b>김갑봉 기자</b><span>weminaimax@weminai.com</span></div><a class="more" href="/news/s.html?k=전체">다른기사 보기</a></div>
+<div class="tags"><span>#인천항</span><span>#빈컨테이너</span><span>#공컨테이너</span><span>#수출컨테이너</span><span>#컨테이너물동량</span><span>#평택당진항</span><span>#의왕ICD</span><span>#인천신항</span><span>#항만물류통계</span><span>#하이퐁항로</span></div>
+
+<p class="copy">저작권자 © AI경제저널 무단전재 및 재배포, AI학습 및 활용 금지</p></div>
+</div></article>
+<div class="nf"><footer class="nff"><div class="wrap"><div class="pub"><a href="/news/">AI경제저널</a></div><div class="meta">
+    AI경제저널 · 인터넷신문 등록번호 임시00155(인천광역시) · 등록일 2026년 11월 10일<br>
+    발행인 김효진 · 편집인 김효진 · 청소년보호책임자 김갑봉<br>
+    (22180) 인천광역시 미추홀구 수봉남로24번길 74 · 032-777-0421 · weminaimax@weminai.com
+    <!-- 정식 등록번호가 나오면 임시00155를 갈음한다 -->
+  </div><div class="links"><a href="/news/about.html">매체소개</a><a href="/news/s.html?k=전체">전체기사</a><a href="/news/reader.html">독자참여</a><a href="/news/ethics.html">윤리강령</a><a href="/news/code.html">편집규약</a><a href="/news/corrections.html">정정·반론</a><a href="/news/tip.html">제보하기</a><a href="/news/member.html">후원하기</a><a href="/news/privacy.html"><b>개인정보 처리방침</b></a></div><div class="copy">AI경제저널에 실린 글과 그림의 저작권은 AI경제저널에 있습니다. 무단 복사·전재·재배포를 금합니다. 인용할 때는 출처(AI경제저널, news.weminai.com)를 반드시 밝혀 주십시오.</div></div></footer></div>
+<script>(function(){var d=new Date(),w="일월화수목금토";var e=document.getElementById("today");if(e)e.textContent=d.getFullYear()+"년 "+(d.getMonth()+1)+"월 "+d.getDate()+"일 "+w[d.getDay()]+"요일";})();</script>
+<script src="../nocopy.js"></script>
+</body></html>
